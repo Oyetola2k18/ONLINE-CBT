@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#3559c7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Offline MCQ practice for BU-CSC 419 - Agile Development and Scrum. Practice five lectures, review mistakes, and track your progress on this device.">
+  <title>BU-CSC 419 · Course Practice</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to practice</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Course practice home"><img src="./icon.svg" alt="" width="28" height="28">Course practice</a>
+      <span id="offlineStatus" class="connection" role="status">Preparing offline access</span>
+    </header>
+
+    <aside id="updateNotice" class="notice update-notice" hidden aria-label="App update">
+      <div><strong>An update is ready.</strong><p>Your progress is kept. Unchanged questions stay in your saved quiz.</p></div>
+      <button id="updateButton" type="button" class="small">Update app</button>
+    </aside>
+    <div id="storageWarning" class="notice warning" role="alert" hidden></div>
+    <div id="message" class="notice" role="status" tabindex="-1" hidden></div>
+
+    <main id="main">
+      <section id="loadingView" aria-live="polite"><p class="eyebrow">BU-CSC 419</p><h1>Opening your practice bank.</h1><p class="muted">Loading the five course lectures.</p></section>
+      <section id="errorView" hidden><p class="eyebrow">Unable to open the bank</p><h1>Let’s get the course loaded.</h1><p id="loadError"></p><button id="reloadButton" type="button">Try again</button></section>
+
+      <section id="homeView" hidden aria-labelledby="courseTitle">
+        <div class="course-intro">
+          <p class="eyebrow">Your course</p>
+          <h1 id="courseTitle" tabindex="-1">BU-CSC 419 - Agile Development and Scrum</h1>
+          <p id="bankSummary" class="muted"></p>
+        </div>
+
+        <section id="resumeCard" class="resume-card" hidden aria-labelledby="resumeTitle">
+          <div><p class="eyebrow">Saved session</p><h2 id="resumeTitle">Continue where you left off</h2><p id="resumeDescription" class="muted"></p></div>
+          <div class="button-row"><button id="resumeButton" type="button">Resume quiz</button><button id="discardButton" type="button" class="quiet">Discard session</button></div>
+        </section>
+
+        <form id="setupForm">
+          <fieldset class="chapter-fieldset" aria-labelledby="lectureChoiceTitle">
+            <div class="section-heading"><h2 id="lectureChoiceTitle">Choose your lectures</h2><div class="inline-actions"><button id="selectAll" class="text-button" type="button">Select all</button><button id="selectNone" class="text-button" type="button">Select none</button></div></div>
+            <div id="chapterList" class="chapter-list"></div>
+          </fieldset>
+
+          <fieldset class="count-fieldset">
+            <legend>How many questions?</legend>
+            <div class="choice-row count-choices">
+              <label class="choice"><input type="radio" name="count" value="10"><span>10</span></label>
+              <label class="choice"><input type="radio" name="count" value="20" checked><span>20</span></label>
+              <label class="choice"><input type="radio" name="count" value="50"><span>50</span></label>
+              <label class="choice"><input type="radio" name="count" value="custom"><span>Custom</span></label>
+              <label class="choice"><input type="radio" name="count" value="all"><span>All</span></label>
+            </div>
+            <div id="customCountGroup" class="custom-count" hidden><label for="customCount">Custom question count</label><input id="customCount" type="number" min="1" max="100000" step="1" inputmode="numeric" value="10"></div>
+          </fieldset>
+
+          <div class="settings-grid">
+            <div class="field"><label for="order">Question order</label><select id="order"><option value="random">Random</option><option value="original">Original order</option></select></div>
+            <div class="field"><label for="mode">Practice mode</label><select id="mode"><option value="fresh">Fresh mix</option><option value="wrong">Only questions I got wrong before</option><option value="unseen">Unseen only</option></select></div>
+          </div>
+          <p id="modeDescription" class="helper"></p>
+          <div class="start-area"><p id="availability" class="availability" aria-live="polite"></p><button id="startButton" type="submit" class="primary wide">Start practice</button></div>
+        </form>
+
+        <section class="progress-section" aria-labelledby="progressTitle">
+          <div class="section-heading"><h2 id="progressTitle">Your progress</h2><span class="eyebrow">On this device</span></div>
+          <div id="overallStats" class="overall-stats"></div>
+          <details class="chapter-progress"><summary>Progress by lecture</summary><div id="chapterStats"></div></details>
+          <p class="helper">Mastered means two correct answers in a row. A missed question stays in your wrong bank until you get it right twice in a row.</p>
+        </section>
+
+        <section class="data-section" aria-labelledby="dataTitle">
+          <h2 id="dataTitle">Keep your progress</h2><p class="muted">Export a backup to move your progress to another device or browser.</p>
+          <div class="button-row"><button id="exportButton" type="button" class="secondary">Export progress</button><button id="importButton" type="button" class="secondary">Import progress</button></div>
+          <input id="importFile" class="visually-hidden" type="file" accept=".json,application/json" tabindex="-1" aria-label="Choose progress JSON file">
+          <button id="resetButton" type="button" class="text-button danger-text">Reset progress</button>
+        </section>
+      </section>
+
+      <section id="quizView" hidden aria-labelledby="questionText">
+        <div class="quiz-top"><p id="questionProgress" class="eyebrow"></p><button id="quitButton" type="button" class="text-button">Quit &amp; save</button></div>
+        <progress id="quizProgress" value="0" max="1" aria-label="Quiz progress"></progress>
+        <p id="questionChapter" class="chapter-context"></p>
+        <div class="question-meta"><span id="questionTopic"></span><span id="questionDifficulty" class="difficulty"></span></div>
+        <h1 id="questionText" class="question-text" tabindex="-1"></h1>
+        <div id="questionImage"></div>
+        <div id="options" class="options" role="group" aria-labelledby="questionText"></div>
+        <section id="feedback" class="feedback" hidden aria-live="polite" aria-atomic="true"><h2 id="feedbackTitle"></h2><p id="feedbackExplanation"></p></section>
+        <div class="quiz-actions"><p id="quizHint" class="helper">Choose one answer.</p><button id="nextButton" type="button" class="primary" hidden>Next</button></div>
+        <p class="keyboard-hint">Keyboard: 1–4 to answer · Enter to continue</p>
+      </section>
+
+      <section id="resultsView" hidden aria-labelledby="resultsTitle">
+        <p class="eyebrow">Session complete</p><h1 id="resultsTitle" tabindex="-1">Practice makes progress.</h1>
+        <div class="result-score"><span id="scorePercent"></span><p id="scoreSummary"></p></div>
+        <div class="button-row result-actions"><button id="retryMissed" type="button" class="primary">Retry missed questions</button><button id="backHome" type="button" class="secondary">Back to setup</button></div>
+        <div class="section-heading"><h2 id="missedTitle">Review your missed questions</h2></div><div id="missedList"></div>
+      </section>
+    </main>
+    <footer><p>One question at a time.</p><button id="installButton" type="button" class="text-button" hidden>Install app</button></footer>
+  </div>
+
+  <dialog id="confirmDialog" aria-labelledby="confirmTitle" aria-describedby="confirmDescription"><h2 id="confirmTitle"></h2><p id="confirmDescription"></p><div class="button-row"><button id="confirmNo" type="button" class="secondary" autofocus>Cancel</button><button id="confirmYes" type="button" class="primary">Confirm</button></div></dialog>
+  <dialog id="imageDialog" class="image-dialog" aria-labelledby="imageTitle"><div class="section-heading"><h2 id="imageTitle">Question diagram</h2><button id="closeImage" type="button" class="secondary" autofocus>Close diagram</button></div><p class="helper">Scroll across the diagram to inspect the details.</p><div class="image-scroll"><img id="expandedImage" alt=""></div></dialog>
+  <noscript><p class="noscript">JavaScript is needed to load questions and save your practice progress. Enable it and reload this page.</p></noscript>
+</body>
+</html>
