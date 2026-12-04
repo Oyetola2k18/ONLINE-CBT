@@ -92,7 +92,7 @@ from questions.json, including images added later.
 
 PUBLISHING AN UPDATE
 1. Save the revised questions.json and any added image/app files.
-2. Change VERSION near the top of sw.js, for example '1.0.1' to '1.0.2'.
+2. Change VERSION near the top of sw.js, for example '1.1.0' to '1.1.1'.
 3. Upload the entire revised folder to the SAME hosting location.
 4. Visit online. When the update has fully downloaded, the app shows Update
    ready. Choose Update app to activate it and reload with saved progress.
@@ -110,7 +110,7 @@ FILES
 index.html       App screens and accessible controls
 style.css        Mobile-first layout and system light/dark appearance
 app.js           Quiz, saved progress, import/export, and update handling
-questions.json   Approved 281-question course bank
+questions.json   Expanded 481-question course bank
 manifest.json    Installable web-app metadata
 sw.js            Offline cache and update lifecycle
 icon.svg         Simple scalable icon

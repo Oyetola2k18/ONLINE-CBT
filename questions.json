@@ -724,6 +724,512 @@
           "answer": 3,
           "explanation": "The case analysis separates the project's objective and expected outcome from stakeholder and constraint analysis. Delivering the hostel system states the intended product result.",
           "difficulty": "hard"
+        },
+        {
+          "id": "ch1-q051",
+          "topic": "Principles and domains",
+          "question": "Which grouping follows the PMBOK overview in this lecture?",
+          "explanation": "The overview lists stewardship, team, and value as principles. Stakeholders, planning, and project work are its example domains.",
+          "difficulty": "easy",
+          "options": [
+            "Stewardship and value are principles; planning is a domain",
+            "Planning and project work are principles; stewardship is a domain",
+            "Stakeholders and project work are principles; team is a domain",
+            "Stewardship and planning are principles; value is a domain"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q052",
+          "topic": "Reference and certification",
+          "question": "A new team needs a shared reference for terminology, while one member wants recognition of foundational knowledge. Which pairing fits?",
+          "explanation": "PMBOK supplies common terminology and guidance. CAPM validates a person's foundational project management knowledge.",
+          "difficulty": "easy",
+          "options": [
+            "CAPM for the reference; governance for the certification",
+            "Governance for the reference; PMBOK for the certification",
+            "PMBOK for the reference; CAPM for the certification",
+            "CAPM for the reference; PMBOK for the certification"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q053",
+          "topic": "Kinds of project result",
+          "question": "Which list contains the types of unique output included in the lecture's project definition?",
+          "explanation": "A project may create a unique product, service, or result. Its output need not be a physical object.",
+          "difficulty": "easy",
+          "options": [
+            "A process, a phase, or a principle",
+            "A budget, a deadline, or a work limit",
+            "A product, a service, or a result",
+            "A department, a role, or a function"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q054",
+          "topic": "Operational teams",
+          "question": "An established department continuously delivers a standardized service. Which team arrangement matches the lecture's operations comparison?",
+          "explanation": "The lecture associates continuing operations with functional, stable teams. This complements its standardized, ongoing output.",
+          "difficulty": "easy",
+          "options": [
+            "A stable team within a functional department",
+            "A temporary team spanning several project functions",
+            "A changing team organized around a new deliverable",
+            "A dynamic team created for a unique service launch"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q055",
+          "topic": "Work and funding boundaries",
+          "question": "The funding for a new project is approved, but what it will produce is still vague. Which additional boundary should be defined?",
+          "explanation": "Budget approval defines a financial allocation. Scope clarifies the goals, deliverables, and tasks that define the project work.",
+          "difficulty": "easy",
+          "options": [
+            "The goals and deliverables in scope",
+            "The milestone dates in the project schedule",
+            "The financial resources in the cost limit",
+            "The authority levels in the stakeholder grid"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q056",
+          "topic": "Influence and impact",
+          "question": "Which pair of people can qualify as stakeholders under the lecture's definition?",
+          "explanation": "Stakeholders may qualify through their influence on the project or through being affected by it. Formal team membership is not required.",
+          "difficulty": "easy",
+          "options": [
+            "Only a coding employee and a paid technical consultant",
+            "An influential supplier and an affected resident",
+            "Only a team leader and a person approving the project budget",
+            "Only a funding sponsor and a formally appointed manager"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q057",
+          "topic": "Evolving professional guidance",
+          "question": "Why does the lecture describe PMBOK as evolving?",
+          "explanation": "The lecture says PMBOK evolves to reflect modern practices and value-driven delivery while providing a global professional foundation.",
+          "difficulty": "easy",
+          "options": [
+            "It preserves one unchanging method for every organizational setting",
+            "It reflects modern practices and value-driven delivery",
+            "It limits professional guidance to the first traditional lifecycle stage",
+            "It replaces all project goals with standard certification targets"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q058",
+          "topic": "CAPM assessment focus",
+          "question": "Besides knowing terminology, what does the lecture say the CAPM examination assesses?",
+          "explanation": "The examination focus is fundamentals and practical application. The credential covers a broad foundation rather than one specialist technology.",
+          "difficulty": "easy",
+          "options": [
+            "Specialist implementation of a single programming framework",
+            "Advanced management of an entire organizational portfolio",
+            "Exclusive mastery of traditional methods without Agile concepts",
+            "Practical application of project fundamentals"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q059",
+          "topic": "Complementary management",
+          "question": "Why might an organization need project management and operational management at the same time?",
+          "explanation": "The lecture describes the two disciplines as distinct but complementary: projects introduce change while operations sustain the business.",
+          "difficulty": "easy",
+          "options": [
+            "It must introduce change while sustaining current services",
+            "It must replace standardized delivery with unique outputs everywhere",
+            "It must choose a single management approach for all organizational work",
+            "It must turn all existing services into temporary assignments"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q060",
+          "topic": "High-level and detailed work",
+          "question": "Which distinction correctly separates initiation from planning in the lecture?",
+          "explanation": "Initiation defines the project at a high level and obtains authorization. Planning establishes the total scope, objectives, and detailed route to achieve them.",
+          "difficulty": "easy",
+          "options": [
+            "Initiation archives the project; planning reviews the finished deliverable",
+            "Initiation builds every task detail; planning transfers the final result",
+            "Initiation tracks actual progress; planning authorizes project existence",
+            "Initiation authorizes at high level; planning builds the roadmap"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q061",
+          "topic": "Reuse and uniqueness",
+          "question": "A contractor uses an existing house design for a new site with different local needs and a defined completion date. What is the strongest classification?",
+          "explanation": "Uniqueness requires a result to differ in some way, not that every component be invented from scratch. The site-specific outcome and defined effort support project classification.",
+          "difficulty": "medium",
+          "options": [
+            "An operation, because a definite end eliminates organizational change",
+            "An operation, because any use of a prior design makes output standard",
+            "A project, because copying a design removes the need for a unique result",
+            "A project, because a distinct result can reuse a design"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q062",
+          "topic": "Temporary assignment",
+          "question": "A receptionist is assigned to answer the usual student emails for six weeks. Why does the time limit alone fail to establish a project?",
+          "explanation": "A limited assignment period does not change the routine purpose and standardized output of the work. A project also requires a distinct outcome.",
+          "difficulty": "medium",
+          "options": [
+            "The employee needs a cross-functional title before classification",
+            "The work still sustains a routine, standardized service",
+            "The service becomes unique whenever a different employee performs it",
+            "The assignment must last at least one academic year to qualify"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q063",
+          "topic": "Project boundaries",
+          "question": "A proposed initiative says only \"improve campus services\" and lists general daily duties. What would most help establish a recognizable project?",
+          "explanation": "The lecture connects project identity to boundaries and a distinct purpose. A defined result and bounded endeavor make that identity clearer.",
+          "difficulty": "medium",
+          "options": [
+            "A statement that routine work will continue for an indefinite period",
+            "A distinct intended result with defined work boundaries",
+            "A permanent department responsible for all future service requests",
+            "A recurring daily duty list expanded to cover every service employee"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q064",
+          "topic": "CAPM education calculation",
+          "question": "Under the requirement stated in the lecture, someone with a secondary degree has completed 17 hours of project management education. How many more hours are needed?",
+          "explanation": "The lecture states 23 education hours. Subtracting the completed 17 hours leaves six additional hours.",
+          "difficulty": "medium",
+          "options": [
+            "17 additional hours",
+            "6 additional hours",
+            "23 additional hours",
+            "40 additional hours"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q065",
+          "topic": "CAPM pacing calculation",
+          "question": "Using the lecture's examination figures, what is the average time available per question?",
+          "explanation": "The stated 180 minutes divided by 150 questions gives an average of 1.2 minutes per question.",
+          "difficulty": "medium",
+          "options": [
+            "1.2 minutes per question",
+            "1.5 minutes per question",
+            "2.0 minutes per question",
+            "0.8 minutes per question"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q066",
+          "topic": "Stakeholder dimensions",
+          "question": "Two stakeholders care equally about a project, but one has greater decision authority. Which Power/Interest Grid dimension distinguishes them?",
+          "explanation": "Power represents authority, while interest represents concern. Equal concern does not imply equal authority.",
+          "difficulty": "medium",
+          "options": [
+            "Engagement, the stakeholder's participation",
+            "Time, the project's completion schedule",
+            "Power, the stakeholder's authority",
+            "Interest, the stakeholder's concern"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q067",
+          "topic": "Changing interest",
+          "question": "A stakeholder in region P becomes much more concerned about the project, while their authority stays high. Which movement best represents the change?",
+          "explanation": "Interest increases to the right, and unchanged high power keeps the stakeholder in the upper row. The movement therefore goes from P toward Q.",
+          "difficulty": "medium",
+          "options": [
+            "From P toward R down the left-hand side",
+            "From P toward S diagonally to the lower right",
+            "From P toward Q across the upper row",
+            "From Q toward S down the right-hand side"
+          ],
+          "answer": 2,
+          "image": {
+            "src": "assets/questions/stakeholders.svg",
+            "alt": "A power and interest grid. Power rises upward; interest rises to the right. P is upper left, Q upper right, R lower left, and S lower right."
+          }
+        },
+        {
+          "id": "ch1-q068",
+          "topic": "Comparing grid positions",
+          "question": "What changes when comparing region S with region Q in the displayed grid?",
+          "explanation": "S and Q are both on the high-interest side. Q is above S, so its power is higher.",
+          "difficulty": "medium",
+          "options": [
+            "Power rises while interest stays high",
+            "Power falls while stakeholder interest stays high",
+            "Interest rises while project power stays low",
+            "Interest falls while project power stays unchanged"
+          ],
+          "answer": 0,
+          "image": {
+            "src": "assets/questions/stakeholders.svg",
+            "alt": "A power and interest grid. Power rises upward; interest rises to the right. P is upper left, Q upper right, R lower left, and S lower right."
+          }
+        },
+        {
+          "id": "ch1-q069",
+          "topic": "Resource allocation diagram",
+          "question": "The project hires additional staff within a larger approved resource budget. Which labelled constraint most directly records that allocation?",
+          "explanation": "The cost definition includes the budget and human capital allocated to execution. In this diagram that allocation is represented by B.",
+          "difficulty": "medium",
+          "options": [
+            "Quality, the central performance element",
+            "A, the schedule and deadlines element",
+            "B, the budget and resources element",
+            "C, the features and deliverables element"
+          ],
+          "answer": 2,
+          "image": {
+            "src": "assets/questions/constraints.svg",
+            "alt": "A connects schedule and deadlines, B connects budget and resources, and C connects features and deliverables around quality."
+          }
+        },
+        {
+          "id": "ch1-q070",
+          "topic": "Roadmap to delivery",
+          "question": "In the displayed journey, what should stage B contribute to the work performed at stage C?",
+          "explanation": "Planning establishes the scope, objectives, and roadmap. Execution then carries out the work described by that plan.",
+          "difficulty": "medium",
+          "options": [
+            "A roadmap connecting agreed scope to the objectives",
+            "A formal archive confirming every project record is closed",
+            "A report identifying only changes after the work has been performed",
+            "A final handover transferring the completed result to operations"
+          ],
+          "answer": 0,
+          "image": {
+            "src": "assets/questions/lifecycle.svg",
+            "alt": "Five connected stages: A authorizes, B defines the roadmap, C performs work, D tracks and adjusts, and E hands over the result."
+          }
+        },
+        {
+          "id": "ch1-q071",
+          "topic": "Earlier deadline",
+          "question": "The required deliverables stay unchanged, but a sponsor asks for an earlier completion date. Which response best follows the Iron Triangle?",
+          "explanation": "Time, scope, and cost are interconnected. Compressing time while maintaining scope can create a need for different resources or costs.",
+          "difficulty": "medium",
+          "options": [
+            "The time change can be evaluated separately from the project resources",
+            "Assess the cost and resource implications",
+            "The earlier date automatically lowers the amount of allocated funding",
+            "The required deliverables become smaller without any scope decision"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q072",
+          "topic": "Constraint flexibility",
+          "question": "An orientation app must launch before student arrival and has a fixed budget. The team removes a secondary deliverable to keep the commitment feasible. Which constraint was adjusted?",
+          "explanation": "Removing a deliverable changes the boundaries of the work, which is scope. The scenario holds time and cost fixed.",
+          "difficulty": "medium",
+          "options": [
+            "The scope of the promised work",
+            "The external stakeholders' formal authority",
+            "The total financial allocation for the app",
+            "The date of the final delivery milestone"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q073",
+          "topic": "Different stakeholder interests",
+          "question": "Residents want convenient hostel access, while a supplier needs clear delivery arrangements. What should an engagement plan reflect?",
+          "explanation": "The engagement plan defines effective strategies for each stakeholder group. Different interests can require different communication and collaboration approaches.",
+          "difficulty": "medium",
+          "options": [
+            "An identical message schedule because both groups are external",
+            "Only the supplier's preferences because contracts determine all interests",
+            "The groups' different communication and collaboration needs",
+            "Only the residents' preferences because stakeholders must use the product"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q074",
+          "topic": "Register and engagement strategy",
+          "question": "A voting-project report names affected groups and records their power and interests. What additional element completes the stakeholder task described in the case exercise?",
+          "explanation": "The case exercise calls for a stakeholder register and an engagement strategy. Recording groups and their characteristics does not by itself specify how to engage them.",
+          "difficulty": "medium",
+          "options": [
+            "A decision that every group has identical communication requirements",
+            "A replacement list containing only the technical development team",
+            "A rule classifying every external stakeholder as an operational resource",
+            "A strategy for engaging those stakeholder groups"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q075",
+          "topic": "Completion records",
+          "question": "A team has handed over a completed result but has yet to preserve its project records. Which action remains part of the lecture's closing description?",
+          "explanation": "Closing includes formally completing activities, archiving records, and handing over the result. Handover alone does not complete the record-keeping element.",
+          "difficulty": "medium",
+          "options": [
+            "Redefine the project's work boundaries",
+            "Reopen the initial authorization",
+            "Archive the project documentation",
+            "Rebuild the detailed project roadmap"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q076",
+          "topic": "Shared standards and local decisions",
+          "question": "Two organizations use PMBOK guidance but assign approval authority to different roles. Which explanation best fits the lecture?",
+          "explanation": "PMBOK provides a common professional language and guidance. Governance defines who makes decisions and who is accountable in the project's organizational setting.",
+          "difficulty": "medium",
+          "options": [
+            "PMBOK assigns each role universally; governance defines technical tasks",
+            "PMBOK provides common guidance; governance defines decision roles",
+            "Governance supplies common terminology; PMBOK grants local authority",
+            "Governance replaces professional guidance; PMBOK manages external stakeholders"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q077",
+          "topic": "Power and communication",
+          "question": "A local community has strong influence over a project, although its members are outside the organization. What should the analysis record?",
+          "explanation": "Organizational location and stakeholder power are different attributes. An external community can still have influence and interests that need assessment.",
+          "difficulty": "medium",
+          "options": [
+            "Operational status because community members lack project job titles",
+            "Internal status because influence makes a group part of the team",
+            "Low interest automatically because the group is outside the organization",
+            "External status together with its relevant power and interest"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q078",
+          "topic": "Certification eligibility logic",
+          "question": "Using only the pathway stated in the lecture, which applicant clearly satisfies both listed entry requirements?",
+          "explanation": "The stated pathway requires a secondary degree or equivalent together with 23 hours of project management education. Both elements must be present.",
+          "difficulty": "medium",
+          "options": [
+            "A secondary-degree holder with 18 hours of PM education",
+            "An applicant with 23 hours of education but no secondary degree",
+            "A secondary-degree holder with 23 hours of PM education",
+            "A university-degree holder with 15 hours of PM education"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q079",
+          "topic": "Strategic value and stewardship",
+          "question": "A team can use resources carefully while still delivering an outcome with little organizational benefit. Which paired check best combines the lecture's principles?",
+          "explanation": "Stewardship concerns responsible resource management, while value concerns outcomes and realized benefits. A sound review considers both dimensions.",
+          "difficulty": "hard",
+          "options": [
+            "Assess responsible resource use and the value of the outcome",
+            "Assess the number of reports and the length of each team meeting",
+            "Assess only budget usage and the number of activities marked complete",
+            "Assess only final handover and the number of groups outside the team"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ch1-q080",
+          "topic": "Monitoring and escalation",
+          "question": "Monitoring reveals a critical change beyond the team's decision authority. Which combination of project mechanisms should guide the next response?",
+          "explanation": "Monitoring and control identify and manage changes, while governance defines escalation and decision authority. A critical issue should follow the appropriate governance route.",
+          "difficulty": "hard",
+          "options": [
+            "Use closing procedures while treating the ongoing work as complete",
+            "Use the stakeholder list as automatic approval to change every constraint",
+            "Use detailed planning as permission to bypass the defined decision roles",
+            "Use governance escalation while assessing the change impacts"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q081",
+          "topic": "Closing and continuing service",
+          "question": "Daily use of a new university system begins while the project team completes its archives and final handover records. Which interpretation best fits the lecture?",
+          "explanation": "Ongoing use sustains the service, while archiving and formal handover complete the finite project effort. The two types of management can be complementary.",
+          "difficulty": "hard",
+          "options": [
+            "The archive activities become a new project whenever operational users log in",
+            "The continuing service means the unique development effort was never a project",
+            "Operations can continue while remaining project-closing work is completed",
+            "The start of daily use converts every remaining project record into operations"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "ch1-q082",
+          "topic": "Case-study completeness",
+          "question": "A community-project analysis gives expected outcomes, a stakeholder register, and an engagement strategy, but records only its deadline under constraints. What should be added?",
+          "explanation": "The case task requires scope, time, and cost limits. A deadline covers time, leaving the scope boundaries and cost or resource allocation to describe.",
+          "difficulty": "hard",
+          "options": [
+            "The primary objectives and the project's expected results",
+            "The external stakeholder interests and collaboration strategy",
+            "The internal stakeholders and their named project roles",
+            "The work boundaries and financial-resource limits"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "ch1-q083",
+          "topic": "Governance diagnosis",
+          "question": "Project policies state who decides and who is accountable, but give no route for issues requiring higher management. Which governance gap remains?",
+          "explanation": "Clear roles and responsibilities do not by themselves establish escalation. Governance must also define how and when critical issues move to higher management.",
+          "difficulty": "hard",
+          "options": [
+            "Which work packages should define the project deliverable hierarchy",
+            "How and when critical issues should be escalated",
+            "Which lifecycle activity should replace the need for formal decisions",
+            "How the organization should rename its external stakeholder groups"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q084",
+          "topic": "Stakeholder and constraint review",
+          "question": "A proposed hostel-system change benefits residents but affects the budget and completion date. Which assessment best follows the case-study approach?",
+          "explanation": "The case exercise asks for stakeholder interests and power as well as the three constraints. Support from one group does not remove the need to assess the wider implications.",
+          "difficulty": "hard",
+          "options": [
+            "Consider resident interest as approval to preserve every existing commitment",
+            "Consider stakeholder interests alongside scope, time, and cost effects",
+            "Consider the budget alone because the intended users already favor the change",
+            "Consider the completion date alone because stakeholder benefits guarantee value"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ch1-q085",
+          "topic": "Principles, domains, and governance",
+          "question": "Which mapping assigns each management concern to the appropriate lecture concept?",
+          "explanation": "Stewardship guides responsible use of resources, the planning domain organizes and coordinates work, and governance defines decision-making and accountability.",
+          "difficulty": "hard",
+          "options": [
+            "Resources responsibly: planning; coordinate work: governance; decision authority: stewardship",
+            "Resources responsibly: governance; coordinate work: stewardship; decision authority: planning",
+            "Resources responsibly: stakeholders; coordinate work: value; decision authority: project work",
+            "Resources responsibly: stewardship; coordinate work: planning; decision authority: governance"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -1602,6 +2108,664 @@
           "answer": 0,
           "explanation": "The knowledge-area table assigns overall coordination to Integration Management and effective information flow to Communications Management.",
           "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q061",
+          "topic": "Charter appointment",
+          "question": "The sponsor has approved a project, but the team is unsure who its Project Manager is. Which document should first resolve that uncertainty?",
+          "options": [
+            "The work breakdown structure",
+            "The project charter",
+            "The risk assessment register",
+            "The activity dependency diagram"
+          ],
+          "answer": 1,
+          "explanation": "The charter identifies the Project Manager as well as authorizing the project and stating high-level objectives.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q062",
+          "topic": "High-level objectives",
+          "question": "Which entry best matches the level of objective expected in a project charter?",
+          "options": [
+            "Provide a functioning campus event service",
+            "Specify the exact daily sequence for each work package",
+            "Complete task V17 between 09:00 and 11:00",
+            "Assign every installation task to a named technician"
+          ],
+          "answer": 0,
+          "explanation": "The charter outlines high-level objectives. Detailed tasks and daily work arrangements belong to subsequent planning and execution.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q063",
+          "topic": "Waterfall flow",
+          "question": "What feature of the traditional approach gives the Waterfall model its name?",
+          "options": [
+            "Work moves between stakeholders according to their influence",
+            "Work flows downward through successive phases",
+            "Work branches into independent packages of equal size",
+            "Work cycles repeatedly through daily review meetings"
+          ],
+          "answer": 1,
+          "explanation": "The name reflects the sequential, downward flow of activities from one phase to another, like cascading water.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q064",
+          "topic": "Process and knowledge dimensions",
+          "question": "Which pairing correctly identifies a process group followed by a knowledge area?",
+          "options": [
+            "Project Resource Management; Closing",
+            "Planning; Project Cost Management",
+            "Project Procurement Management; Initiating",
+            "Project Scope Management; Executing"
+          ],
+          "answer": 1,
+          "explanation": "Planning is one of the five process groups, while Cost Management is one of the ten knowledge areas.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q065",
+          "topic": "Whole-project scope",
+          "question": "In the event hierarchy, what does University Event represent?",
+          "options": [
+            "A Level 2 venue work package",
+            "A Level 1 catering deliverable",
+            "The Level 0 project scope",
+            "The final activity in the event schedule"
+          ],
+          "answer": 2,
+          "explanation": "The class activity defines Level 0 as the entire University Event, above the major deliverable categories.",
+          "difficulty": "easy",
+          "image": {
+            "src": "assets/questions/event-wbs.svg",
+            "alt": "University Event branches into Venue, Marketing, Logistics, and Catering. Venue branches into Booking, Layout, and AV setup."
+          }
+        },
+        {
+          "id": "ch2-q066",
+          "topic": "Parent and child deliverables",
+          "question": "Which interpretation of the event hierarchy is correct?",
+          "options": [
+            "Venue, Marketing, and Logistics belong under Booking",
+            "Booking, Layout, and AV setup belong under Venue",
+            "Booking, Venue, and University Event are parallel categories",
+            "Catering, Layout, and Marketing belong under AV setup"
+          ],
+          "answer": 1,
+          "explanation": "The diagram decomposes Venue into Booking, Layout, and AV setup. Its links represent increasingly detailed components of that part of scope.",
+          "difficulty": "easy",
+          "image": {
+            "src": "assets/questions/event-wbs.svg",
+            "alt": "University Event branches into Venue, Marketing, Logistics, and Catering. Venue branches into Booking, Layout, and AV setup."
+          }
+        },
+        {
+          "id": "ch2-q067",
+          "topic": "Estimation inputs",
+          "question": "A team is about to estimate activity durations. Which information does the lecture say should inform those estimates?",
+          "options": [
+            "Available resources and historical data",
+            "Stakeholder names and engagement labels",
+            "Final handover dates and lessons headings",
+            "Contract signatures and archive locations"
+          ],
+          "answer": 0,
+          "explanation": "Duration estimation considers the resources available for an activity and historical information about similar work.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q068",
+          "topic": "Resource and procurement boundaries",
+          "question": "Which pairing separates obtaining an outside service from managing the internal team?",
+          "options": [
+            "Stakeholder management for the service; scope control for the team",
+            "Procurement for the service; resource management for the team",
+            "Communications for the service; quality management for the team",
+            "Resource management for the service; procurement for the team"
+          ],
+          "answer": 1,
+          "explanation": "Procurement acquires products and services from external suppliers, while Resource Management manages people and physical resources.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q069",
+          "topic": "Schedule communication",
+          "question": "A sponsor needs a quick view of planned dates and overlapping activities. Which output is most suitable?",
+          "options": [
+            "A hierarchy of project deliverables",
+            "A central register of assessed risks",
+            "A charter listing high-level objectives",
+            "A Gantt chart of the schedule"
+          ],
+          "answer": 3,
+          "explanation": "A Gantt chart communicates activity timing, overlaps, and progress at a glance, making a complex schedule easier to understand.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q070",
+          "topic": "Proactive risk work",
+          "question": "When should a team begin identifying possible threats and opportunities under the lecture's risk approach?",
+          "options": [
+            "Before the potential events occur",
+            "After initial cost variances appear",
+            "After damage requires corrective action",
+            "After an event prevents a scheduled activity"
+          ],
+          "answer": 0,
+          "explanation": "Risk management is proactive: the team anticipates uncertain events and prepares responses before they occur.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q071",
+          "topic": "From identification to assessment",
+          "question": "A team has brainstormed a list of possible project risks. What should it examine to assess those entries?",
+          "options": [
+            "Their activity durations and dependencies",
+            "Their resource costs and availability",
+            "Their stakeholder authority and interest",
+            "Their likelihood and consequences"
+          ],
+          "answer": 3,
+          "explanation": "After risks are identified, assessment evaluates probability and impact so the team can understand their significance.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q072",
+          "topic": "Balanced lessons",
+          "question": "A closing report records only what failed and omits successful practices. What would make its lessons more useful?",
+          "options": [
+            "Summarize only the final delivery results",
+            "Include practices that worked as well",
+            "Concentrate on failure causes alone",
+            "Keep successes as informal team recollections"
+          ],
+          "answer": 1,
+          "explanation": "The lecture asks teams to document successes and failures, allowing future projects to repeat effective practices and avoid problems.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q073",
+          "topic": "Parallel management work",
+          "question": "Technicians install equipment while the manager compares progress with the baseline. Which interpretation fits the lecture?",
+          "options": [
+            "Monitoring must wait until the installation work is complete",
+            "Closing has replaced the need for project execution",
+            "Planning ends only after all equipment is installed",
+            "Execution and control are happening together"
+          ],
+          "answer": 3,
+          "explanation": "Execution carries out the plan while control tracks performance and guides adjustments. The lecture presents these as simultaneous responsibilities.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q074",
+          "topic": "Charter to detailed planning",
+          "question": "The sponsor has signed the charter and identified the manager. Which output now develops how scope, schedule, and cost will be managed together?",
+          "options": [
+            "The final contract closeout statement",
+            "The archived list of lessons from the project",
+            "The integrated management plan",
+            "The completed product handover record"
+          ],
+          "answer": 2,
+          "explanation": "The charter supplies authorization and high-level direction; the management plan develops the integrated blueprint for managing the work.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch2-q075",
+          "topic": "Opportunity recognition",
+          "question": "An uncertain supplier improvement could shorten delivery and benefit the project. How should the team treat this possibility?",
+          "options": [
+            "As a potential positive risk to assess",
+            "As a final result that belongs only in the closure archive",
+            "As a completed schedule variance to correct",
+            "As proof that the management plan is already obsolete"
+          ],
+          "answer": 0,
+          "explanation": "Risk management includes opportunities as well as threats. An uncertain beneficial event can be identified and assessed before it occurs.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q076",
+          "topic": "Cost and quality diagnosis",
+          "question": "A deliverable meets its required standards but costs more than estimated. Which distinction best describes the concern?",
+          "options": [
+            "Cost is over estimate; quality falls below standards",
+            "Cost is within estimate; quality falls below standards",
+            "Cost is within estimate; quality meets standards",
+            "Cost is over estimate; quality meets standards"
+          ],
+          "answer": 3,
+          "explanation": "Cost Management controls costs, while Quality Management addresses required standards. The deliverable meets those standards despite exceeding the cost estimate.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q077",
+          "topic": "Supplier timing",
+          "question": "A needed item must be purchased externally, and its arrival affects the activity timeline. Which areas most directly address these two issues?",
+          "options": [
+            "Scope and stakeholder management",
+            "Procurement and schedule management",
+            "Resource and communications management",
+            "Quality and project integration management"
+          ],
+          "answer": 1,
+          "explanation": "Procurement addresses the external acquisition, while Schedule Management addresses its effect on project timing.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q078",
+          "topic": "Expectations beyond information",
+          "question": "Reports reach customers on time, but customers still disagree about what the project will deliver. What needs more direct attention?",
+          "options": [
+            "Engaging customers around their expectations",
+            "Adding more delivery dates to the same reporting template",
+            "Treating message transmission as proof of stakeholder alignment",
+            "Moving completed reports into the final project archive"
+          ],
+          "answer": 0,
+          "explanation": "Effective information flow alone does not guarantee aligned expectations. Stakeholder Management specifically addresses engagement and stakeholder expectations.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q079",
+          "topic": "Integrated planning coherence",
+          "question": "A scope revision is approved, but the schedule and cost portions of the management plan still describe the old work. What is the planning problem?",
+          "options": [
+            "The new scope automatically guarantees a lower project budget",
+            "The risk register has become a replacement for the schedule",
+            "The integrated blueprint is inconsistent",
+            "The original charter has ceased to authorize the project"
+          ],
+          "answer": 2,
+          "explanation": "The management plan integrates scope, schedule, and cost. Its connected components need to reflect the work the project is now authorized to perform.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q080",
+          "topic": "Baseline integrity",
+          "question": "A manager overwrites the planned dates with actual dates before comparing progress. What useful control information is lost?",
+          "options": [
+            "The difference between the plan and actual performance",
+            "The complete hierarchy of deliverables in the agreed scope",
+            "The supplier responsibilities recorded in closed contracts",
+            "The formal identity of the Project Sponsor in the charter"
+          ],
+          "answer": 0,
+          "explanation": "Performance tracking needs a planned-versus-actual comparison. Replacing the reference dates with actuals conceals the variance that control is intended to reveal.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q081",
+          "topic": "From tracking to action",
+          "question": "A progress report identifies slippage but offers no response. What additional control work would help the project recover?",
+          "options": [
+            "Repeat the same report without changing future work",
+            "Replace the WBS with a list of stakeholder concerns",
+            "Wait for closure before considering any schedule response",
+            "Plan adjustments to improve future performance"
+          ],
+          "answer": 3,
+          "explanation": "Tracking reveals the deviation, while corrective action changes future performance to bring it back toward the plan.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q082",
+          "topic": "Risk statement interpretation",
+          "question": "A register entry says equipment failure is unlikely but would seriously disrupt delivery. Which assessment is consistent with that description?",
+          "options": [
+            "High probability with low impact",
+            "High probability with low uncertainty",
+            "Low probability with high impact",
+            "Low impact with high schedule flexibility"
+          ],
+          "answer": 2,
+          "explanation": "Unlikely describes low probability, while serious disruption describes high impact. These are separate assessment dimensions.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q083",
+          "topic": "Risk work sequence",
+          "question": "Which order turns an initial risk discussion into focused attention on the most significant entries?",
+          "options": [
+            "Identify risks, assess them, then prioritize them",
+            "Assess risks, prioritize them, then identify them",
+            "Identify risks, prioritize them, then assess them",
+            "Prioritize risks, identify them, then assess them"
+          ],
+          "answer": 0,
+          "explanation": "The lecture's process identifies risks, assesses probability and impact, then prioritizes risks requiring attention.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q084",
+          "topic": "Shared risk tracking",
+          "question": "Team members keep separate risk lists that disagree about assessments and owners. Which change best follows the lecture's tool guidance?",
+          "options": [
+            "Use the charter as the detailed record of every risk response",
+            "Maintain a central risk register for the team",
+            "Move future risks into the completed-project lessons archive",
+            "Replace every risk entry with a bar on the Gantt chart"
+          ],
+          "answer": 1,
+          "explanation": "A risk register provides a central log of identified risks, their assessments, and assigned owners, giving the team a shared tracking record.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q085",
+          "topic": "Contingency trigger",
+          "question": "A risk event occurs and the team already has a pre-defined response for that event. What is the most direct next step?",
+          "options": [
+            "Reopen identification before using the prepared response",
+            "Defer the response until the next routine progress review",
+            "Replace the prepared response with acceptance by default",
+            "Carry out the prepared contingency actions"
+          ],
+          "answer": 3,
+          "explanation": "Contingency plans specify actions to take if their associated risk event actually occurs. The event triggers use of those prepared actions.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q086",
+          "topic": "Decomposition sufficiency",
+          "question": "A WBS component is still too broad for a meaningful cost or duration estimate. What planning action best fits the lecture?",
+          "options": [
+            "Treat the broad component as a completed work package",
+            "Decompose it into more manageable components",
+            "Move it outside project scope because its estimate is uncertain",
+            "Add calendar bars before deciding what its work includes"
+          ],
+          "answer": 1,
+          "explanation": "Decomposition should produce manageable work packages at a level where cost and duration can be estimated.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q087",
+          "topic": "Deliverable to action mapping",
+          "question": "The WBS contains an approved seating layout. Which planning step identifies the actions needed to produce that layout?",
+          "options": [
+            "Activity definition from the work package",
+            "Product handover to the event's operational staff",
+            "Risk prioritization from probability and impact",
+            "Administrative closure of the finished project"
+          ],
+          "answer": 0,
+          "explanation": "Activity definition translates WBS deliverables into the specific actions required to create them.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q088",
+          "topic": "Changed estimating conditions",
+          "question": "An old activity duration is available, but the current project's resources differ. How should the team use the old figure?",
+          "options": [
+            "Copy it directly because historical data fixes the new duration",
+            "Ignore both the old duration and current resource information",
+            "Consider it alongside current resource information",
+            "Replace duration estimation with stakeholder expectation rankings"
+          ],
+          "answer": 2,
+          "explanation": "The lecture bases duration estimates on resources and historical data. Historical experience is an input to judgment rather than a guarantee that current conditions are identical.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q089",
+          "topic": "Missing logical relationships",
+          "question": "A task list has duration estimates, but no predecessors or relationships have been identified. What is needed to establish its logical flow?",
+          "options": [
+            "Final product verification and handover",
+            "Sequencing of activities",
+            "Stakeholder expectation management",
+            "Administrative closure planning"
+          ],
+          "answer": 1,
+          "explanation": "Activity sequencing identifies predecessors, relationships, and logical constraints. Durations alone do not establish which activities depend on others.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q090",
+          "topic": "Comparing bar durations",
+          "question": "Which activity occupies the longest time span in the illustrated schedule?",
+          "options": [
+            "Research",
+            "Design",
+            "Build",
+            "Test"
+          ],
+          "answer": 2,
+          "explanation": "Build spans three weeks, compared with two weeks each for Research and Design and one week for Test.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/schedule.svg",
+            "alt": "Time chart with research in weeks 1–2, design in weeks 3–4, build in weeks 4–6, test in week 6, and a diamond at the end."
+          }
+        },
+        {
+          "id": "ch2-q091",
+          "topic": "Schedule evidence limits",
+          "question": "The displayed bars show activity durations and overlaps but no dependency arrows. What extra information is needed to identify a critical path?",
+          "options": [
+            "The dependency relationships between activities",
+            "The final archive location chosen for the schedule file",
+            "The stakeholder engagement level assigned to each activity",
+            "The exact job titles of all people attending progress meetings"
+          ],
+          "answer": 0,
+          "explanation": "The critical path is a sequence of dependent tasks. Duration bars alone do not establish the dependency network needed for that analysis.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/schedule.svg",
+            "alt": "Time chart with research in weeks 1–2, design in weeks 3–4, build in weeks 4–6, test in week 6, and a diamond at the end."
+          }
+        },
+        {
+          "id": "ch2-q092",
+          "topic": "Alternative WBS representation",
+          "question": "A team submits an indented deliverable list instead of a tree diagram. What should determine whether it serves the WBS exercise?",
+          "options": [
+            "Whether every entry includes the same activity start date",
+            "Whether each item names an external supplier before a deliverable",
+            "Whether it replaces nouns with a chronological list of verbs",
+            "Whether it preserves the scope hierarchy and required outputs"
+          ],
+          "answer": 3,
+          "explanation": "The activity accepts a hierarchical tree or an indented list. The representation must still show the decomposition and cover the required scope.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q093",
+          "topic": "Two closure functions",
+          "question": "A supplier's contract is finalized, and the customer receives the finished system. Which pairing correctly describes these actions?",
+          "options": [
+            "Resource development; integrated change control",
+            "Risk identification; activity sequencing",
+            "Administrative closure; product handover",
+            "Product handover; administrative closure"
+          ],
+          "answer": 2,
+          "explanation": "Finalizing contracts belongs to administrative closure. Transferring the finished result to the customer is product handover.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q094",
+          "topic": "Risk owner interpretation",
+          "question": "What does assigning an owner to a risk entry most directly provide?",
+          "options": [
+            "A replacement for assessing the risk's possible consequences",
+            "An automatic authorization to change every project deliverable",
+            "A named person for responsibility and follow-up",
+            "A guarantee that the risk's probability has become zero"
+          ],
+          "answer": 2,
+          "explanation": "The register records assigned owners so responsibility for a risk is visible. Naming an owner does not itself remove exposure or approve project changes.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q095",
+          "topic": "Scope detail versus schedule detail",
+          "question": "A WBS adds Booking, Layout, and AV setup beneath Venue. How does this improvement differ from adding dates to those items?",
+          "options": [
+            "It clarifies scope components rather than their calendar timing",
+            "It measures actual progress rather than the planned project scope",
+            "It assigns risk responses rather than defining project deliverables",
+            "It finalizes external contracts rather than organizing required outputs"
+          ],
+          "answer": 0,
+          "explanation": "WBS decomposition gives a more detailed definition of what the project must produce. Calendar dates describe when activities occur in a schedule.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q096",
+          "topic": "Scope completeness and extra work",
+          "question": "A team adds unapproved future enhancements to the WBS, arguing that the 100% Rule includes everything the product might ever need. How should this be corrected?",
+          "options": [
+            "Treat every proposed enhancement as an authorized work package",
+            "Cover all future enhancements before estimating the current work",
+            "Expand the approved scope whenever a new deliverable is listed",
+            "Cover the defined scope and review additions as changes"
+          ],
+          "answer": 3,
+          "explanation": "The 100% Rule covers all work defined by the project scope. It does not automatically authorize future enhancements, which need appropriate change review.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch2-q097",
+          "topic": "Comparing schedule improvements",
+          "question": "Consider two separate changes to the displayed network: shorten D by one day, or shorten B by one day. Which comparison is correct?",
+          "options": [
+            "Shorter D gives 8 days; shorter B gives 8 days",
+            "Shorter D gives 8 days; shorter B leaves 9 days",
+            "Shorter D leaves 9 days; shorter B gives 8 days",
+            "Shorter D gives 7 days; shorter B leaves 9 days"
+          ],
+          "answer": 1,
+          "explanation": "Shortening D reduces the controlling A–D–E path from 9 to 8 days. Shortening B only reduces the already shorter B–C path, leaving the 9-day project finish unchanged.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/network.svg",
+            "alt": "Two independent paths from Start to Finish: A, D, E take 3 days each; B takes 2 days then C takes 4 days."
+          }
+        },
+        {
+          "id": "ch2-q098",
+          "topic": "Changing critical path",
+          "question": "In the shown network, D grows by two days and C grows by six days. Which path now determines the finish?",
+          "options": [
+            "A–D–E determines a 12-day finish",
+            "A–D–E determines an 11-day finish",
+            "B–C determines an 11-day finish",
+            "B–C determines a 12-day finish"
+          ],
+          "answer": 3,
+          "explanation": "A–D–E becomes 3 + 5 + 3 = 11 days, while B–C becomes 2 + 10 = 12 days. The longer B–C path now controls completion.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/network.svg",
+            "alt": "Two independent paths from Start to Finish: A, D, E take 3 days each; B takes 2 days then C takes 4 days."
+          }
+        },
+        {
+          "id": "ch2-q099",
+          "topic": "Multiple controlling paths",
+          "question": "If A, D, and E each take two days while B and C retain their shown durations, what follows?",
+          "options": [
+            "A–D–E takes 6 days and B–C retains 3 days of slack",
+            "B–C takes 6 days and A–D–E retains 3 days of slack",
+            "Both paths take 6 days but only the upper path controls completion",
+            "Both paths take 6 days and control completion"
+          ],
+          "answer": 3,
+          "explanation": "A–D–E becomes 2 + 2 + 2 = 6 days, matching B–C at 2 + 4 = 6 days. A delay on either equal-length path can then delay completion.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/network.svg",
+            "alt": "Two independent paths from Start to Finish: A, D, E take 3 days each; B takes 2 days then C takes 4 days."
+          }
+        },
+        {
+          "id": "ch2-q100",
+          "topic": "Approved scope propagation",
+          "question": "A new event deliverable has been approved through change control. Which follow-through best connects scope planning to the schedule?",
+          "options": [
+            "Add a milestone at project closure, treating it as the entire new deliverable",
+            "Update only the charter title, leaving the activity list and dates unchanged",
+            "Update the WBS, define its activities, then sequence and estimate them",
+            "Record the approval as a lesson learned, deferring its work until handover"
+          ],
+          "answer": 2,
+          "explanation": "Approved scope needs to be reflected in the WBS and translated into activities with dependencies and duration estimates so the plan stays integrated.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch2-q101",
+          "topic": "Risk on a flexible path",
+          "question": "A network has a 9-day critical path and a separate 6-day path. A likely risk could add five days to the shorter path. How should the manager assess that risk?",
+          "options": [
+            "It must leave completion at 9 days because some float exists",
+            "It can be ignored because the affected path was originally noncritical",
+            "It must add five days to every path because the risk has high impact",
+            "It could make the shorter path control an 11-day finish"
+          ],
+          "answer": 3,
+          "explanation": "The affected path could become 6 + 5 = 11 days, longer than the original critical path. Schedule flexibility does not remove the need to assess a potentially high-impact risk.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch2-q102",
+          "topic": "Actual performance and future uncertainty",
+          "question": "A report contains a task that already finished late and a possible future equipment failure. Which treatment best matches the two types of information?",
+          "options": [
+            "Treat both entries as approved scope changes and replace the existing baseline",
+            "Assess the completed delay only as a future risk and ignore the possible failure",
+            "Track the delay as actual performance and assess the failure as a risk",
+            "Treat both entries as completed lessons and defer all action until closure"
+          ],
+          "answer": 2,
+          "explanation": "Performance control compares actual results with the plan, while risk management identifies and assesses uncertain future events.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch2-q103",
+          "topic": "Cross-area coordination",
+          "question": "Equipment is available, but a revised purchase date no longer matches installation staffing or the schedule. Which management need connects these separate decisions?",
+          "options": [
+            "Integration across procurement, resources, and timing",
+            "Administrative archiving before any installation work can continue",
+            "Stakeholder identification as the only remaining planning activity",
+            "Quality inspection as a replacement for all schedule coordination"
+          ],
+          "answer": 0,
+          "explanation": "The knowledge areas address different concerns, while Integration Management coordinates project activities so their decisions work together.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch2-q104",
+          "topic": "Recovery versus reauthorization",
+          "question": "A team remains within the approved scope but is falling behind its schedule. Which response fits ongoing control rather than starting authorization again?",
+          "options": [
+            "Assume the delay grants approval to change all scope boundaries",
+            "Replace the charter before comparing actual and planned progress",
+            "Assess corrective action against the existing plan",
+            "Close the project records before deciding how to recover performance"
+          ],
+          "answer": 2,
+          "explanation": "The project is already authorized. Control identifies the variance and develops corrective adjustments, with any requested plan changes handled through change control.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch2-q105",
+          "topic": "Learning across projects",
+          "question": "A completed event records why its setup activities took longer than expected. A later event uses that record while estimating durations. Which link is illustrated?",
+          "options": [
+            "Closure learning informs later project planning",
+            "Product handover replaces later activity sequencing",
+            "Team acknowledgment removes the need for future estimates",
+            "Contract finalization authorizes the later event's scope"
+          ],
+          "answer": 0,
+          "explanation": "Closure captures experience to improve future projects, while duration estimation can use historical data. The later team is turning lessons into a better planning input.",
+          "difficulty": "hard"
         }
       ]
     },
@@ -2315,6 +3479,508 @@
           ],
           "answer": 2,
           "explanation": "The lecture defines Agile as a mindset demonstrated through iterative value, feedback, and empowered teams. Tools alone do not establish those behaviors.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch3-q051",
+          "topic": "Rework exposure",
+          "question": "In Workflow A, a misunderstanding in Plan is discovered only during Review. Why can correction be especially expensive?",
+          "options": [
+            "Earlier completed work may need to be revisited",
+            "The effort is limited to recording requirements for future projects",
+            "The customer has already received several independent releases",
+            "Earlier phases can be corrected without changing any later work"
+          ],
+          "answer": 0,
+          "explanation": "Linear rigidity makes changes to completed phases difficult and expensive. Late discovery can therefore require revisiting earlier work.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/workflows.svg",
+            "alt": "Workflow A moves once through Plan, Create, Review, Release. Workflow B repeats plan, create, and review with three small releases and feedback loops."
+          }
+        },
+        {
+          "id": "ch3-q052",
+          "topic": "Two failure mechanisms",
+          "question": "A customer waits a year for value and then discovers the final product solves the wrong problem. Which two limitations are illustrated?",
+          "options": [
+            "Frequent delivery and unclear stakeholder authority",
+            "Linear rigidity and sustainable development",
+            "Delayed value and big-bang risk",
+            "Assumed certainty and technical excellence"
+          ],
+          "answer": 2,
+          "explanation": "Waiting for the final delivery illustrates delayed value. Discovering a fundamental mismatch only at the end illustrates big-bang risk.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q053",
+          "topic": "Learning from feedback",
+          "question": "Users change a requirement after trying an early release. How should this evidence affect the team's understanding of requirements?",
+          "options": [
+            "Treat stakeholder interaction as a substitute for further development",
+            "Treat requirements as capable of emerging through use",
+            "Treat the original requirements as the only valid customer evidence",
+            "Treat feedback as proof that all early releases should be stopped"
+          ],
+          "answer": 1,
+          "explanation": "The lecture explains that requirements often emerge during a project. Early use and feedback can reveal needs that were unclear upfront.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q054",
+          "topic": "VUCA combinations",
+          "question": "A service connects many interdependent systems, and stakeholders disagree about what a new market signal means. Which VUCA pair fits?",
+          "options": [
+            "Volatility and ambiguity",
+            "Volatility and uncertainty",
+            "Volatility and complexity",
+            "Complexity and ambiguity"
+          ],
+          "answer": 3,
+          "explanation": "Interconnected systems create complexity, while unclear interpretation of a signal creates ambiguity. These describe different sources of difficulty.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q055",
+          "topic": "Adaptive response",
+          "question": "A team faces unstable demand, weak forecasts, and emerging user needs. Which delivery arrangement best addresses these conditions together?",
+          "options": [
+            "Extend initial planning until all future customer needs are certain",
+            "Increase report frequency while retaining one final product delivery",
+            "Use short working releases to learn and adjust",
+            "Freeze requirements and postpone product inspection until completion"
+          ],
+          "answer": 2,
+          "explanation": "Small working releases and stakeholder feedback provide information for adaptation when volatility, uncertainty, and emerging needs undermine fixed predictions.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch3-q056",
+          "topic": "Historical sequence",
+          "question": "Which sequence matches the evolution described in the lecture?",
+          "options": [
+            "Lightweight methods developed before the shared Manifesto",
+            "The Snowbird meeting replaced all earlier development experience",
+            "The Agile Alliance created Waterfall before introducing Scrum",
+            "The Manifesto appeared before any lightweight development methods"
+          ],
+          "answer": 0,
+          "explanation": "Scrum, XP, and DSDM existed in the pre-2001 lightweight era. The 2001 meeting then sought common ground among practitioners.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q057",
+          "topic": "Historical motivation",
+          "question": "Why did practitioners seek common ground at Snowbird?",
+          "options": [
+            "They wanted shared direction beyond heavy bureaucracy",
+            "They wanted one mandatory development tool for every software team",
+            "They wanted to replace software delivery with certification standards",
+            "They wanted a complete prediction of every future market requirement"
+          ],
+          "answer": 0,
+          "explanation": "The history describes dissatisfaction with documentation-heavy approaches and a search for a better shared way of working.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q058",
+          "topic": "Values and methods",
+          "question": "What would be a reasonable use of the Manifesto when choosing a team's practices?",
+          "options": [
+            "Use it as a fixed task sequence that every product must follow",
+            "Use it as a complete inventory of mandatory software tools",
+            "Use it as a replacement for discussion of actual customer needs",
+            "Use its values to judge how practices support delivery"
+          ],
+          "answer": 3,
+          "explanation": "The lecture treats Agile as a mindset and the Manifesto as shared values. Those values guide practices rather than prescribe one complete method.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q059",
+          "topic": "Usability and desirability",
+          "question": "A release works technically, but users say it solves a low-priority problem. Which additional emphasis is most directly needed?",
+          "options": [
+            "Customer collaboration about valuable needs",
+            "Stricter reliance on the originally negotiated feature list",
+            "More authority for the development team's preferred tool choices",
+            "More comprehensive records of completed technical tasks"
+          ],
+          "answer": 0,
+          "explanation": "Working software provides evidence of progress, while customer collaboration and feedback help ensure that the progress delivers what users actually value.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q060",
+          "topic": "Contract collaboration",
+          "question": "A contract exists, but customer discussions reveal a better route to the desired benefit. Which behavior fits the Manifesto?",
+          "options": [
+            "Stop all customer conversations until the original scope is delivered",
+            "Treat the signed wording as the only permitted source of learning",
+            "Discard every existing agreement before discussing the new benefit",
+            "Collaborate on the new information and its implications"
+          ],
+          "answer": 3,
+          "explanation": "Customer collaboration receives greater emphasis than contract negotiation. This supports working together on new information while recognizing that agreements can still have value.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q061",
+          "topic": "Tools serving people",
+          "question": "A shared tool creates confusion about a requirement. Which first response best fits the people-related value?",
+          "options": [
+            "Have the people clarify the requirement together",
+            "Require every discussion to wait for a replacement software platform",
+            "Treat correct tool usage as stronger evidence than shared understanding",
+            "Add more reporting fields before allowing the participants to interact"
+          ],
+          "answer": 0,
+          "explanation": "Individuals and interactions are valued over processes and tools. Clarifying the requirement together addresses the misunderstanding directly.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q062",
+          "topic": "Two delivery rhythms",
+          "question": "Business people and Developers work together daily, while working software is delivered every few weeks. How does this fit the principles?",
+          "options": [
+            "It meets delivery guidance but requires daily product releases",
+            "It meets both collaboration and delivery guidance",
+            "It meets collaboration guidance but should stop daily contact",
+            "It meets neither principle because all work must finish before release"
+          ],
+          "answer": 1,
+          "explanation": "The principles call for daily business–Developer collaboration and frequent working-software delivery over weeks to months. Those are different activities with different rhythms.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q063",
+          "topic": "Useful increment",
+          "question": "For Small release 1 in Workflow B, which output best demonstrates iterative delivery of value?",
+          "options": [
+            "A detailed plan for every feature of the finished application",
+            "A completed database layer that users cannot yet use",
+            "A collection of partially coded components awaiting final integration",
+            "A usable feature meeting an actual user need"
+          ],
+          "answer": 3,
+          "explanation": "Iterative delivery aims to provide useful value early. A usable feature is stronger evidence than completed internal parts that provide no working result yet.",
+          "difficulty": "easy",
+          "image": {
+            "src": "assets/questions/workflows.svg",
+            "alt": "Workflow A moves once through Plan, Create, Review, Release. Workflow B repeats plan, create, and review with three small releases and feedback loops."
+          }
+        },
+        {
+          "id": "ch3-q064",
+          "topic": "Competitive change",
+          "question": "Which late discovery best illustrates the competitive advantage described by the welcome-change principle?",
+          "options": [
+            "A stakeholder requests a different meeting room for future discussions",
+            "A newly important user need can improve the product's value",
+            "A revised internal report template requires more administrative fields",
+            "A preferred coding tool becomes fashionable within the delivery team"
+          ],
+          "answer": 1,
+          "explanation": "The principle harnesses changing requirements for the customer's competitive advantage. A newly important user need connects the change to product value.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q065",
+          "topic": "Business collaboration",
+          "question": "Business staff write requirements once and then avoid Developers until acceptance. What does daily collaboration add?",
+          "options": [
+            "Shared understanding while decisions are still being made",
+            "A requirement that business staff personally perform every technical task",
+            "A guarantee that the initial requirement list will never need revision",
+            "A replacement for Developers' responsibility to build working software"
+          ],
+          "answer": 0,
+          "explanation": "Daily collaboration maintains alignment throughout the project, allowing business knowledge and development understanding to meet as decisions arise.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q066",
+          "topic": "Support and trust",
+          "question": "A motivated team has responsibility but lacks useful support and cannot make decisions. Which improvement matches the people principle?",
+          "options": [
+            "Replace the team with additional approval and reporting procedures",
+            "Provide an enabling environment and genuine trust",
+            "Increase personal responsibility while retaining every external decision",
+            "Remove all delivery goals so the team can avoid shared expectations"
+          ],
+          "answer": 1,
+          "explanation": "The principle combines motivated people with the environment, support, and trust they need to get the work done.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q067",
+          "topic": "Communication repair",
+          "question": "A technical misunderstanding has survived several written exchanges. Which next step most closely follows the communication principle?",
+          "options": [
+            "Use a direct face-to-face conversation",
+            "Wait for the final product acceptance review",
+            "Continue through management reporting levels",
+            "Add another written contract clarification"
+          ],
+          "answer": 0,
+          "explanation": "The lecture identifies face-to-face conversation as the most efficient and effective method of conveying information within a development team.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q068",
+          "topic": "Shared sustainable pace",
+          "question": "Developers can maintain the pace, but users are overwhelmed by the involvement demanded of them. How should sustainability be judged?",
+          "options": [
+            "Consider only whether Developers can sustain their current working hours",
+            "Measure sustainability solely through the total number of delivered features",
+            "Assume the pace is sustainable whenever releases are completed on time",
+            "Consider whether all involved groups can maintain it"
+          ],
+          "answer": 3,
+          "explanation": "The principle explicitly includes sponsors, Developers, and users maintaining a constant pace indefinitely. Sustainability is broader than developer hours alone.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q069",
+          "topic": "Design and learning",
+          "question": "A team receives useful feedback but each change becomes increasingly difficult because of poor design. Which causal conclusion fits the principles?",
+          "options": [
+            "Changing requirements prove that customer collaboration should be suspended",
+            "More initial documentation would guarantee that no changes are needed",
+            "Weak design is reducing the team's ability to adapt",
+            "Frequent feedback makes technical excellence unnecessary for the product"
+          ],
+          "answer": 2,
+          "explanation": "Technical excellence and good design enhance agility by making systems easier to change. Feedback has less practical value if the product cannot adapt effectively.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch3-q070",
+          "topic": "Avoiding unnecessary work",
+          "question": "A team can build a requested feature, but discussion shows it adds no useful benefit. Which choice best expresses simplicity?",
+          "options": [
+            "Build it first because its technical implementation is already understood",
+            "Add it to every release so the team can demonstrate higher activity",
+            "Keep it mandatory because every requested item must provide equal value",
+            "Leave that work out of the planned solution"
+          ],
+          "answer": 3,
+          "explanation": "Simplicity maximizes work not done by focusing effort on what adds value. Feasibility alone does not make a feature necessary.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q071",
+          "topic": "Autonomy and collaboration",
+          "question": "How can self-organizing design and daily business collaboration work together?",
+          "options": [
+            "The team stops sharing product questions once it has internal autonomy",
+            "The team transfers responsibility for all design decisions to the customer",
+            "Business staff prescribe every technical decision during each daily discussion",
+            "Business context informs a team that owns its design work"
+          ],
+          "answer": 3,
+          "explanation": "The principles combine business–developer collaboration with self-organizing teams. Access to business context supports, rather than removes, team ownership.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q072",
+          "topic": "Reflection after success",
+          "question": "A team meets its goals for several iterations. How should it apply regular reflection?",
+          "options": [
+            "Wait for a major failure before discussing its way of working",
+            "Continue looking for ways to become more effective",
+            "Treat successful delivery as proof that no behavior can improve",
+            "Replace future reflection with a record of completed project activities"
+          ],
+          "answer": 1,
+          "explanation": "The principle calls for reflection at regular intervals, not only after failure. Successful teams can still tune and improve their behavior.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q073",
+          "topic": "Closing the feedback loop",
+          "question": "Workflow B delivers usable results, but the team ignores feedback when choosing its later increments. Which change restores the learning benefit of its repeated cycles?",
+          "options": [
+            "Keep the original priorities while collecting more feedback",
+            "Judge each next increment only by the number of completed tasks",
+            "Use feedback to inform the next increment's priorities",
+            "Move user feedback to a final report after all increments finish"
+          ],
+          "answer": 2,
+          "explanation": "Working releases create an opportunity for learning, but that learning must inform later choices. Feedback helps the product continue meeting actual needs as understanding changes.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/workflows.svg",
+            "alt": "Workflow A moves once through Plan, Create, Review, Release. Workflow B repeats plan, create, and review with three small releases and feedback loops."
+          }
+        },
+        {
+          "id": "ch3-q074",
+          "topic": "Turning reflection into learning",
+          "question": "A team changes one working practice after reflection and checks its effect at the next interval. What is this cycle intended to improve?",
+          "options": [
+            "The number of formal documents produced before any software release",
+            "The team's effectiveness through behavioral adjustment",
+            "The authority of external managers over every team design decision",
+            "The certainty that product requirements will remain permanently fixed"
+          ],
+          "answer": 1,
+          "explanation": "Regular reflection leads to tuning behavior. Examining the effect of an adjustment supports the ongoing search for more effective working practices.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q075",
+          "topic": "Predictive constraint reasoning",
+          "question": "In the lecture's predictive comparison, scope is fixed and extra work takes longer than planned. Which dimensions must be examined for the resulting trade-off?",
+          "options": [
+            "Scope and time while treating cost as independent",
+            "Scope and cost while treating time as independent",
+            "Time and cost of delivering the fixed scope",
+            "Scope alone while holding all other commitments unchanged"
+          ],
+          "answer": 2,
+          "explanation": "The comparison identifies fixed scope for predictive delivery. Delivering that scope under changed effort requires examining the related time and cost constraints.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q076",
+          "topic": "Diagnosing context",
+          "question": "Two projects have many dependencies, but only one also has evolving requirements and an unpredictable market. Which evidence most strongly favors adaptation for that project?",
+          "options": [
+            "Its requirements and environment keep changing",
+            "Its task list contains a larger number of dependency links",
+            "Its team prefers a more fashionable project management label",
+            "Its managers want every product to use an identical delivery approach"
+          ],
+          "answer": 0,
+          "explanation": "The lecture associates adaptive delivery with high uncertainty and emergent requirements. Dependency count alone does not establish that the product's direction is changing.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch3-q077",
+          "topic": "VUCA precision",
+          "question": "A forecast is unreliable, and the team is also unsure what observed user behavior means. Which pair best describes these difficulties?",
+          "options": [
+            "Uncertainty and ambiguity",
+            "Complexity and uncertainty",
+            "Volatility and complexity",
+            "Volatility and ambiguity"
+          ],
+          "answer": 0,
+          "explanation": "Unreliable prediction concerns uncertainty; unclear meaning of observed behavior concerns ambiguity. Neither description requires rapid market change.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q078",
+          "topic": "Cadence and channel",
+          "question": "How do daily collaboration and face-to-face conversation differ as guidance?",
+          "options": [
+            "One measures finished work; the other determines the duration of releases",
+            "One assigns technical tasks; the other replaces the need for user feedback",
+            "One addresses ongoing contact; the other addresses communication method",
+            "One fixes product scope; the other defines the project's financial budget"
+          ],
+          "answer": 2,
+          "explanation": "Daily collaboration specifies continued interaction between business people and Developers, while face-to-face conversation specifies an effective communication channel.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q079",
+          "topic": "Value-focused synthesis",
+          "question": "A team is urged to implement every proposed feature before showing anything to users. Which principle combination provides the strongest response?",
+          "options": [
+            "Extend the final release date and preserve all proposed work unchanged",
+            "Deliver useful software early and avoid unnecessary work",
+            "Complete every feature first and measure progress through task volume",
+            "Freeze every requirement and replace customer feedback with documentation"
+          ],
+          "answer": 1,
+          "explanation": "Early valuable delivery and simplicity support learning from useful results while avoiding work that does not contribute enough value.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch3-q080",
+          "topic": "Reinvesting capacity",
+          "question": "Avoiding low-value work frees capacity during an iteration. Which use of that capacity best supports another Agile principle?",
+          "options": [
+            "Add unrequested features to increase the visible task-completion count",
+            "Improve design so future changes are easier",
+            "Create more approval layers between business staff and Developers",
+            "Produce extra status reports instead of testing a working product"
+          ],
+          "answer": 1,
+          "explanation": "Technical excellence and good design enhance agility. Capacity saved through simplicity can support the product's ability to adapt.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q081",
+          "topic": "Reducing final-delivery exposure",
+          "question": "A customer misunderstanding could affect most planned features. Which structural change best reduces exposure before all of them are built?",
+          "options": [
+            "Treat the approved requirements as complete despite the identified doubt",
+            "Keep one final reveal and add more internal task-status checkpoints",
+            "Inspect a small working result with the customer early",
+            "Increase the detail of final acceptance reports without changing delivery"
+          ],
+          "answer": 2,
+          "explanation": "An early working result creates a feedback opportunity before the team commits all effort to a potentially misunderstood direction.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch3-q082",
+          "topic": "Principle grouping",
+          "question": "Which set most directly combines the lecture's customer-and-delivery principles?",
+          "options": [
+            "Written contracts, fixed requirements, final product acceptance",
+            "Early value, welcomed change, frequent releases",
+            "Individual task speed, approval hierarchy, comprehensive reports",
+            "Technical design, sustainable pace, stakeholder job titles"
+          ],
+          "answer": 1,
+          "explanation": "The customer-and-delivery principles emphasize early valuable software, welcomed changing requirements, frequent delivery, and daily business collaboration.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch3-q083",
+          "topic": "Values and principles",
+          "question": "How do the four Agile values relate to the twelve principles in the lecture?",
+          "options": [
+            "Values assign accountabilities; principles define mandatory tool choices",
+            "Values specify a lifecycle; principles freeze the original requirements",
+            "Values express priorities; principles guide their application",
+            "Values replace collaboration; principles measure only completed activity"
+          ],
+          "answer": 2,
+          "explanation": "The values express Agile priorities, while the principles show how those priorities influence delivery, people, quality, and reflection.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q084",
+          "topic": "Beyond one success measure",
+          "question": "An application works, but repeated releases exhaust users and Developers. Which assessment best reflects the principles as a whole?",
+          "options": [
+            "The team should permanently stop asking users for product feedback",
+            "The primary measure of progress must now become document completion",
+            "Successful software delivery proves that the delivery pace is sustainable",
+            "Working progress exists, but sustainable development needs attention"
+          ],
+          "answer": 3,
+          "explanation": "Working software demonstrates progress, but the sustainability principle is a separate requirement for a pace all parties can maintain.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch3-q085",
+          "topic": "Direction under uncertainty",
+          "question": "An organization concludes that adaptive delivery means each iteration can pursue an unrelated destination. Which correction fits the lecture's compass-and-direction comparison?",
+          "options": [
+            "Fix every detailed requirement before accepting any new feedback",
+            "Let each iteration choose an unrelated goal without shared direction",
+            "Use a direction and feedback to adjust what is delivered",
+            "Wait for complete certainty before delivering a result to customers"
+          ],
+          "answer": 2,
+          "explanation": "The lecture compares adaptation to using a compass and a sense of direction while the landscape changes. Adaptation allows evolving requirements and delivery without treating shared direction as unnecessary.",
           "difficulty": "hard"
         }
       ]
@@ -3188,6 +4854,656 @@
           "answer": 3,
           "explanation": "The lecture states an approximate 70–80% adoption range for Scrum or a Scrum hybrid. This item tests the lecture's estimate.",
           "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q062",
+          "topic": "Framework relationships",
+          "question": "A colleague uses Kanban and another uses Scrum. How does the lecture allow both approaches to fit Agile?",
+          "options": [
+            "Agile is an umbrella covering multiple approaches",
+            "Agile requires every team to adopt the same complete Scrum process",
+            "Kanban becomes Agile only when its name is changed to Scrum",
+            "Scrum adoption removes all other approaches from the Agile umbrella"
+          ],
+          "answer": 0,
+          "explanation": "The lecture presents Agile as an umbrella that includes Scrum, Kanban, XP, and Lean Thinking, rather than one universal method.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q063",
+          "topic": "Framework completeness",
+          "question": "A team expects Scrum to prescribe every technical practice for its product. How should that expectation change?",
+          "options": [
+            "Replace the accountabilities whenever a technical practice is unspecified",
+            "Treat every team-specific technical choice as a departure from Agile",
+            "Wait for Scrum to specify every implementation step before beginning",
+            "Use Scrum's structure while choosing suitable working practices"
+          ],
+          "answer": 3,
+          "explanation": "Scrum is intentionally incomplete: it supplies enough structure for complex work while leaving room for the team to solve its particular problems.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q064",
+          "topic": "Empirical sequence",
+          "question": "A team makes its work visible, examines the result, and then changes its approach. Which sequence describes that reasoning?",
+          "options": [
+            "Transparency, inspection, adaptation",
+            "Inspection, fixed planning, retrospective approval",
+            "Commitment, respect, courage",
+            "Adaptation, openness, commitment"
+          ],
+          "answer": 0,
+          "explanation": "Visible information supports inspection, and learning from inspection supports adaptation. These are the three empirical pillars identified in the lecture.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q065",
+          "topic": "Values enabling evidence",
+          "question": "Developers hide problems because their professional judgment is routinely dismissed. Which combined response best supports Scrum's empirical foundations?",
+          "options": [
+            "Increase the amount of planned work without changing how concerns are heard",
+            "Restore respect and openness so real work can be inspected",
+            "Add more inspection meetings while preserving the same dismissive behavior",
+            "Use the Product Goal to replace discussion of team members' challenges"
+          ],
+          "answer": 1,
+          "explanation": "Respect recognizes capable professionals, while openness supports honest discussion of challenges. These values help make meaningful transparency and inspection possible.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q066",
+          "topic": "Commitment in action",
+          "question": "A Developer finishes a personal task while a teammate needs help toward the shared goal. Which response best expresses commitment?",
+          "options": [
+            "Treat the personal task as the full measure of the Sprint's success",
+            "Wait for external management to decide whether teamwork is permitted",
+            "Take additional unrelated work to maximize individual task completion",
+            "Help the team make progress toward its goal"
+          ],
+          "answer": 3,
+          "explanation": "Commitment includes achieving shared goals and supporting one another as a cohesive unit, rather than stopping at individual task completion.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q067",
+          "topic": "Protecting focus",
+          "question": "A team keeps switching attention to unrelated work during its Sprint. Which Scrum value most directly addresses this pattern?",
+          "options": [
+            "Openness about future stakeholder meetings",
+            "Focus on the selected Sprint work",
+            "Respect for independent professional titles",
+            "Courage in negotiating the product's long-term vision"
+          ],
+          "answer": 1,
+          "explanation": "Focus directs the team's attention to the work of the Sprint so it can make the best possible progress.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q068",
+          "topic": "Professional respect",
+          "question": "A senior member dismisses another person's contribution solely because of their job title. Which value should guide a better response?",
+          "options": [
+            "Openness about the number of meetings in the Sprint",
+            "Focus on the sponsor's preferred product features",
+            "Commitment to the original schedule estimates",
+            "Respect for capable professionals"
+          ],
+          "answer": 3,
+          "explanation": "Respect means treating team members as capable, independent professionals. Job titles alone do not justify dismissing their judgment.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q069",
+          "topic": "Courage and complexity",
+          "question": "A team avoids a difficult product problem and repeatedly selects only comfortable work. Which value most directly challenges that choice?",
+          "options": [
+            "Courage to tackle tough problems",
+            "Focus on the quantity of completed simple activities",
+            "Openness about the length of the Product Backlog",
+            "Respect for the existing set of job descriptions"
+          ],
+          "answer": 0,
+          "explanation": "Courage supports doing the right thing and working on tough, complex problems rather than continually avoiding them.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q070",
+          "topic": "Product direction boundary",
+          "question": "Which question most directly concerns the Product Owner's What and Why?",
+          "options": [
+            "How should Developers divide today's implementation tasks?",
+            "What user benefit should the product achieve?",
+            "How should the team conduct its internal process coaching?",
+            "Which technical design should a named Developer choose?"
+          ],
+          "answer": 1,
+          "explanation": "The Product Owner communicates product direction and value. Developers manage implementation, while the Scrum Master supports the Scrum process.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q071",
+          "topic": "Communicating the goal",
+          "question": "A Product Backlog is ordered, but the team cannot explain the product's intended direction. Which Product Owner responsibility needs attention?",
+          "options": [
+            "Conducting the Retrospective without team involvement",
+            "Assigning every Developer a daily technical task",
+            "Communicating the intended Product Goal clearly",
+            "Choosing the implementation method for each selected story"
+          ],
+          "answer": 2,
+          "explanation": "Effective Product Backlog management includes communicating the Product Goal as well as ordering items, so people understand the intended product direction.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q072",
+          "topic": "Ownership and participation",
+          "question": "Stakeholders hear that there is one Product Owner and conclude they should stop attending Reviews. Which response fits the framework?",
+          "options": [
+            "Each stakeholder must become a Product Owner before joining a Review",
+            "Stakeholder input is replaced by the Product Owner's private review",
+            "The Scrum Master replaces every stakeholder during product inspection",
+            "Single ownership still includes stakeholder collaboration"
+          ],
+          "answer": 3,
+          "explanation": "One person holds Product Owner accountability, while the Scrum Team and stakeholders still collaborate in the Sprint Review. Accountability does not remove useful participation.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q073",
+          "topic": "Organizational coaching",
+          "question": "Which action extends the Scrum Master's coaching beyond the delivery team as described in the lecture?",
+          "options": [
+            "Limit Scrum coaching to the Product Owner's personal task assignments",
+            "Help the organization understand and use Scrum",
+            "Require stakeholders to learn only from the final product demonstration",
+            "Keep all Scrum understanding inside the Developers' technical meetings"
+          ],
+          "answer": 1,
+          "explanation": "The Scrum Master coaches both the team and the organization, supporting the establishment of Scrum and effective teamwork.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q074",
+          "topic": "Removing impediments",
+          "question": "A team is blocked by an organizational obstacle it cannot resolve alone. What Scrum Master contribution fits the lecture?",
+          "options": [
+            "Help remove the obstacle so the team can work",
+            "Wait for the final Review to record the obstacle as completed work",
+            "Replace the Product Owner as the person ordering all product work",
+            "Take permanent ownership of every Developer's implementation task"
+          ],
+          "answer": 0,
+          "explanation": "The Scrum Master serves the team by helping remove impediments and improving effectiveness, rather than taking over its implementation accountability.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q075",
+          "topic": "Mutual accountability",
+          "question": "How should Developers use accountability during daily planning?",
+          "options": [
+            "Treat the Scrum Master as the owner of every implementation result",
+            "Hold each other accountable toward the Sprint Goal",
+            "Wait for the Product Owner to verify all daily technical decisions",
+            "Report only individual task completion to an external supervisor"
+          ],
+          "answer": 1,
+          "explanation": "The lecture assigns Developers daily adaptation toward the Sprint Goal and mutual accountability for their work.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q076",
+          "topic": "Two team properties",
+          "question": "A team has every skill needed for delivery, but an outside manager decides all task assignments. Which assessment is most accurate?",
+          "options": [
+            "It is cross-functional but lacks self-management",
+            "It satisfies neither property because job titles must be identical",
+            "It satisfies both properties because skills determine task authority",
+            "It is self-managing but lacks all necessary delivery skills"
+          ],
+          "answer": 0,
+          "explanation": "Cross-functionality concerns the team's combined skills. Self-management concerns its authority to decide who does what, when, and how.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q077",
+          "topic": "Skills across titles",
+          "question": "An office model needs design, testing, and construction work. Why can these contributors fit the Developers accountability?",
+          "options": [
+            "Their job titles make each contributor a separate accountable Product Owner",
+            "Design and testing must be permanently delegated outside the Scrum Team",
+            "Only contributors with programming job titles can create a useful Increment",
+            "Their delivery contribution matters beyond their job titles"
+          ],
+          "answer": 3,
+          "explanation": "The Developers create the Increment using the necessary skills regardless of individual job titles. The physical simulation illustrates that delivery work includes more than coding.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q078",
+          "topic": "Quality responsibility",
+          "question": "Why should agreed quality standards influence Developers' work throughout a Sprint?",
+          "options": [
+            "They replace the need for a plan for the selected Sprint work",
+            "They matter only after all future product requirements are complete",
+            "They guide creation of a usable Increment",
+            "They transfer responsibility for quality entirely to external stakeholders"
+          ],
+          "answer": 2,
+          "explanation": "Developers instill quality by adhering to the Definition of Done. Those standards concern the usability of the Increment they are creating.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q079",
+          "topic": "Fixed-length rhythm",
+          "question": "A team proposes extending each Sprint until all its selected work is finished. Which lecture characteristic is most directly challenged?",
+          "options": [
+            "The use of ordered product work as a source of future Sprint items",
+            "The Sprint's consistent, fixed-length delivery rhythm",
+            "The shared need for technical and design skills on the team",
+            "The Product Owner's ability to represent stakeholder needs"
+          ],
+          "answer": 1,
+          "explanation": "The lecture describes a Sprint as a fixed-length event of one month or less, creating consistency rather than varying its length until all work is finished.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q080",
+          "topic": "Event time allocation",
+          "question": "Using the lecture's maxima for a one-month Sprint, what is the combined Planning, Review, and Retrospective time?",
+          "options": [
+            "11 hours",
+            "16 hours",
+            "12 hours",
+            "15 hours"
+          ],
+          "answer": 3,
+          "explanation": "The listed maxima are 8 hours for Planning, 4 for Review, and 3 for Retrospective; their total is 15 hours, excluding Daily Scrums.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q081",
+          "topic": "Daily coordination time",
+          "question": "Five Daily Scrums use their stated 15-minute duration. What total meeting time does this represent?",
+          "options": [
+            "75 minutes",
+            "90 minutes",
+            "105 minutes",
+            "60 minutes"
+          ],
+          "answer": 0,
+          "explanation": "Five events at 15 minutes each total 75 minutes. This uses the lecture's Daily Scrum timebox.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q082",
+          "topic": "Container and events",
+          "question": "A schedule treats Sprint Planning as a separate project phase before any Sprint exists. Which relationship should be corrected?",
+          "options": [
+            "Planning is a separate artifact that appears after product handover",
+            "Planning is an optional customer meeting unrelated to Sprint work",
+            "Planning replaces the Sprint as the period in which value is created",
+            "Planning is an event within the Sprint container"
+          ],
+          "answer": 3,
+          "explanation": "The Sprint is the container for the other Scrum events, and Sprint Planning initiates its work rather than forming a separate traditional project phase.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q083",
+          "topic": "Joint planning rationale",
+          "question": "Why does involving the whole Scrum Team help Sprint Planning address Why, What, and How?",
+          "options": [
+            "Each accountability can prepare an unrelated plan without discussing it",
+            "Product value and delivery planning can be aligned together",
+            "The Scrum Master can assign all implementation work without Developer input",
+            "Stakeholder feedback can be permanently replaced by an internal meeting"
+          ],
+          "answer": 1,
+          "explanation": "Sprint Planning brings the Scrum Team together around purpose, selected work, and delivery approach, connecting product direction with the Developers' plan.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q084",
+          "topic": "Goal-directed plan",
+          "question": "What should keep the selected work and delivery plan at B coherent during the Sprint?",
+          "options": [
+            "The individual task preferences of the most senior team member",
+            "The original order of every technical action regardless of new learning",
+            "Their joint contribution to achieving the Sprint Goal",
+            "The number of unrelated future features in the full product list"
+          ],
+          "answer": 2,
+          "explanation": "The Sprint Backlog's commitment is the Sprint Goal. Developers adapt their plan toward that goal rather than treating the task sequence as the purpose itself.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/scrum-artifacts.svg",
+            "alt": "All product work A enters Sprint Planning, producing selected work and plan B. Sprint work and Daily Scrum produce a usable product step C, which is inspected in Review. Retrospective produces process improvements."
+          }
+        },
+        {
+          "id": "ch4-q085",
+          "topic": "Different inspection purposes",
+          "question": "The Daily Scrum has improved Developer coordination. Why should the Sprint Review still involve stakeholders?",
+          "options": [
+            "To report every Developer's daily task status to stakeholders",
+            "To inspect product outcomes and future product adaptations",
+            "To replace daily coordination with one end-of-Sprint meeting",
+            "To assign all implementation tasks to external stakeholders"
+          ],
+          "answer": 1,
+          "explanation": "The Daily Scrum adapts the Developers' near-term plan toward the Sprint Goal. The Review inspects product outcomes with stakeholders and informs future product adaptations.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q086",
+          "topic": "Maximum timeboxes",
+          "question": "A Sprint Review achieves its purpose after two hours. How should the team interpret the listed four-hour maximum?",
+          "options": [
+            "A shorter Review removes the need to inspect the Sprint outcome",
+            "The team must replace the feedback with a longer written report",
+            "The listed maximum is a mandatory minimum for every Review",
+            "Four hours is an upper limit on the event"
+          ],
+          "answer": 3,
+          "explanation": "A maximum timebox sets an upper limit rather than requiring the team to consume the full duration. The Review still needs to achieve its collaborative inspection purpose.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q087",
+          "topic": "Blocker and plan",
+          "question": "During the Daily Scrum, Developers identify a blocker that needs organizational help. Which combined response fits the accountabilities?",
+          "options": [
+            "Freeze the whole Sprint plan and transfer all implementation to the Scrum Master",
+            "Adapt their plan and involve the Scrum Master in removing the blocker",
+            "Wait for the final Retrospective before making any response to the new information",
+            "Change the Product Goal themselves and remove the need for stakeholder input"
+          ],
+          "answer": 1,
+          "explanation": "Developers adapt their plan toward the Sprint Goal, while the Scrum Master helps remove impediments. Inspection should lead to a timely practical response.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q088",
+          "topic": "Review feedback loop",
+          "question": "After inspecting C, stakeholders identify a new product opportunity. Which part of the pictured loop should receive the resulting product adaptation?",
+          "options": [
+            "B, the selected Sprint work and plan",
+            "C, the usable verified Increment",
+            "A, the ordered Product Backlog",
+            "The Retrospective improvement actions"
+          ],
+          "answer": 2,
+          "explanation": "The Sprint Review can lead to Product Backlog adjustments for new opportunities. A represents the product work that informs later Sprint selection.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/scrum-artifacts.svg",
+            "alt": "All product work A enters Sprint Planning, producing selected work and plan B. Sprint work and Daily Scrum produce a usable product step C, which is inspected in Review. Retrospective produces process improvements."
+          }
+        },
+        {
+          "id": "ch4-q089",
+          "topic": "Review collaboration",
+          "question": "A Review audience is invited only to watch a presentation and applaud. What valuable activity is being missed?",
+          "options": [
+            "Collaborating on future product adaptations",
+            "Replacing the quality standards with a show-of-hands acceptance rule",
+            "Assigning every Developer's next technical task individually",
+            "Finalizing all future requirements before another Sprint begins"
+          ],
+          "answer": 0,
+          "explanation": "The Review is a collaborative working session in which the Scrum Team and stakeholders inspect outcomes and consider what should change next.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q090",
+          "topic": "Learning from strengths",
+          "question": "Why should a Retrospective examine what went well as well as problems?",
+          "options": [
+            "Positive results make quality standards unnecessary in later Sprints",
+            "Successes should be recorded instead of inspecting interactions or tools",
+            "Useful working practices can inform future improvement",
+            "Only failures can provide evidence about the team's effectiveness"
+          ],
+          "answer": 2,
+          "explanation": "The Retrospective explicitly examines what went well and which problems arose, so learning includes effective practices as well as difficulties.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q091",
+          "topic": "Retrospective scope",
+          "question": "Which set of observations belongs within the Retrospective's stated inspection scope?",
+          "options": [
+            "Only the visual appearance of the latest product features",
+            "Only the sponsor's ranking of future market opportunities",
+            "Team interactions, processes, and tools",
+            "Only the commercial terms offered by external product suppliers"
+          ],
+          "answer": 2,
+          "explanation": "The Retrospective inspects individuals, interactions, processes, and tools in order to improve quality and effectiveness.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q092",
+          "topic": "Immediate adaptation",
+          "question": "A useful process improvement becomes clear halfway through a Sprint. How should the team interpret the lecture's adaptation guidance?",
+          "options": [
+            "Treat the next Sprint Planning as the only permitted moment for adaptation",
+            "Wait for the Retrospective before responding to any new process information",
+            "Act when it learns, using the Retrospective as a formal opportunity",
+            "Defer the improvement until the product reaches its final release milestone"
+          ],
+          "answer": 2,
+          "explanation": "The lecture says the team is expected to adapt when it learns through inspection. The Retrospective is a formal opportunity, not the sole permitted time.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q093",
+          "topic": "Choosing improvements",
+          "question": "A Retrospective produces many possible changes. Which selection approach best matches the lecture?",
+          "options": [
+            "Archive all suggestions until every product feature is complete",
+            "Add every suggestion immediately without considering its effect",
+            "Address the most impactful improvements promptly",
+            "Choose only changes that increase the number of meetings held"
+          ],
+          "answer": 2,
+          "explanation": "The lecture prioritizes the most impactful improvements and expects them to be addressed as soon as possible, often through the next Sprint Backlog.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q094",
+          "topic": "Known product needs",
+          "question": "Why can a new requirement be added without making the Product Backlog's definition inconsistent?",
+          "options": [
+            "It is limited to work already completed in the most recent Sprint",
+            "It contains only the task sequence chosen during the first planning meeting",
+            "It is defined as an unchangeable specification of every future requirement",
+            "It lists what is currently known to be needed"
+          ],
+          "answer": 3,
+          "explanation": "The Product Backlog contains everything known to be needed. New learning can therefore lead to additions or reordering rather than contradicting its purpose.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q095",
+          "topic": "Incomplete Sprint plan",
+          "question": "A team prepares B by listing selected stories but cannot explain how it will deliver them. What is missing from the artifact?",
+          "options": [
+            "A retrospective record proving that every selected story is already finished",
+            "A complete contract assigning every future product feature to a supplier",
+            "A replacement Product Goal that removes the need for Sprint-level purpose",
+            "A plan for delivering the Increment and realizing the Sprint Goal"
+          ],
+          "answer": 3,
+          "explanation": "The Sprint Backlog combines selected items with a plan for delivery and realizing the Sprint Goal. A selected-item list alone is incomplete.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/scrum-artifacts.svg",
+            "alt": "All product work A enters Sprint Planning, producing selected work and plan B. Sprint work and Daily Scrum produce a usable product step C, which is inspected in Review. Retrospective produces process improvements."
+          }
+        },
+        {
+          "id": "ch4-q096",
+          "topic": "Direction of an Increment",
+          "question": "A usable result at C solves a problem unrelated to the Product Goal. Which part of the Increment description needs attention?",
+          "options": [
+            "It should be a step toward the Product Goal",
+            "It should become the final list of every future product requirement",
+            "It should replace the need for an ordered source of product work",
+            "It should be measured only by how many technical activities were finished"
+          ],
+          "answer": 0,
+          "explanation": "An Increment is a concrete stepping stone toward the Product Goal, so usability and verification should support the intended product direction.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/scrum-artifacts.svg",
+            "alt": "All product work A enters Sprint Planning, producing selected work and plan B. Sprint work and Daily Scrum produce a usable product step C, which is inspected in Review. Retrospective produces process improvements."
+          }
+        },
+        {
+          "id": "ch4-q097",
+          "topic": "Different commitments",
+          "question": "The team uses the Product Goal to judge product direction and the Definition of Done to judge usability. Why are these different checks appropriate?",
+          "options": [
+            "They are interchangeable names for the same technical delivery task list",
+            "They both replace the need for a shared goal for the current Sprint",
+            "They guide product purpose and Increment quality respectively",
+            "They assign all product and quality decisions to external stakeholders"
+          ],
+          "answer": 2,
+          "explanation": "The Product Goal commits the Product Backlog to direction, while the Definition of Done commits the Increment to agreed quality standards.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q098",
+          "topic": "Framework term categories",
+          "question": "Which sequence contains an accountability, an event, and an artifact, in that order?",
+          "options": [
+            "Product Backlog; Scrum Master; Daily Scrum",
+            "Definition of Done; Product Goal; Respect",
+            "Sprint Planning; Increment; Product Owner",
+            "Developers; Sprint Review; Increment"
+          ],
+          "answer": 3,
+          "explanation": "Developers is an accountability, Sprint Review is an event, and Increment is an artifact. The alternative sequences mix those categories with commitments or values.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q099",
+          "topic": "Shared quality across teams",
+          "question": "Two Scrum Teams work on one product but use incompatible completion standards. Which shared element from the lecture's overview addresses this?",
+          "options": [
+            "A fixed Daily Scrum script that replaces all usable-product checks",
+            "A consistent shared Definition of Done for the product",
+            "An identical personal task assignment for every individual Developer",
+            "A separate Product Owner committee for every technical component"
+          ],
+          "answer": 1,
+          "explanation": "The overview requires teams working on one product to comply with the same Definition of Done, supporting consistent quality expectations for the product.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch4-q100",
+          "topic": "Using product evidence",
+          "question": "Usage data shows that users struggle with a need the backlog barely addresses. What should the team do with that evidence?",
+          "options": [
+            "Use it to inform better product ideas and future ordering",
+            "Replace stakeholder discussion with the Developers' personal feature preferences",
+            "Treat only the original product list as valid evidence about user needs",
+            "Use the data solely to increase the number of internal status meetings"
+          ],
+          "answer": 0,
+          "explanation": "The overview connects better ideas to data, unmet needs, feedback, insights, and customer behavior. Such evidence can inform future product work.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q101",
+          "topic": "Physical product analogy",
+          "question": "In the Dream Office exercise, what can the completed office model represent within Scrum?",
+          "options": [
+            "A concrete product Increment for inspection",
+            "A replacement for the Product Owner's ongoing accountability",
+            "A fixed contract defining every future feature of the product",
+            "A management report proving that all team interactions are effective"
+          ],
+          "answer": 0,
+          "explanation": "The simulation uses a physical model as the team's tangible output, illustrating how an Increment can be inspected and discussed with stakeholders.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q102",
+          "topic": "Simulation accountabilities",
+          "question": "A seven-person Dream Office team assigns one Product Owner and one Scrum Master. How many members remain as Developers?",
+          "options": [
+            "7 members",
+            "6 members",
+            "5 members",
+            "4 members"
+          ],
+          "answer": 2,
+          "explanation": "The exercise assigns one Product Owner, one Scrum Master, and the remaining members as Developers, leaving five in a seven-person team.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch4-q103",
+          "topic": "Accountabilities and people",
+          "question": "The Dream Office team has seven people, while Scrum's structure lists three accountabilities. How should these numbers be reconciled?",
+          "options": [
+            "Three limits every Scrum Team to exactly three individual people",
+            "Three counts only Developers while excluding the two other roles",
+            "Three counts the kinds of accountability in the team",
+            "Three is the required number of stakeholders attending each Sprint Review"
+          ],
+          "answer": 2,
+          "explanation": "The three accountabilities are Product Owner, Scrum Master, and Developers. The simulation shows that several people can be Developers within a team containing those three accountability types.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q104",
+          "topic": "App backlog scope",
+          "question": "An app has ten Product Backlog stories, and three are chosen for the next Sprint. How should A and B differ?",
+          "options": [
+            "A becomes a quality checklist; B becomes the application's long-term Product Goal",
+            "A keeps the product work; B contains the selection and its delivery plan",
+            "A contains only stakeholder names; B records the final result of the Retrospective",
+            "A becomes only completed stories; B receives every future requirement unchanged"
+          ],
+          "answer": 1,
+          "explanation": "The Product Backlog remains the source of product work, while the Sprint Backlog contains the selected stories and the plan to deliver them.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/scrum-artifacts.svg",
+            "alt": "All product work A enters Sprint Planning, producing selected work and plan B. Sprint work and Daily Scrum produce a usable product step C, which is inspected in Review. Retrospective produces process improvements."
+          }
+        },
+        {
+          "id": "ch4-q105",
+          "topic": "From story to task",
+          "question": "Why does the app exercise ask the team to break selected stories into technical or design tasks?",
+          "options": [
+            "To make the Sprint's delivery approach actionable",
+            "To replace the user stories with unrelated future product ideas",
+            "To remove the need for value-based ordering of the Product Backlog",
+            "To transfer responsibility for implementation decisions to stakeholders"
+          ],
+          "answer": 0,
+          "explanation": "The breakdown develops the how of delivering selected work, helping turn the Sprint Backlog into an actionable plan.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch4-q106",
+          "topic": "Value and effectiveness",
+          "question": "An app team delivers efficiently, but the Product Backlog is poorly ordered for user value. Which accountability distinction matters most?",
+          "options": [
+            "Product Owner value decisions differ from Scrum Master process effectiveness",
+            "Stakeholder attendance at meetings replaces both product and process accountability",
+            "Scrum Master effectiveness makes Product Owner value decisions unnecessary",
+            "Developer technical speed automatically determines the highest-value product order"
+          ],
+          "answer": 0,
+          "explanation": "The Product Owner is accountable for product value and backlog management, while the Scrum Master is accountable for Scrum and team effectiveness.",
+          "difficulty": "medium"
         }
       ]
     },
@@ -4049,6 +6365,598 @@
           ],
           "answer": 0,
           "explanation": "The speaker notes explicitly frame velocity as team performance used for forecasting, rather than a measure of individual speed.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q061",
+          "topic": "Story perspective",
+          "question": "In 'As a resident, I want to report hostel faults so that repairs can be arranged', which part identifies the user role?",
+          "options": [
+            "The repair process following the report",
+            "The benefit of arranging prompt repairs",
+            "The resident requesting the feature",
+            "The goal of reporting faults to staff"
+          ],
+          "answer": 2,
+          "explanation": "The role states who needs the feature. Reporting faults is the goal, while arranging repairs explains the benefit.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q062",
+          "topic": "Story and criteria",
+          "question": "A story promises account personalization; its acceptance criterion requires a successful picture upload to display on the profile. What does each statement contribute?",
+          "options": [
+            "The story sets priority; the criterion supplies the user role",
+            "The story fixes duration; the criterion describes the roadmap",
+            "The story explains value; the criterion verifies completion",
+            "The story estimates effort; the criterion ranks business value"
+          ],
+          "answer": 2,
+          "explanation": "The user story explains the user benefit, while acceptance criteria specify observable conditions for completing that story.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q063",
+          "topic": "Independent stories",
+          "question": "Two stories each provide useful value but can only be released together because they depend on each other. Which revision most directly improves their independence?",
+          "options": [
+            "Assign each story to a different specialist before estimating",
+            "Keep the dependency and place both stories higher in the map",
+            "Give both stories the same estimate and retain the dependency",
+            "Remove the dependency while retaining each story's benefit"
+          ],
+          "answer": 3,
+          "explanation": "Independent stories have minimal dependence on other stories. Changing estimates, ownership, or priority alone does not remove the dependency.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q064",
+          "topic": "Splitting with value",
+          "question": "A very large story is split into several small items, but none provides any user benefit. Which INVEST concern remains after the size problem is addressed?",
+          "options": [
+            "The items still need to be valuable",
+            "The items must all cover the entire user journey",
+            "The items must all have identical estimates",
+            "The items must all become non-negotiable contracts"
+          ],
+          "answer": 0,
+          "explanation": "Small size alone does not satisfy INVEST. The resulting stories should still contribute meaningful user value.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q065",
+          "topic": "Independent INVEST qualities",
+          "question": "The business goal remains open to discussion, but technical unknowns prevent the team from sizing the story. Which assessment fits INVEST?",
+          "options": [
+            "An open discussion removes the need to understand technical work",
+            "Negotiability automatically supplies an accurate size estimate",
+            "Negotiability does not establish estimability",
+            "Estimability depends only on whether the business goal is flexible"
+          ],
+          "answer": 2,
+          "explanation": "Negotiable and Estimable describe different qualities. A story can remain open to discussion while still needing more understanding before it can be estimated.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q066",
+          "topic": "Negotiation and verification",
+          "question": "A stakeholder argues that a negotiable user story cannot have firm acceptance criteria. Which response best reconciles the lecture's guidance?",
+          "options": [
+            "Freeze every implementation detail before writing the user benefit",
+            "Replace acceptance criteria with a numerical estimate of story value",
+            "Keep the story open by leaving every completion condition subjective",
+            "Discuss the story while agreeing testable completion conditions"
+          ],
+          "answer": 3,
+          "explanation": "Negotiable stories allow discussion, while Testable stories have verifiable completion conditions. The lecture includes both qualities alongside acceptance criteria.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch5-q067",
+          "topic": "Map transformation",
+          "question": "If Social login moves above Email sign-in within the Login column, which aspect of the story map changes?",
+          "options": [
+            "The acceptance boundary of every login story",
+            "The chronological order of the user steps",
+            "The historical velocity of the delivery team",
+            "The priority within one user step"
+          ],
+          "answer": 3,
+          "explanation": "Vertical placement represents priority. Moving a feature within one column changes its priority without moving the Login step in the journey.",
+          "difficulty": "easy",
+          "image": {
+            "src": "assets/questions/story-map.svg",
+            "alt": "Login, Search, Buy are horizontal steps X. Each has three stacked features; priority increases upward on Y. The first release boundary is just below Email sign-in, Find products, and Complete payment."
+          }
+        },
+        {
+          "id": "ch5-q068",
+          "topic": "Journey correction",
+          "question": "Users now search before signing in, rather than signing in before searching. What map change represents this revised journey?",
+          "options": [
+            "Reorder the Login and Search columns",
+            "Replace each feature's priority with its point estimate",
+            "Raise the Login features above all Search features",
+            "Move every secondary feature into the first-release row"
+          ],
+          "answer": 0,
+          "explanation": "The horizontal axis follows the chronological user journey, so a change in the order of user steps requires reordering columns.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/story-map.svg",
+            "alt": "Login, Search, Buy are horizontal steps X. Each has three stacked features; priority increases upward on Y. The first release boundary is just below Email sign-in, Find products, and Complete payment."
+          }
+        },
+        {
+          "id": "ch5-q069",
+          "topic": "Release slicing",
+          "question": "The team builds every Login feature but omits Search and Buy. Which planning question best tests its coverage against the illustrated MVP?",
+          "options": [
+            "Are all Login features ordered within their own column?",
+            "Can users complete core steps beyond Login?",
+            "Has Login received more points than the other user steps?",
+            "Does Login satisfy every secondary feature request?"
+          ],
+          "answer": 1,
+          "explanation": "The illustrated MVP spans core steps across the user journey. Checking whether users can complete that journey tests coverage more directly than depth within Login alone.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/story-map.svg",
+            "alt": "Login, Search, Buy are horizontal steps X. Each has three stacked features; priority increases upward on Y. The first release boundary is just below Email sign-in, Find products, and Complete payment."
+          }
+        },
+        {
+          "id": "ch5-q070",
+          "topic": "Time-bound exclusion",
+          "question": "A feature excluded from the previous release becomes legally essential for the next one. How should the earlier Won't-have decision be interpreted?",
+          "options": [
+            "Keep its old category until its story-point estimate changes",
+            "Keep it excluded because the label applies permanently",
+            "Reassess it for the new release's needs",
+            "Treat it as a Could-have item because it was once deferred"
+          ],
+          "answer": 2,
+          "explanation": "Won't have this time is specific to the current scope. A newly vital legal requirement can require a different category in a later release.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q071",
+          "topic": "Reducing optional scope",
+          "question": "One feature significantly improves efficiency but the product works without it; another is a minor convenience easily omitted. Under MoSCoW, which is generally easier to drop?",
+          "options": [
+            "The convenience only after it is reclassified as Must have",
+            "The convenience categorized as Could have",
+            "The efficiency feature categorized as Should have",
+            "The efficiency feature because usefulness makes it optional"
+          ],
+          "answer": 1,
+          "explanation": "Could-have items are desirable but readily omitted under pressure. Should-have items are important and their omission makes the product less effective.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q072",
+          "topic": "Core value requirements",
+          "question": "A feature is essential to the product's core purpose but is unrelated to any legal rule. Which MoSCoW interpretation fits?",
+          "options": [
+            "It must qualify as a Could have convenience",
+            "It may still qualify as a Must have",
+            "It can qualify only as a Should have",
+            "It must stay excluded until a legal rule requires it"
+          ],
+          "answer": 1,
+          "explanation": "Must-have requirements include core value propositions as well as legal or safety needs. Legal necessity is not the only basis for the category.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q073",
+          "topic": "Explicit exclusions",
+          "question": "Why record a Won't-have-this-time item explicitly rather than silently omit it from discussion?",
+          "options": [
+            "To show that it has no possible value in future releases",
+            "To make the current exclusion clear to stakeholders",
+            "To promise delivery immediately after the current release",
+            "To convert its relative estimate into an exact deadline"
+          ],
+          "answer": 1,
+          "explanation": "The lecture connects explicit exclusions with managing expectations and focusing effort within the current scope.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q074",
+          "topic": "Choosing a prioritization lens",
+          "question": "A team wants to distinguish release essentials from conveniences, then understand how features affect satisfaction. Which sequence of lenses fits?",
+          "options": [
+            "Kano first, then Planning Poker",
+            "Velocity first, then story mapping",
+            "Story points first, then velocity",
+            "MoSCoW first, then Kano"
+          ],
+          "answer": 3,
+          "explanation": "MoSCoW categorizes requirements by their importance to the current scope. Kano examines patterns of customer satisfaction.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q075",
+          "topic": "Kano feature comparison",
+          "question": "Which Kano comparison matches the user responses for rows A and C?",
+          "options": [
+            "A is a basic need; C is an excitement need",
+            "A is an indifferent feature; C is a performance need",
+            "A is a performance need; C is an indifferent feature",
+            "A is an excitement need; C is a basic must-be need"
+          ],
+          "answer": 0,
+          "explanation": "A's absence causes dissatisfaction even though it is expected, whereas C creates unexpected delight. These are basic and excitement needs respectively.",
+          "difficulty": "easy",
+          "image": {
+            "src": "assets/questions/prioritization-board.svg",
+            "alt": "Four feature rows: A account access, value 120, cost 30, six days, expected and missed if absent; B faster search, value 80, cost 40, five days, satisfaction rises with speed; C smart suggestions, value 120, cost 40, three days, unexpected delight; D decorative badge, value 20, cost 20, two days, users show no interest."
+          }
+        },
+        {
+          "id": "ch5-q076",
+          "topic": "Kano response patterns",
+          "question": "How do the user responses in rows B and D differ under Kano?",
+          "options": [
+            "B causes surprise delight; D rewards every improvement",
+            "B offers no user value; D prevents basic dissatisfaction",
+            "B is taken for granted; D creates unexpected delight",
+            "B rewards improvement; D adds little user value"
+          ],
+          "answer": 3,
+          "explanation": "B's increasing satisfaction with speed illustrates a performance need. D's lack of user interest makes it indifferent.",
+          "difficulty": "easy",
+          "image": {
+            "src": "assets/questions/prioritization-board.svg",
+            "alt": "Four feature rows: A account access, value 120, cost 30, six days, expected and missed if absent; B faster search, value 80, cost 40, five days, satisfaction rises with speed; C smart suggestions, value 120, cost 40, three days, unexpected delight; D decorative badge, value 20, cost 20, two days, users show no interest."
+          }
+        },
+        {
+          "id": "ch5-q077",
+          "topic": "Two compatible categories",
+          "question": "A feature could delight users, but the team explicitly excludes it from the present release. Which labels can both be appropriate?",
+          "options": [
+            "Kano Performance and MoSCoW Must have because it is postponed",
+            "Kano Indifferent and MoSCoW Should have because it is surprising",
+            "Kano Excitement and MoSCoW Won't have this time",
+            "Kano Basic and MoSCoW Must have for every future release"
+          ],
+          "answer": 2,
+          "explanation": "Kano describes the satisfaction pattern; MoSCoW describes the item's place in the current release scope. A delighter can therefore be excluded this time.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q078",
+          "topic": "Conflicting value rankings",
+          "question": "Compare A and C using the lecture's value-to-cost rule and its WSJF preference for short valuable work. Which conclusion follows?",
+          "options": [
+            "Both rules favor A because it has a lower implementation cost",
+            "The ratio favors A; equal value and shorter duration favor C",
+            "Both rules favor C because a short task always has the largest ratio",
+            "The ratio favors C; equal value and shorter duration favor A"
+          ],
+          "answer": 1,
+          "explanation": "A's ratio is 120/30 = 4, compared with C's 120/40 = 3. Their expected values are equal, but C's duration is shorter.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/prioritization-board.svg",
+            "alt": "Four feature rows: A account access, value 120, cost 30, six days, expected and missed if absent; B faster search, value 80, cost 40, five days, satisfaction rises with speed; C smart suggestions, value 120, cost 40, three days, unexpected delight; D decorative badge, value 20, cost 20, two days, users show no interest."
+          }
+        },
+        {
+          "id": "ch5-q079",
+          "topic": "Dominating comparison",
+          "question": "Compared with B, why does C look stronger on both the lecture's value-to-cost rule and short valuable delivery?",
+          "options": [
+            "C has a higher ratio but a longer duration",
+            "C has a higher ratio and takes less time",
+            "C has the same ratio and the same duration",
+            "C has a lower ratio but a higher duration"
+          ],
+          "answer": 1,
+          "explanation": "C's ratio is 3 compared with B's 2, and C takes three days rather than five. Both comparisons favor C.",
+          "difficulty": "medium",
+          "image": {
+            "src": "assets/questions/prioritization-board.svg",
+            "alt": "Four feature rows: A account access, value 120, cost 30, six days, expected and missed if absent; B faster search, value 80, cost 40, five days, satisfaction rises with speed; C smart suggestions, value 120, cost 40, three days, unexpected delight; D decorative badge, value 20, cost 20, two days, users show no interest."
+          }
+        },
+        {
+          "id": "ch5-q080",
+          "topic": "Cheap but indifferent work",
+          "question": "A manager chooses D solely because its cost is lowest. What does the table show is missing from that decision?",
+          "options": [
+            "D has the strongest delight response because its duration is short",
+            "D has the highest ratio because it is the cheapest item",
+            "D has the lowest value-to-cost ratio and indifferent users",
+            "D has the greatest expected value despite its small budget"
+          ],
+          "answer": 2,
+          "explanation": "D's ratio is 20/20 = 1, lower than the others, and users show no interest. Low cost alone does not establish high value.",
+          "difficulty": "hard",
+          "image": {
+            "src": "assets/questions/prioritization-board.svg",
+            "alt": "Four feature rows: A account access, value 120, cost 30, six days, expected and missed if absent; B faster search, value 80, cost 40, five days, satisfaction rises with speed; C smart suggestions, value 120, cost 40, three days, unexpected delight; D decorative badge, value 20, cost 20, two days, users show no interest."
+          }
+        },
+        {
+          "id": "ch5-q081",
+          "topic": "Ratio sensitivity",
+          "question": "Under the lecture's expected-value-to-cost rule, what happens if an item's cost doubles while its expected value stays unchanged?",
+          "options": [
+            "Its ranking ratio stays unchanged",
+            "Its ranking ratio increases by one unit",
+            "Its ranking ratio doubles in value",
+            "Its ranking ratio is halved"
+          ],
+          "answer": 3,
+          "explanation": "The lecture uses expected value divided by implementation cost. Doubling the denominator while keeping the numerator fixed halves that ratio.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q082",
+          "topic": "Equal ranking ratios",
+          "question": "Item X offers value 100 at cost 25; Y offers value 200 at cost 50. How does the lecture's ratio rule compare them?",
+          "options": [
+            "They tie only if their durations are also equal",
+            "They tie with a ratio of four",
+            "X leads because its total cost is smaller",
+            "Y leads because its total value is doubled"
+          ],
+          "answer": 1,
+          "explanation": "Both expected-value-to-cost ratios are four. Other value factors may inform a choice, but this ratio alone does not separate them.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q083",
+          "topic": "Value-factor mapping",
+          "question": "Which mapping correctly interprets the benefits of a market survey, debt cleanup, and cost-saving automation?",
+          "options": [
+            "Survey: knowledge; debt cleanup: financial value; automation: risk reduction",
+            "Survey: risk reduction; debt cleanup: financial value; automation: knowledge",
+            "Survey: financial value; debt cleanup: knowledge; automation: risk reduction",
+            "Survey: knowledge; debt cleanup: risk reduction; automation: financial value"
+          ],
+          "answer": 3,
+          "explanation": "Market learning supports knowledge acquisition, addressing technical debt reduces risk, and direct cost savings provide financial value.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q084",
+          "topic": "Missing prioritization data",
+          "question": "A manager sees only a 3-point and an 8-point estimate and wants to rank the stories by the lecture's ROI rule. What additional information is needed?",
+          "options": [
+            "Expected value and implementation cost",
+            "Backlog priority and acceptance criteria",
+            "Total story points and historical velocity",
+            "Implementation effort and technical complexity"
+          ],
+          "answer": 0,
+          "explanation": "Story points describe relative effort, complexity, and risk. The lecture's ROI rule instead compares expected value with implementation cost.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q085",
+          "topic": "Equal story points",
+          "question": "Two stories each receive five points. Which conclusion is best supported?",
+          "options": [
+            "They have similar estimated relative size",
+            "They must occupy equal positions on the story map",
+            "They must deliver identical financial benefits",
+            "They must satisfy the same user acceptance conditions"
+          ],
+          "answer": 0,
+          "explanation": "Equal point estimates express similar relative size across effort, complexity, and risk. They do not establish equal value, priority, or acceptance conditions.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q086",
+          "topic": "Risk in sizing",
+          "question": "Two stories require similar coding effort, but one involves substantially more implementation uncertainty. Why might it receive more points?",
+          "options": [
+            "Story points also account for complexity and risk",
+            "Story points automatically increase with the story's sales value",
+            "Story points measure only the number of finished code changes",
+            "Story points exclude uncertainty until the work has been completed"
+          ],
+          "answer": 0,
+          "explanation": "Story points combine effort, complexity, and risk, so similar coding effort can still produce different overall relative estimates.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q087",
+          "topic": "Card values and totals",
+          "question": "A team successfully completes a three-point and an eight-point story. How should their total be recorded, given the lecture's card scale and velocity definition?",
+          "options": [
+            "5 points; the gap between the cards sets velocity",
+            "13 points; every total rounds up to a card value",
+            "8 points; only the largest card sets team velocity",
+            "11 points; totals need not be a card value"
+          ],
+          "answer": 3,
+          "explanation": "Velocity totals completed story points, so 3 + 8 = 11. The Fibonacci-style scale is used to size individual stories, not to round the sum of completed work.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q088",
+          "topic": "Re-voting after learning",
+          "question": "Planning Poker discussion uncovers a missing technical step after the first reveal. What should happen before the team settles its estimate?",
+          "options": [
+            "Retain the first majority vote without reconsidering scope",
+            "Use the first card revealed as the final estimate",
+            "Re-vote using the newly shared understanding",
+            "Replace the user story with the numerical average alone"
+          ],
+          "answer": 2,
+          "explanation": "The lecture's sequence uses discussion to uncover hidden work and then re-voting to reach shared understanding and an agreed estimate.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q089",
+          "topic": "Two estimation failures",
+          "question": "The most senior person states an estimate first, and the team dismisses a different estimate without discussion. Which repair addresses both issues?",
+          "options": [
+            "Reveal together and discard every estimate outside the majority",
+            "Reveal together and examine the outlier's reasoning",
+            "Reveal in seniority order and select the majority's first estimate",
+            "Reveal sequentially and replace discussion with a numerical average"
+          ],
+          "answer": 1,
+          "explanation": "Simultaneous reveal reduces anchoring, while outlier discussion exposes hidden complexities or risks. Both support an informed consensus.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch5-q090",
+          "topic": "False consensus",
+          "question": "Every participant reveals five points, but they later discover that each assumed different acceptance conditions. What should the team do?",
+          "options": [
+            "Keep the estimate because matching numbers settle all scope questions",
+            "Use the shared number to replace the missing acceptance conditions",
+            "Treat equal cards as proof that everyone understands the same work",
+            "Clarify the story and criteria before agreeing the estimate"
+          ],
+          "answer": 3,
+          "explanation": "Planning Poker aims for shared understanding, not just identical cards. Different acceptance assumptions mean the team still needs to clarify what completion requires.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch5-q091",
+          "topic": "Unfinished work",
+          "question": "An iteration ends with several stories described as 80% complete, but no story successfully completed. Under the lecture's velocity definition, what work counts?",
+          "options": [
+            "Zero points, because no stories were completed",
+            "All selected story points because work has started",
+            "The team's selected points divided by the story count",
+            "Eighty percent of every selected point estimate"
+          ],
+          "answer": 0,
+          "explanation": "Velocity counts successfully completed work during the iteration. Percentage-progress claims alone do not create completed story points.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q092",
+          "topic": "Using historical averages",
+          "question": "For this forecast, use the arithmetic mean of completed velocities 10 and 14. With 36 points remaining and similar conditions, how many iterations are forecast?",
+          "options": [
+            "3 iterations",
+            "6 iterations",
+            "2 iterations",
+            "4 iterations"
+          ],
+          "answer": 0,
+          "explanation": "The stated mean is (10 + 14)/2 = 12 points per iteration. At that rate, 36 remaining points correspond to three iterations.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q093",
+          "topic": "Compatible forecast units",
+          "question": "A backlog contains 20 stories of unknown size and historical velocity is 10 points per iteration. What prevents a valid two-iteration forecast?",
+          "options": [
+            "The backlog must have exactly ten stories in each user step",
+            "The highest estimate must be removed before any forecasting",
+            "Story count and story points are different units",
+            "The same user role must appear in every remaining story"
+          ],
+          "answer": 2,
+          "explanation": "Velocity is measured in completed story points, while a story count gives no total point size. The remaining work must be expressed in compatible units.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch5-q094",
+          "topic": "Updating a forecast",
+          "question": "At 10 points per iteration, a 40-point backlog suggested four iterations. Before work begins, the backlog gains 20 points. At the same rate, what is the revised forecast?",
+          "options": [
+            "2 iterations",
+            "6 iterations",
+            "8 iterations",
+            "4 iterations"
+          ],
+          "answer": 1,
+          "explanation": "The revised backlog is 60 points, and 60/10 = 6 iterations. Adaptive planning updates the forecast when the amount of work changes.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q095",
+          "topic": "Whole-iteration planning",
+          "question": "Assume exactly 10 points can be completed per iteration for this exercise. How many whole iterations are needed for 44 points?",
+          "options": [
+            "4 iterations",
+            "8 iterations",
+            "6 iterations",
+            "5 iterations"
+          ],
+          "answer": 3,
+          "explanation": "Four iterations cover only 40 points under the stated assumption. The remaining four points require a fifth whole iteration.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q096",
+          "topic": "Capacity and priorities",
+          "question": "Assume an eight-point capacity. A is a five-point Must have, B a three-point Should have, and C a two-point Could have. Which selection fits while preserving the stronger release priorities?",
+          "options": [
+            "A and B, totaling eight points",
+            "B and C, totaling five points",
+            "A, B, and C, totaling ten points",
+            "A and C, totaling seven points"
+          ],
+          "answer": 0,
+          "explanation": "A and B fit the stated capacity exactly and include the Must-have item plus the more important Should-have item, ahead of the Could-have convenience.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch5-q097",
+          "topic": "Overcommitted essentials",
+          "question": "A release has ten points of capacity, but its non-negotiable legal and core requirements total fifteen points. What is the most defensible planning response?",
+          "options": [
+            "Preserve the date and defer feasibility review until execution",
+            "Commit to fifteen points using past velocity as a guarantee",
+            "Revisit the release plan and constraints with stakeholders",
+            "Select the smallest stories before checking which essentials are omitted"
+          ],
+          "answer": 2,
+          "explanation": "Must-have requirements are vital to the release, while planning is collaborative and adaptive. The mismatch requires revisiting feasibility rather than hiding it through labels or completion claims.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "ch5-q098",
+          "topic": "Planning horizons",
+          "question": "A decision concerns today's immediate work rather than the broad direction of future product development. Which planning level is most directly involved?",
+          "options": [
+            "Daily planning",
+            "Roadmap planning",
+            "Product-vision planning",
+            "Release planning"
+          ],
+          "answer": 0,
+          "explanation": "The planning hierarchy runs from vision to daily work. An immediate decision about today's work belongs at the daily level.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "ch5-q099",
+          "topic": "Two roles of risk",
+          "question": "A task is prioritized because it reduces business risk, but receives a large estimate because performing it is uncertain. How do these uses of risk differ?",
+          "options": [
+            "One concerns work duration; the other fixes financial revenue",
+            "One concerns work value; the other concerns work size",
+            "One identifies a user role; the other defines a release exclusion",
+            "One guarantees delivery; the other removes the need for discussion"
+          ],
+          "answer": 1,
+          "explanation": "Risk reduction can contribute business value when prioritizing. Implementation risk also contributes to the relative size expressed in story points.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "ch5-q100",
+          "topic": "Velocity time window",
+          "question": "A team completed ten points in one iteration and fourteen in the next. What is its measured velocity for the second iteration?",
+          "options": [
+            "24 points",
+            "12 points",
+            "14 points",
+            "10 points"
+          ],
+          "answer": 2,
+          "explanation": "Velocity measures completed points in a single iteration. Fourteen is the second iteration's observed velocity; twelve is the two-iteration mean and twenty-four is the combined total.",
           "difficulty": "medium"
         }
       ]

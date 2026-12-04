@@ -2,7 +2,7 @@
 
 // Bump VERSION whenever questions.json, an image, or any app file changes.
 // Install downloads a complete new snapshot before the update can be activated.
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const BASE = new URL(self.registration.scope);
 const CACHE_PREFIX = `agile-practice:${encodeURIComponent(BASE.pathname)}:`;
 const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;
