@@ -1,0 +1,3610 @@
+{
+  "course": "BU-CSC 411 - Modelling and Simulation",
+  "note": "Source PDF page numbers are one-based. Questions apply the slide concepts to new scenarios; administrative and branding material is excluded.",
+  "chapters": [
+    {
+      "chapter": "ms-ch1",
+      "title": "Introduction to Modelling and Simulation",
+      "questions": [
+        {
+          "id": "ms-ch1-q001",
+          "pages": [
+            22,
+            25
+          ],
+          "learning_target": "Define a model as purposeful simplified representation"
+        },
+        {
+          "id": "ms-ch1-q002",
+          "pages": [
+            23,
+            39
+          ],
+          "learning_target": "Define simulation as operating a model"
+        },
+        {
+          "id": "ms-ch1-q003",
+          "pages": [
+            22,
+            23,
+            38,
+            39
+          ],
+          "learning_target": "Separate building a representation from operating it"
+        },
+        {
+          "id": "ms-ch1-q004",
+          "pages": [
+            25
+          ],
+          "learning_target": "Choose abstraction by the actual study question"
+        },
+        {
+          "id": "ms-ch1-q005",
+          "pages": [
+            25,
+            26
+          ],
+          "learning_target": "Interpret purpose dependence without claiming all models are equivalent"
+        },
+        {
+          "id": "ms-ch1-q006",
+          "pages": [
+            26
+          ],
+          "learning_target": "Compare broad-outline and fine-grained representation styles"
+        },
+        {
+          "id": "ms-ch1-q007",
+          "pages": [
+            26
+          ],
+          "learning_target": "Identify focused feature selection"
+        },
+        {
+          "id": "ms-ch1-q008",
+          "pages": [
+            26
+          ],
+          "learning_target": "Identify a model built to support an argument"
+        },
+        {
+          "id": "ms-ch1-q009",
+          "pages": [
+            26,
+            38
+          ],
+          "learning_target": "Explain coexistence of several representations of one system"
+        },
+        {
+          "id": "ms-ch1-q010",
+          "pages": [
+            22
+          ],
+          "learning_target": "Distinguish analytical representation from simulated operation"
+        },
+        {
+          "id": "ms-ch1-q011",
+          "pages": [
+            25
+          ],
+          "learning_target": "Locate simplification in the modelling cycle"
+        },
+        {
+          "id": "ms-ch1-q012",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "Interpret the analysis-to-design link"
+        },
+        {
+          "id": "ms-ch1-q013",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "Evaluate whether model analysis answers its real-world purpose"
+        },
+        {
+          "id": "ms-ch1-q014",
+          "pages": [
+            18,
+            20
+          ],
+          "learning_target": "Understand the model-versus-operation distinction in the lecture analogy"
+        },
+        {
+          "id": "ms-ch1-q015",
+          "pages": [
+            19,
+            20,
+            25
+          ],
+          "learning_target": "Connect initial analysis with feature choice"
+        },
+        {
+          "id": "ms-ch1-q016",
+          "pages": [
+            14
+          ],
+          "learning_target": "Apply the stated value theme to modelling practice"
+        },
+        {
+          "id": "ms-ch1-q017",
+          "pages": [
+            27
+          ],
+          "learning_target": "Define a system through relationships and purpose"
+        },
+        {
+          "id": "ms-ch1-q018",
+          "pages": [
+            28,
+            34
+          ],
+          "learning_target": "Identify the object of interest"
+        },
+        {
+          "id": "ms-ch1-q019",
+          "pages": [
+            29,
+            34
+          ],
+          "learning_target": "Define an entity property"
+        },
+        {
+          "id": "ms-ch1-q020",
+          "pages": [
+            30,
+            34
+          ],
+          "learning_target": "Define a time-consuming operation"
+        },
+        {
+          "id": "ms-ch1-q021",
+          "pages": [
+            31,
+            35
+          ],
+          "learning_target": "Define an instantaneous state-changing occurrence"
+        },
+        {
+          "id": "ms-ch1-q022",
+          "pages": [
+            32
+          ],
+          "learning_target": "Define state variables through sufficient current information"
+        },
+        {
+          "id": "ms-ch1-q023",
+          "pages": [
+            33
+          ],
+          "learning_target": "Define an ordered process"
+        },
+        {
+          "id": "ms-ch1-q024",
+          "pages": [
+            28,
+            29,
+            34
+          ],
+          "learning_target": "Separate an object from its individual property"
+        },
+        {
+          "id": "ms-ch1-q025",
+          "pages": [
+            30,
+            31
+          ],
+          "learning_target": "Distinguish an operation's duration from its start instant"
+        },
+        {
+          "id": "ms-ch1-q026",
+          "pages": [
+            32
+          ],
+          "learning_target": "Distinguish patterns of state change"
+        },
+        {
+          "id": "ms-ch1-q027",
+          "pages": [
+            29,
+            35
+          ],
+          "learning_target": "Identify aggregate banking state information"
+        },
+        {
+          "id": "ms-ch1-q028",
+          "pages": [
+            29,
+            34
+          ],
+          "learning_target": "Identify an individual healthcare entity attribute"
+        },
+        {
+          "id": "ms-ch1-q029",
+          "pages": [
+            32,
+            35
+          ],
+          "learning_target": "Recognize resource availability as current system state"
+        },
+        {
+          "id": "ms-ch1-q030",
+          "pages": [
+            34,
+            35
+          ],
+          "learning_target": "Explain why multistage state needs stage-specific counts"
+        },
+        {
+          "id": "ms-ch1-q031",
+          "pages": [
+            31,
+            32,
+            35
+          ],
+          "learning_target": "Detect a changed multistage state hidden by an unchanged combined count"
+        },
+        {
+          "id": "ms-ch1-q032",
+          "pages": [
+            33
+          ],
+          "learning_target": "Recognize the illustrated temporal process"
+        },
+        {
+          "id": "ms-ch1-q033",
+          "pages": [
+            31,
+            32
+          ],
+          "learning_target": "Separate instantaneous duration from the magnitude of a state effect"
+        },
+        {
+          "id": "ms-ch1-q034",
+          "pages": [
+            30,
+            33,
+            34
+          ],
+          "learning_target": "Place a time-consuming activity within a wider process"
+        },
+        {
+          "id": "ms-ch1-q035",
+          "pages": [
+            36
+          ],
+          "learning_target": "Recognize shared-resource waiting as the queueing mechanism"
+        },
+        {
+          "id": "ms-ch1-q036",
+          "pages": [
+            36
+          ],
+          "learning_target": "Transfer the customer role to a computing system"
+        },
+        {
+          "id": "ms-ch1-q037",
+          "pages": [
+            37
+          ],
+          "learning_target": "Recognize buffer capacity as a model characteristic"
+        },
+        {
+          "id": "ms-ch1-q038",
+          "pages": [
+            37
+          ],
+          "learning_target": "Identify the service resource's capability"
+        },
+        {
+          "id": "ms-ch1-q039",
+          "pages": [
+            31,
+            37
+          ],
+          "learning_target": "Associate flow events with the stated rate description"
+        },
+        {
+          "id": "ms-ch1-q040",
+          "pages": [
+            36,
+            37,
+            50
+          ],
+          "learning_target": "Apply resource unavailability to the waiting mechanism"
+        },
+        {
+          "id": "ms-ch1-q041",
+          "pages": [
+            36,
+            37
+          ],
+          "learning_target": "Map customers and service resources to a nonphysical queue"
+        },
+        {
+          "id": "ms-ch1-q042",
+          "pages": [
+            32,
+            35
+          ],
+          "learning_target": "Evaluate whether a saved description captures current system state"
+        },
+        {
+          "id": "ms-ch1-q043",
+          "pages": [
+            36,
+            37
+          ],
+          "learning_target": "Interpret a queue buffer in a service-flow representation"
+        },
+        {
+          "id": "ms-ch1-q044",
+          "pages": [
+            31,
+            32,
+            35,
+            37
+          ],
+          "learning_target": "Apply an arrival event to the queue-length state variable"
+        },
+        {
+          "id": "ms-ch1-q045",
+          "pages": [
+            31,
+            32,
+            35,
+            37
+          ],
+          "learning_target": "Update two connected state descriptions at a service-start event"
+        },
+        {
+          "id": "ms-ch1-q046",
+          "pages": [
+            29,
+            32,
+            34,
+            35
+          ],
+          "learning_target": "Distinguish an entity attribute from aggregate hospital state in a visual record"
+        },
+        {
+          "id": "ms-ch1-q047",
+          "pages": [
+            50
+          ],
+          "learning_target": "Identify waiting time from arrival and service-start boundaries"
+        },
+        {
+          "id": "ms-ch1-q048",
+          "pages": [
+            50
+          ],
+          "learning_target": "Read a service duration rather than a timestamp from the visual timeline"
+        },
+        {
+          "id": "ms-ch1-q049",
+          "pages": [
+            50
+          ],
+          "learning_target": "Interpret the full response interval as waiting plus service"
+        },
+        {
+          "id": "ms-ch1-q050",
+          "pages": [
+            50
+          ],
+          "learning_target": "Calculate response time using elapsed rather than absolute time"
+        },
+        {
+          "id": "ms-ch1-q051",
+          "pages": [
+            50
+          ],
+          "learning_target": "Infer queueing time from response and service durations"
+        },
+        {
+          "id": "ms-ch1-q052",
+          "pages": [
+            50
+          ],
+          "learning_target": "Reason about response time when no waiting occurs"
+        },
+        {
+          "id": "ms-ch1-q053",
+          "pages": [
+            50
+          ],
+          "learning_target": "Calculate throughput as completed customers per observation time"
+        },
+        {
+          "id": "ms-ch1-q054",
+          "pages": [
+            50
+          ],
+          "learning_target": "Compare total response while separating its components"
+        },
+        {
+          "id": "ms-ch1-q055",
+          "pages": [
+            50
+          ],
+          "learning_target": "Use component measurements to locate a performance change"
+        },
+        {
+          "id": "ms-ch1-q056",
+          "pages": [
+            48,
+            50
+          ],
+          "learning_target": "Distinguish output rate from time-based performance metrics"
+        },
+        {
+          "id": "ms-ch1-q057",
+          "pages": [
+            48
+          ],
+          "learning_target": "Define a performance metric by measurability and purpose"
+        },
+        {
+          "id": "ms-ch1-q058",
+          "pages": [
+            48
+          ],
+          "learning_target": "Recognize the three stated methods of performance evaluation"
+        },
+        {
+          "id": "ms-ch1-q059",
+          "pages": [
+            48,
+            49
+          ],
+          "learning_target": "Select execution time for a program-completion objective"
+        },
+        {
+          "id": "ms-ch1-q060",
+          "pages": [
+            48,
+            49
+          ],
+          "learning_target": "Match a network delay question to the correct metric"
+        },
+        {
+          "id": "ms-ch1-q061",
+          "pages": [
+            49
+          ],
+          "learning_target": "Recognize a capacity-planning performance objective"
+        },
+        {
+          "id": "ms-ch1-q062",
+          "pages": [
+            51
+          ],
+          "learning_target": "Define the two workload dimensions"
+        },
+        {
+          "id": "ms-ch1-q063",
+          "pages": [
+            51
+          ],
+          "learning_target": "Identify a workload-nature difference when arrival counts match"
+        },
+        {
+          "id": "ms-ch1-q064",
+          "pages": [
+            51
+          ],
+          "learning_target": "Separate amount and type within one cafeteria workload"
+        },
+        {
+          "id": "ms-ch1-q065",
+          "pages": [
+            51,
+            52
+          ],
+          "learning_target": "Detect a workload mismatch hidden by equal arrival rates"
+        },
+        {
+          "id": "ms-ch1-q066",
+          "pages": [
+            52
+          ],
+          "learning_target": "Explain the purpose of a representative benchmark"
+        },
+        {
+          "id": "ms-ch1-q067",
+          "pages": [
+            52
+          ],
+          "learning_target": "Apply standardized tests to a model comparison"
+        },
+        {
+          "id": "ms-ch1-q068",
+          "pages": [
+            51,
+            52
+          ],
+          "learning_target": "Recognize that matching procedures alone does not match benchmark inputs"
+        },
+        {
+          "id": "ms-ch1-q069",
+          "pages": [
+            48,
+            52
+          ],
+          "learning_target": "Separate equal test conditions from equal measured outcomes"
+        },
+        {
+          "id": "ms-ch1-q070",
+          "pages": [
+            48,
+            50,
+            51
+          ],
+          "learning_target": "Classify a controlled increase in offered workload"
+        },
+        {
+          "id": "ms-ch1-q071",
+          "pages": [
+            48,
+            50
+          ],
+          "learning_target": "Choose the metric that fits an end-to-end time objective"
+        },
+        {
+          "id": "ms-ch1-q072",
+          "pages": [
+            37,
+            50,
+            51
+          ],
+          "learning_target": "Distinguish input arrival quantity from completed output rate"
+        },
+        {
+          "id": "ms-ch1-q073",
+          "pages": [
+            48,
+            49,
+            50
+          ],
+          "learning_target": "Avoid inferring an unmeasured time metric from an output-rate result"
+        },
+        {
+          "id": "ms-ch1-q074",
+          "pages": [
+            28,
+            30,
+            31,
+            48
+          ],
+          "learning_target": "Distinguish named metrics from model components"
+        },
+        {
+          "id": "ms-ch1-q075",
+          "pages": [
+            51,
+            52
+          ],
+          "learning_target": "Design a workload description that preserves both amount and composition"
+        },
+        {
+          "id": "ms-ch1-q076",
+          "pages": [
+            24,
+            40,
+            45
+          ],
+          "learning_target": "Choose simulation when a real experiment carries practical barriers"
+        },
+        {
+          "id": "ms-ch1-q077",
+          "pages": [
+            40
+          ],
+          "learning_target": "Connect inaccessible observations with a reason to simulate"
+        },
+        {
+          "id": "ms-ch1-q078",
+          "pages": [
+            40,
+            41
+          ],
+          "learning_target": "Apply preconstruction simulation to an unbuilt design"
+        },
+        {
+          "id": "ms-ch1-q079",
+          "pages": [
+            25,
+            40,
+            41
+          ],
+          "learning_target": "Connect simulated alternatives with an optimization decision"
+        },
+        {
+          "id": "ms-ch1-q080",
+          "pages": [
+            41,
+            42
+          ],
+          "learning_target": "Recognize analysis of an operating system as a simulation use"
+        },
+        {
+          "id": "ms-ch1-q081",
+          "pages": [
+            43,
+            44
+          ],
+          "learning_target": "Explain the training value of a virtual flight environment"
+        },
+        {
+          "id": "ms-ch1-q082",
+          "pages": [
+            40,
+            43,
+            45
+          ],
+          "learning_target": "Select simulation for a hazardous operational rehearsal"
+        },
+        {
+          "id": "ms-ch1-q083",
+          "pages": [
+            23,
+            43,
+            44
+          ],
+          "learning_target": "Recognize simulated physical behaviour in an entertainment setting"
+        },
+        {
+          "id": "ms-ch1-q084",
+          "pages": [
+            42,
+            44
+          ],
+          "learning_target": "Match protocol investigation with the system-analysis application"
+        },
+        {
+          "id": "ms-ch1-q085",
+          "pages": [
+            44
+          ],
+          "learning_target": "Recognize the computing context of scalable-software simulation"
+        },
+        {
+          "id": "ms-ch1-q086",
+          "pages": [
+            42,
+            44
+          ],
+          "learning_target": "Apply the transport-system examples to an urban operations decision"
+        },
+        {
+          "id": "ms-ch1-q087",
+          "pages": [
+            42
+          ],
+          "learning_target": "Recognize the range of system-analysis domains"
+        },
+        {
+          "id": "ms-ch1-q088",
+          "pages": [
+            43
+          ],
+          "learning_target": "Recognize the stated digital-twin application examples"
+        },
+        {
+          "id": "ms-ch1-q089",
+          "pages": [
+            35
+          ],
+          "learning_target": "Retain state distinctions needed for a triage-class comparison"
+        },
+        {
+          "id": "ms-ch1-q090",
+          "pages": [
+            46
+          ],
+          "learning_target": "Identify analytical intractability as a reason to simulate"
+        },
+        {
+          "id": "ms-ch1-q091",
+          "pages": [
+            46
+          ],
+          "learning_target": "Explain the complementary role of formulas in checking simulation"
+        },
+        {
+          "id": "ms-ch1-q092",
+          "pages": [
+            25,
+            26,
+            46
+          ],
+          "learning_target": "Interpret formula agreement without overstating model validity"
+        },
+        {
+          "id": "ms-ch1-q093",
+          "pages": [
+            30,
+            31,
+            32,
+            33,
+            38
+          ],
+          "learning_target": "Compare event and process perspectives without confusing them with continuous change"
+        },
+        {
+          "id": "ms-ch1-q094",
+          "pages": [
+            25,
+            26
+          ],
+          "learning_target": "Assess the reuse of a model built for another purpose"
+        },
+        {
+          "id": "ms-ch1-q095",
+          "pages": [
+            23,
+            24
+          ],
+          "learning_target": "Connect model manipulation, simulated observation, and real-system inference"
+        },
+        {
+          "id": "ms-ch1-q096",
+          "pages": [
+            28,
+            29,
+            30,
+            31,
+            34,
+            35
+          ],
+          "learning_target": "Apply the entity-attribute-activity-event distinctions together"
+        },
+        {
+          "id": "ms-ch1-q097",
+          "pages": [
+            39
+          ],
+          "learning_target": "Explain state evolution in the described computer simulation"
+        },
+        {
+          "id": "ms-ch1-q098",
+          "pages": [
+            22,
+            23,
+            25
+          ],
+          "learning_target": "Recognize simplified representation across the everyday model examples"
+        },
+        {
+          "id": "ms-ch1-q099",
+          "pages": [
+            25,
+            40,
+            45,
+            46,
+            48
+          ],
+          "learning_target": "Combine practical barriers and analytical limits in method selection"
+        },
+        {
+          "id": "ms-ch1-q100",
+          "pages": [
+            48,
+            50,
+            51,
+            52
+          ],
+          "learning_target": "Combine metric selection with fair workload control in a design comparison"
+        }
+      ],
+      "source_pdf": "BU-CSC_411_Topic_01_Introductory_Deck.pdf",
+      "source_pages": 55
+    },
+    {
+      "chapter": "ms-ch2",
+      "title": "Modelling Concepts and the Steps of a Simulation Study",
+      "questions": [
+        {
+          "id": "ms-ch2-q001",
+          "pages": [
+            5,
+            7,
+            10,
+            16
+          ],
+          "learning_target": "A model represents the main workings needed for its purpose; it is deliberately simpler than the real system."
+        },
+        {
+          "id": "ms-ch2-q002",
+          "pages": [
+            11
+          ],
+          "learning_target": "Modelling uses a specific representation or tool to study how a system behaves."
+        },
+        {
+          "id": "ms-ch2-q003",
+          "pages": [
+            5,
+            7
+          ],
+          "learning_target": "A model without boundaries can become impossible to finish or check and fail to answer a clear question."
+        },
+        {
+          "id": "ms-ch2-q004",
+          "pages": [
+            12
+          ],
+          "learning_target": "The lecture uses app response and Wi-Fi access performance as systems questions involving uncertain timing and interactions."
+        },
+        {
+          "id": "ms-ch2-q005",
+          "pages": [
+            16,
+            45,
+            46
+          ],
+          "learning_target": "A useful simplification omits details that do not influence the question; a detail being fixed is not itself a reason to exclude it."
+        },
+        {
+          "id": "ms-ch2-q006",
+          "pages": [
+            36,
+            40,
+            45,
+            46
+          ],
+          "learning_target": "An initially reasonable boundary may need revision when validation reveals an omitted influence on waiting time."
+        },
+        {
+          "id": "ms-ch2-q007",
+          "pages": [
+            16
+          ],
+          "learning_target": "Accuracy concerns how closely the model approaches the real system for the behaviour of interest."
+        },
+        {
+          "id": "ms-ch2-q008",
+          "pages": [
+            16
+          ],
+          "learning_target": "A simplified model is useful unless the omitted detail matters to the decision or behaviour being studied."
+        },
+        {
+          "id": "ms-ch2-q009",
+          "pages": [
+            30,
+            31
+          ],
+          "learning_target": "The practical objective is to compare improvements by waiting-time reduction relative to their cost."
+        },
+        {
+          "id": "ms-ch2-q010",
+          "pages": [
+            14,
+            16,
+            31,
+            32
+          ],
+          "learning_target": "The appropriate level of detail depends on the question, so model boundaries must be evaluated against purpose."
+        },
+        {
+          "id": "ms-ch2-q011",
+          "pages": [
+            10,
+            13
+          ],
+          "learning_target": "Models can represent concepts and abstractions as well as physical objects and systems."
+        },
+        {
+          "id": "ms-ch2-q012",
+          "pages": [
+            5,
+            7,
+            16
+          ],
+          "learning_target": "Choosing what to leave out helps keep a model bounded, answerable and checkable."
+        },
+        {
+          "id": "ms-ch2-q013",
+          "pages": [
+            11,
+            17
+          ],
+          "learning_target": "Analytic modelling uses mathematical relationships when a suitable formulation is feasible."
+        },
+        {
+          "id": "ms-ch2-q014",
+          "pages": [
+            11
+          ],
+          "learning_target": "The lecture describes experimental modelling through working models such as wind tunnels and pilot plants."
+        },
+        {
+          "id": "ms-ch2-q015",
+          "pages": [
+            11,
+            17
+          ],
+          "learning_target": "Simulation is useful when an adequate formula is unavailable or oversimplifies important behaviour, but its program still needs testing."
+        },
+        {
+          "id": "ms-ch2-q016",
+          "pages": [
+            17
+          ],
+          "learning_target": "A suitable formula may be exact under its assumptions and faster to use than developing a simulation."
+        },
+        {
+          "id": "ms-ch2-q017",
+          "pages": [
+            14
+          ],
+          "learning_target": "The model defines S as distance, V as walking speed and t as observed time."
+        },
+        {
+          "id": "ms-ch2-q018",
+          "pages": [
+            14
+          ],
+          "learning_target": "Rearranging S = V × t gives t = 600 / 1.4 = 428.6 seconds, approximately 7.14 minutes."
+        },
+        {
+          "id": "ms-ch2-q019",
+          "pages": [
+            14
+          ],
+          "learning_target": "The time units must match the denominator of the speed unit so that seconds cancel."
+        },
+        {
+          "id": "ms-ch2-q020",
+          "pages": [
+            14,
+            15
+          ],
+          "learning_target": "Eight minutes is 480 seconds; subtracting 600 / 1.4 leaves about 51.4 seconds for other delays."
+        },
+        {
+          "id": "ms-ch2-q021",
+          "pages": [
+            14,
+            15
+          ],
+          "learning_target": "Extra delays matter when judging whether a student will arrive on time, particularly with a small time margin."
+        },
+        {
+          "id": "ms-ch2-q022",
+          "pages": [
+            14,
+            16,
+            17
+          ],
+          "learning_target": "The best approach is the one that represents the real system adequately for the decision, not merely the one giving a precise number."
+        },
+        {
+          "id": "ms-ch2-q023",
+          "pages": [
+            19,
+            20
+          ],
+          "learning_target": "A dynamic model represents a system as it evolves over time; randomness is a separate classification."
+        },
+        {
+          "id": "ms-ch2-q024",
+          "pages": [
+            19,
+            23
+          ],
+          "learning_target": "A static model concerns a snapshot or quantity without a modelled time evolution; repeated sampling alone does not make it dynamic."
+        },
+        {
+          "id": "ms-ch2-q025",
+          "pages": [
+            20
+          ],
+          "learning_target": "A deterministic model has no random component, so the same inputs produce the same outputs."
+        },
+        {
+          "id": "ms-ch2-q026",
+          "pages": [
+            20,
+            21
+          ],
+          "learning_target": "Random arrivals and service times provide probabilistic components; event timing and state jumps are separate dimensions."
+        },
+        {
+          "id": "ms-ch2-q027",
+          "pages": [
+            21
+          ],
+          "learning_target": "A tank level can vary smoothly, whereas counts change in discrete increments."
+        },
+        {
+          "id": "ms-ch2-q028",
+          "pages": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "learning_target": "The cafeteria state changes at events, evolves over time and includes random arrivals or service durations."
+        },
+        {
+          "id": "ms-ch2-q029",
+          "pages": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "learning_target": "Smooth change, time evolution and absence of randomness describe different dimensions and can occur together."
+        },
+        {
+          "id": "ms-ch2-q030",
+          "pages": [
+            23
+          ],
+          "learning_target": "Monte Carlo sampling explores the range and frequency of outcomes under uncertain inputs."
+        },
+        {
+          "id": "ms-ch2-q031",
+          "pages": [
+            23
+          ],
+          "learning_target": "Counting losses relative to the number of sampled futures estimates the chance of loss under the model's assumptions."
+        },
+        {
+          "id": "ms-ch2-q032",
+          "pages": [
+            22
+          ],
+          "learning_target": "The lecture places fitting to data across categories, because data fitting is an activity rather than a single model classification."
+        },
+        {
+          "id": "ms-ch2-q033",
+          "pages": [
+            28,
+            29,
+            39,
+            40
+          ],
+          "learning_target": "Verification, validation and experimentation can send a study back to revise earlier work."
+        },
+        {
+          "id": "ms-ch2-q034",
+          "pages": [
+            29,
+            30
+          ],
+          "learning_target": "Problem formulation identifies the problem and the practical, scientific or theoretical reason for addressing it."
+        },
+        {
+          "id": "ms-ch2-q035",
+          "pages": [
+            31
+          ],
+          "learning_target": "Goals connect the model to its intended use; building a model is often a means to a decision."
+        },
+        {
+          "id": "ms-ch2-q036",
+          "pages": [
+            32
+          ],
+          "learning_target": "A conceptual model gives the abstract system structure, relevant entities and chosen level of detail."
+        },
+        {
+          "id": "ms-ch2-q037",
+          "pages": [
+            33,
+            47
+          ],
+          "learning_target": "Specification fills in the detailed data, distributions and other inputs needed to implement the conceptual structure."
+        },
+        {
+          "id": "ms-ch2-q038",
+          "pages": [
+            34
+          ],
+          "learning_target": "The computational model translates the specification into an executable program or simulation environment."
+        },
+        {
+          "id": "ms-ch2-q039",
+          "pages": [
+            29,
+            32,
+            33,
+            34
+          ],
+          "learning_target": "The abstract representation is detailed in a specification and then implemented as a computational model."
+        },
+        {
+          "id": "ms-ch2-q040",
+          "pages": [
+            32,
+            46
+          ],
+          "learning_target": "These statements identify entities, events and boundaries rather than numeric inputs or executable code."
+        },
+        {
+          "id": "ms-ch2-q041",
+          "pages": [
+            33,
+            47
+          ],
+          "learning_target": "The specification supplies concrete input details that a computational implementation will need."
+        },
+        {
+          "id": "ms-ch2-q042",
+          "pages": [
+            32,
+            33,
+            34,
+            36
+          ],
+          "learning_target": "Specification supplies the detailed rates, distributions and reproducibility inputs between the conceptual and computational models."
+        },
+        {
+          "id": "ms-ch2-q043",
+          "pages": [
+            34
+          ],
+          "learning_target": "Performance, interoperability and scalability concern how the implementation operates rather than the system events it represents."
+        },
+        {
+          "id": "ms-ch2-q044",
+          "pages": [
+            31,
+            38
+          ],
+          "learning_target": "Goals can emerge or be refined during modelling, but changes should still serve an explicit decision and be documented."
+        },
+        {
+          "id": "ms-ch2-q045",
+          "pages": [
+            25,
+            27,
+            35
+          ],
+          "learning_target": "Verification asks whether the program correctly implements the model or specification: whether we built the model right."
+        },
+        {
+          "id": "ms-ch2-q046",
+          "pages": [
+            26,
+            27,
+            36
+          ],
+          "learning_target": "Validation asks whether the model is an adequate representation for the intended real-world purpose."
+        },
+        {
+          "id": "ms-ch2-q047",
+          "pages": [
+            25,
+            27
+          ],
+          "learning_target": "The conceptual requirement may be correct while the implemented units are wrong, which is a verification issue."
+        },
+        {
+          "id": "ms-ch2-q048",
+          "pages": [
+            26,
+            27
+          ],
+          "learning_target": "Correct code can implement an inadequate model; omitted important real behaviour is a validation problem."
+        },
+        {
+          "id": "ms-ch2-q049",
+          "pages": [
+            32,
+            33,
+            47
+          ],
+          "learning_target": "Verification capacity is 2 × 60/6 = 20 students per minute; serving capacity is 3 × 60/12 = 15. These nominal rates alone do not give the actual waiting-time distribution."
+        },
+        {
+          "id": "ms-ch2-q050",
+          "pages": [
+            35,
+            41,
+            42,
+            51
+          ],
+          "learning_target": "A hand trace tests program behaviour against the intended model and is a verification technique."
+        },
+        {
+          "id": "ms-ch2-q051",
+          "pages": [
+            41,
+            42
+          ],
+          "learning_target": "A negative queue count signals an implementation or bookkeeping error that should be investigated through verification."
+        },
+        {
+          "id": "ms-ch2-q052",
+          "pages": [
+            36
+          ],
+          "learning_target": "A program can match its specification yet disagree with reality; validation investigates the adequacy of that representation."
+        },
+        {
+          "id": "ms-ch2-q053",
+          "pages": [
+            41,
+            42
+          ],
+          "learning_target": "The mismatch is between real behaviour and the model's assumptions, so validation may require revising the arrival representation."
+        },
+        {
+          "id": "ms-ch2-q054",
+          "pages": [
+            35,
+            51
+          ],
+          "learning_target": "Reviewing code with a peer helps uncover implementation mistakes and supports verification."
+        },
+        {
+          "id": "ms-ch2-q055",
+          "pages": [
+            35,
+            51
+          ],
+          "learning_target": "A deliberately simple, compatible case makes it possible to compare program results with an analytic result during verification."
+        },
+        {
+          "id": "ms-ch2-q056",
+          "pages": [
+            35,
+            36,
+            37
+          ],
+          "learning_target": "Simple-case checks provide verification evidence, but do not establish complete program correctness or real-world validity."
+        },
+        {
+          "id": "ms-ch2-q057",
+          "pages": [
+            37
+          ],
+          "learning_target": "Face validity asks knowledgeable people whether the model's behaviour appears reasonable."
+        },
+        {
+          "id": "ms-ch2-q058",
+          "pages": [
+            37
+          ],
+          "learning_target": "Historical validation compares model behaviour with observations from a known past period."
+        },
+        {
+          "id": "ms-ch2-q059",
+          "pages": [
+            37,
+            51
+          ],
+          "learning_target": "Sensitivity checks explore whether responses to changed inputs are credible, rather than assuming a linear relationship."
+        },
+        {
+          "id": "ms-ch2-q060",
+          "pages": [
+            37,
+            51
+          ],
+          "learning_target": "The lecture uses zero arrivals producing zero queue as an extreme check on model behaviour."
+        },
+        {
+          "id": "ms-ch2-q061",
+          "pages": [
+            51
+          ],
+          "learning_target": "The lecture warns that doubling arrivals need not simply double waiting; responses should be assessed for realistic behaviour."
+        },
+        {
+          "id": "ms-ch2-q062",
+          "pages": [
+            36,
+            37
+          ],
+          "learning_target": "Validation remains incomplete and purpose-dependent, even when several checks support the model."
+        },
+        {
+          "id": "ms-ch2-q063",
+          "pages": [
+            35,
+            36,
+            51
+          ],
+          "learning_target": "Analytic simple cases can support verification, while observed-system comparisons support validation."
+        },
+        {
+          "id": "ms-ch2-q064",
+          "pages": [
+            36,
+            37
+          ],
+          "learning_target": "Face validity is one source of evidence, not a substitute for historical comparisons or other validation checks."
+        },
+        {
+          "id": "ms-ch2-q065",
+          "pages": [
+            38
+          ],
+          "learning_target": "Program documentation explains implementation and modification, while results documentation explains findings and recommendations."
+        },
+        {
+          "id": "ms-ch2-q066",
+          "pages": [
+            38
+          ],
+          "learning_target": "Progress and results documentation records what was tried, found and recommended for the decision."
+        },
+        {
+          "id": "ms-ch2-q067",
+          "pages": [
+            38,
+            47,
+            50
+          ],
+          "learning_target": "Recording the seed allows the simulation's random draws and resulting run to be reproduced."
+        },
+        {
+          "id": "ms-ch2-q068",
+          "pages": [
+            32,
+            38,
+            46,
+            47
+          ],
+          "learning_target": "Assumptions and inputs reveal whether the representation still suits the later decision or conditions."
+        },
+        {
+          "id": "ms-ch2-q069",
+          "pages": [
+            29,
+            38,
+            40
+          ],
+          "learning_target": "Documentation supports understanding and changing the program and records what the study tried and learned."
+        },
+        {
+          "id": "ms-ch2-q070",
+          "pages": [
+            39
+          ],
+          "learning_target": "The expanded lifecycle proceeds to experimental design, then simulation runs and analysis."
+        },
+        {
+          "id": "ms-ch2-q071",
+          "pages": [
+            39,
+            40
+          ],
+          "learning_target": "The experimentation loop asks whether the experiment has answered the question; further design and runs may be needed."
+        },
+        {
+          "id": "ms-ch2-q072",
+          "pages": [
+            39,
+            40
+          ],
+          "learning_target": "A verification failure requires correcting the computational model so it implements the specification."
+        },
+        {
+          "id": "ms-ch2-q073",
+          "pages": [
+            39,
+            40
+          ],
+          "learning_target": "A validation failure can require revising the conceptual representation, rather than only repairing code."
+        },
+        {
+          "id": "ms-ch2-q074",
+          "pages": [
+            39
+          ],
+          "learning_target": "When the experiment has answered the question sufficiently, the lifecycle proceeds to documentation."
+        },
+        {
+          "id": "ms-ch2-q075",
+          "pages": [
+            31
+          ],
+          "learning_target": "A yields 4/20,000 versus B's 6/40,000 minutes per naira, so A better serves this stated metric despite B's larger absolute reduction."
+        },
+        {
+          "id": "ms-ch2-q076",
+          "pages": [
+            30,
+            31
+          ],
+          "learning_target": "Comparing waiting improvement per naira requires both a relevant wait measure and each alternative's cost."
+        },
+        {
+          "id": "ms-ch2-q077",
+          "pages": [
+            32,
+            46
+          ],
+          "learning_target": "The two terminals provide the first service stage and the three counters the second; a student uses a resource at each stage rather than every resource."
+        },
+        {
+          "id": "ms-ch2-q078",
+          "pages": [
+            32,
+            46
+          ],
+          "learning_target": "Students move through the system, while terminals and counters provide constrained service capacity."
+        },
+        {
+          "id": "ms-ch2-q079",
+          "pages": [
+            33,
+            47
+          ],
+          "learning_target": "Observed service times provide data for specifying model inputs and selecting or fitting duration distributions."
+        },
+        {
+          "id": "ms-ch2-q080",
+          "pages": [
+            33,
+            47
+          ],
+          "learning_target": "Windowed arrival counts can capture the changing arrival intensity, including a peak that a whole-period average might hide."
+        },
+        {
+          "id": "ms-ch2-q081",
+          "pages": [
+            47
+          ],
+          "learning_target": "The slide calls these distributions first guesses, so they are assumptions rather than guaranteed descriptions of the system."
+        },
+        {
+          "id": "ms-ch2-q082",
+          "pages": [
+            47,
+            48,
+            49,
+            50
+          ],
+          "learning_target": "A fixed seed can reproduce a stochastic simulation's pseudo-random stream; it does not remove the model's random components."
+        },
+        {
+          "id": "ms-ch2-q083",
+          "pages": [
+            36,
+            37,
+            38,
+            50
+          ],
+          "learning_target": "Seed repeatability supports reproducibility; whether the model adequately represents reality still requires validation."
+        },
+        {
+          "id": "ms-ch2-q084",
+          "pages": [
+            48,
+            49,
+            50
+          ],
+          "learning_target": "The future-event list schedules what happens next in simulated time, while the waiting queue records entities awaiting service."
+        },
+        {
+          "id": "ms-ch2-q085",
+          "pages": [
+            48,
+            49,
+            50
+          ],
+          "learning_target": "A next-event simulation processes the earliest future event, which is the arrival at time 8."
+        },
+        {
+          "id": "ms-ch2-q086",
+          "pages": [
+            48,
+            49,
+            50
+          ],
+          "learning_target": "The simulation clock jumps to the next event because the represented discrete state does not change in the intervening gap."
+        },
+        {
+          "id": "ms-ch2-q087",
+          "pages": [
+            48,
+            49,
+            50
+          ],
+          "learning_target": "An event list contains scheduled state-changing occurrences, whereas a waiting queue contains entities awaiting a resource."
+        },
+        {
+          "id": "ms-ch2-q088",
+          "pages": [
+            48,
+            49
+          ],
+          "learning_target": "An arrival event must update the current system and arrange the subsequent arrival so the simulated stream continues."
+        },
+        {
+          "id": "ms-ch2-q089",
+          "pages": [
+            48,
+            49
+          ],
+          "learning_target": "The example departure routine frees the resource and starts the next queued entity when one is available."
+        },
+        {
+          "id": "ms-ch2-q090",
+          "pages": [
+            32,
+            46,
+            48
+          ],
+          "learning_target": "Queue length is a state variable updated when an entity joins or leaves the waiting line; resource counts are fixed inputs in this case."
+        },
+        {
+          "id": "ms-ch2-q091",
+          "pages": [
+            34,
+            48,
+            49
+          ],
+          "learning_target": "Python and R are implementation choices; verification concerns whether each computational model follows the intended specification."
+        },
+        {
+          "id": "ms-ch2-q092",
+          "pages": [
+            29,
+            38,
+            44,
+            48,
+            49
+          ],
+          "learning_target": "A computational model sits within a larger lifecycle that includes problem definition, conceptual work, verification, validation and experimentation."
+        },
+        {
+          "id": "ms-ch2-q093",
+          "pages": [
+            14,
+            16,
+            45,
+            46
+          ],
+          "learning_target": "Extra detail should earn its place by improving the representation of influences relevant to the study question."
+        },
+        {
+          "id": "ms-ch2-q094",
+          "pages": [
+            34
+          ],
+          "learning_target": "Computational modelling includes nonfunctional requirements such as performance and scalability in addition to correct system logic."
+        },
+        {
+          "id": "ms-ch2-q095",
+          "pages": [
+            35,
+            37,
+            51
+          ],
+          "learning_target": "Historical validation reuses past inputs and compares model outcomes with corresponding real observations."
+        },
+        {
+          "id": "ms-ch2-q096",
+          "pages": [
+            33
+          ],
+          "learning_target": "The specification stage fills in details such as network topology, message sizes and arrival rates needed for implementation."
+        },
+        {
+          "id": "ms-ch2-q097",
+          "pages": [
+            14,
+            15
+          ],
+          "learning_target": "Representation B includes influences such as rain, stopping and queuing that can matter to arriving on time."
+        },
+        {
+          "id": "ms-ch2-q098",
+          "pages": [
+            35,
+            36,
+            39
+          ],
+          "learning_target": "Passing verification does not establish validation; the model still needs evidence of adequacy for the intended system and decision."
+        },
+        {
+          "id": "ms-ch2-q099",
+          "pages": [
+            31,
+            39,
+            40
+          ],
+          "learning_target": "This is an incomplete experimental comparison, so revising the experiment is more direct than assuming a modelling or coding defect."
+        },
+        {
+          "id": "ms-ch2-q100",
+          "pages": [
+            33,
+            47
+          ],
+          "learning_target": "Measured verification durations help specify service inputs; simulated queues and recommendations are study outputs."
+        },
+        {
+          "id": "ms-ch2-q101",
+          "pages": [
+            31,
+            38
+          ],
+          "learning_target": "Results documentation explains what was tried and found, while assumptions and inputs help readers interpret the recommendation."
+        },
+        {
+          "id": "ms-ch2-q102",
+          "pages": [
+            37,
+            48,
+            51
+          ],
+          "learning_target": "Zero arrivals imply no new queue entries, and the skeleton starts with an empty queue. An initial backlog would make an always-empty-queue expectation inappropriate."
+        },
+        {
+          "id": "ms-ch2-q103",
+          "pages": [
+            25,
+            26,
+            27
+          ],
+          "learning_target": "A's code violates the intended units, while B's correctly implemented model leaves out relevant behaviour."
+        },
+        {
+          "id": "ms-ch2-q104",
+          "pages": [
+            33,
+            36,
+            47
+          ],
+          "learning_target": "The input assumption may need revision during validation even when its computational implementation is correct."
+        },
+        {
+          "id": "ms-ch2-q105",
+          "pages": [
+            30,
+            33,
+            47
+          ],
+          "learning_target": "The study targets peak waiting, so an input that hides the timing of concentrated arrivals can omit decision-relevant behaviour."
+        },
+        {
+          "id": "ms-ch2-q106",
+          "pages": [
+            23
+          ],
+          "learning_target": "Repeatedly sampling uncertain usage supports a Monte Carlo estimate of the risk of running out of fuel."
+        },
+        {
+          "id": "ms-ch2-q107",
+          "pages": [
+            33,
+            38,
+            47,
+            50
+          ],
+          "learning_target": "The seed controls the random stream, while the specified inputs and model rules also determine the outcomes."
+        },
+        {
+          "id": "ms-ch2-q108",
+          "pages": [
+            38,
+            45,
+            46
+          ],
+          "learning_target": "Documented omissions expose the model boundary and help later users decide whether revision is needed."
+        },
+        {
+          "id": "ms-ch2-q109",
+          "pages": [
+            33
+          ],
+          "learning_target": "The lecture uses geometry, signal timing and demand as examples of detailed specification inputs."
+        },
+        {
+          "id": "ms-ch2-q110",
+          "pages": [
+            17,
+            31,
+            35,
+            36,
+            38,
+            40
+          ],
+          "learning_target": "The model is a means to the study's decision, supported by verification, validation, experiments and documented findings."
+        }
+      ],
+      "source_pdf": "BU-CSC_411_Topic_02_Deck_Modelling Concepts and the Steps of a Simulation Study.pdf",
+      "source_pages": 56
+    },
+    {
+      "chapter": "ms-ch3",
+      "title": "Types and Applications of Models",
+      "questions": [
+        {
+          "id": "ms-ch3-q001",
+          "pages": [
+            10
+          ],
+          "learning_target": "The three axes ask whether time evolves, whether chance is present and whether state changes through jumps or flows."
+        },
+        {
+          "id": "ms-ch3-q002",
+          "pages": [
+            11
+          ],
+          "learning_target": "Dynamic refers to represented time evolution, not software sophistication or the number of calculations."
+        },
+        {
+          "id": "ms-ch3-q003",
+          "pages": [
+            11,
+            27,
+            29
+          ],
+          "learning_target": "A single-event cost estimate need not represent a process unfolding over time, even when its inputs are uncertain."
+        },
+        {
+          "id": "ms-ch3-q004",
+          "pages": [
+            12
+          ],
+          "learning_target": "With no random component, the fixed inputs determine the same output of ₦1,500."
+        },
+        {
+          "id": "ms-ch3-q005",
+          "pages": [
+            12
+          ],
+          "learning_target": "Stochastic models include random components, so different draws can produce different outcomes without implying a coding error."
+        },
+        {
+          "id": "ms-ch3-q006",
+          "pages": [
+            13,
+            14
+          ],
+          "learning_target": "A count changes by jumps when cars enter or leave rather than flowing smoothly through fractional cars."
+        },
+        {
+          "id": "ms-ch3-q007",
+          "pages": [
+            13,
+            14,
+            19
+          ],
+          "learning_target": "A water level can vary smoothly through intermediate values, unlike a count of indivisible entities."
+        },
+        {
+          "id": "ms-ch3-q008",
+          "pages": [
+            13,
+            14,
+            17
+          ],
+          "learning_target": "The flat portions and jumps in A represent a state that changes only at events."
+        },
+        {
+          "id": "ms-ch3-q009",
+          "pages": [
+            14,
+            19
+          ],
+          "learning_target": "B changes smoothly through time, matching continuous level-and-flow behaviour such as a draining tank."
+        },
+        {
+          "id": "ms-ch3-q010",
+          "pages": [
+            10,
+            11,
+            12,
+            13,
+            19
+          ],
+          "learning_target": "Time evolution, smooth state and fixed nonrandom rules can coexist because the classification dimensions are independent."
+        },
+        {
+          "id": "ms-ch3-q011",
+          "pages": [
+            10,
+            12,
+            19
+          ],
+          "learning_target": "A continuous state can be driven by uncertain inputs; continuous does not imply deterministic."
+        },
+        {
+          "id": "ms-ch3-q012",
+          "pages": [
+            16,
+            17,
+            52
+          ],
+          "learning_target": "DES represents events such as arrivals and service completions, with the clock advancing between them."
+        },
+        {
+          "id": "ms-ch3-q013",
+          "pages": [
+            14,
+            17,
+            52
+          ],
+          "learning_target": "The computer can skip periods without represented state changes, while the simulation clock still accounts for elapsed time."
+        },
+        {
+          "id": "ms-ch3-q014",
+          "pages": [
+            16,
+            17,
+            18
+          ],
+          "learning_target": "Arrival, waiting and service stages provide the event-based structure characteristic of DES."
+        },
+        {
+          "id": "ms-ch3-q015",
+          "pages": [
+            17,
+            18
+          ],
+          "learning_target": "Queueing examples commonly sample arrival and service times; the queue's event structure is separate from the source of randomness."
+        },
+        {
+          "id": "ms-ch3-q016",
+          "pages": [
+            16,
+            19,
+            20
+          ],
+          "learning_target": "Continuous models represent smooth changes in levels or quantities through flows."
+        },
+        {
+          "id": "ms-ch3-q017",
+          "pages": [
+            19,
+            20
+          ],
+          "learning_target": "The lecture notes that continuous models may use uncertain inputs, so their smooth state need not imply certainty."
+        },
+        {
+          "id": "ms-ch3-q018",
+          "pages": [
+            21,
+            22
+          ],
+          "learning_target": "Agent-based modelling represents individual behaviour and interactions, allowing aggregate outcomes to emerge."
+        },
+        {
+          "id": "ms-ch3-q019",
+          "pages": [
+            21,
+            31,
+            32
+          ],
+          "learning_target": "The collective result can emerge from individual decisions without being a direct objective of any individual."
+        },
+        {
+          "id": "ms-ch3-q020",
+          "pages": [
+            21
+          ],
+          "learning_target": "Who meets whom and the order of interactions can be random, so different draws can change the emergent result."
+        },
+        {
+          "id": "ms-ch3-q021",
+          "pages": [
+            23,
+            24,
+            46
+          ],
+          "learning_target": "When a suitable relationship and fixed inputs already answer the question, a direct mathematical calculation can suffice."
+        },
+        {
+          "id": "ms-ch3-q022",
+          "pages": [
+            27,
+            28
+          ],
+          "learning_target": "A histogram groups totals into intervals; its band count does not identify exact costs within the interval or guarantee the real outcome."
+        },
+        {
+          "id": "ms-ch3-q023",
+          "pages": [
+            24
+          ],
+          "learning_target": "With fixed inputs, revenue is 400 × 35 = ₦14,000; no simulated passenger sequence is needed for that calculation."
+        },
+        {
+          "id": "ms-ch3-q024",
+          "pages": [
+            25,
+            26
+          ],
+          "learning_target": "Hybrid refers to combining modelling approaches within the model, not merely using several software tools."
+        },
+        {
+          "id": "ms-ch3-q025",
+          "pages": [
+            25,
+            26
+          ],
+          "learning_target": "The arrival side changes through events while the drug level changes continuously, combining two model kinds."
+        },
+        {
+          "id": "ms-ch3-q026",
+          "pages": [
+            25,
+            26
+          ],
+          "learning_target": "Multiple implementation tools do not themselves create a hybrid system model; the represented approaches must be combined."
+        },
+        {
+          "id": "ms-ch3-q027",
+          "pages": [
+            25,
+            27,
+            29
+          ],
+          "learning_target": "Static-stochastic describes time and chance, while hybrid describes a random-sampling wrapper around a formula or plan."
+        },
+        {
+          "id": "ms-ch3-q028",
+          "pages": [
+            2,
+            36
+          ],
+          "learning_target": "The lecture asks for classifications such as dynamic, stochastic and discrete rather than only the software used."
+        },
+        {
+          "id": "ms-ch3-q029",
+          "pages": [
+            21,
+            37
+          ],
+          "learning_target": "Individual reactions to other people motivate an agent representation even though a different cafeteria question might use DES."
+        },
+        {
+          "id": "ms-ch3-q030",
+          "pages": [
+            24,
+            37,
+            46
+          ],
+          "learning_target": "The same system can support different model kinds; a simple question may be answered by a formula under acceptable assumptions."
+        },
+        {
+          "id": "ms-ch3-q031",
+          "pages": [
+            27
+          ],
+          "learning_target": "The procedure describes uncertain cost items, randomly samples each, totals one future and repeats to obtain an outcome distribution."
+        },
+        {
+          "id": "ms-ch3-q032",
+          "pages": [
+            27
+          ],
+          "learning_target": "One set of sampled inputs produces one possible future; many such totals form the Monte Carlo distribution."
+        },
+        {
+          "id": "ms-ch3-q033",
+          "pages": [
+            27
+          ],
+          "learning_target": "The three values describe uncertain inputs rather than guaranteeing the eventual realised cost."
+        },
+        {
+          "id": "ms-ch3-q034",
+          "pages": [
+            27,
+            28,
+            47
+          ],
+          "learning_target": "Repeated totals show risk and the range of possible outcomes, which a single number cannot convey."
+        },
+        {
+          "id": "ms-ch3-q035",
+          "pages": [
+            28
+          ],
+          "learning_target": "Add the three bins above 420: 523 + 173 + 15 = 711; dividing by 2,000 gives 35.55%."
+        },
+        {
+          "id": "ms-ch3-q036",
+          "pages": [
+            28
+          ],
+          "learning_target": "The bins through 380–420 contain 0 + 58 + 433 + 798 = 1,289 futures, or 64.45% of 2,000."
+        },
+        {
+          "id": "ms-ch3-q037",
+          "pages": [
+            28
+          ],
+          "learning_target": "The modal band is 380–420 thousand naira because its count of 798 is the largest."
+        },
+        {
+          "id": "ms-ch3-q038",
+          "pages": [
+            28
+          ],
+          "learning_target": "The bins above 460 contain 173 + 15 = 188 futures, and 188 / 2,000 = 9.4%."
+        },
+        {
+          "id": "ms-ch3-q039",
+          "pages": [
+            28
+          ],
+          "learning_target": "The estimate is 15 / 2,000 = 0.0075, or 0.75%; it describes simulated frequency under the model, not a guarantee."
+        },
+        {
+          "id": "ms-ch3-q040",
+          "pages": [
+            27,
+            28,
+            47
+          ],
+          "learning_target": "More sampling explores the chosen input model; it does not make unrealistic cost assumptions appropriate."
+        },
+        {
+          "id": "ms-ch3-q041",
+          "pages": [
+            27,
+            28
+          ],
+          "learning_target": "A zero sample count describes these simulated outcomes; it alone does not prove a real-world impossibility."
+        },
+        {
+          "id": "ms-ch3-q042",
+          "pages": [
+            28
+          ],
+          "learning_target": "The lecture interprets the over-budget frequency as about 36 futures in 100, conditional on the modelled uncertainty."
+        },
+        {
+          "id": "ms-ch3-q043",
+          "pages": [
+            27,
+            28
+          ],
+          "learning_target": "A frequency such as 35.55% describes occurrence; it does not state how many naira the budget will be exceeded by."
+        },
+        {
+          "id": "ms-ch3-q044",
+          "pages": [
+            11,
+            12,
+            27,
+            29
+          ],
+          "learning_target": "There is uncertainty in the inputs but no represented evolution over time; the computer's runtime is not modelled system time."
+        },
+        {
+          "id": "ms-ch3-q045",
+          "pages": [
+            30
+          ],
+          "learning_target": "Repeated trials and counted outcomes can estimate a probability when direct calculation is difficult."
+        },
+        {
+          "id": "ms-ch3-q046",
+          "pages": [
+            31
+          ],
+          "learning_target": "The example uses a local neighbourhood rule, rather than a global goal of dividing the whole board."
+        },
+        {
+          "id": "ms-ch3-q047",
+          "pages": [
+            31
+          ],
+          "learning_target": "Two out of eight is one-quarter, below one-third, so the local move condition is met."
+        },
+        {
+          "id": "ms-ch3-q048",
+          "pages": [
+            31,
+            32
+          ],
+          "learning_target": "The board can become divided even though no individual has that overall outcome as its goal."
+        },
+        {
+          "id": "ms-ch3-q049",
+          "pages": [
+            21,
+            31,
+            32
+          ],
+          "learning_target": "Neighbour relations and local decisions matter to this mechanism; aggregate totals alone do not preserve them."
+        },
+        {
+          "id": "ms-ch3-q050",
+          "pages": [
+            31,
+            32
+          ],
+          "learning_target": "The essential feature is individual rule-based behaviour and interaction, which a physical representation can demonstrate."
+        },
+        {
+          "id": "ms-ch3-q051",
+          "pages": [
+            31,
+            32
+          ],
+          "learning_target": "The aggregate pattern arises from many local decisions rather than a directly imposed collective objective."
+        },
+        {
+          "id": "ms-ch3-q052",
+          "pages": [
+            21,
+            22,
+            35
+          ],
+          "learning_target": "Agent models fit interactions such as meeting, copying and reacting, because those interactions produce the spreading pattern."
+        },
+        {
+          "id": "ms-ch3-q053",
+          "pages": [
+            34,
+            46
+          ],
+          "learning_target": "The guide begins by checking if a formula already answers the question under acceptable assumptions."
+        },
+        {
+          "id": "ms-ch3-q054",
+          "pages": [
+            25,
+            27,
+            34
+          ],
+          "learning_target": "A risk question about uncertain inputs motivates repeated random sampling around the underlying calculation or plan."
+        },
+        {
+          "id": "ms-ch3-q055",
+          "pages": [
+            18,
+            34
+          ],
+          "learning_target": "The guide associates arrival, waiting and service questions with discrete-event simulation."
+        },
+        {
+          "id": "ms-ch3-q056",
+          "pages": [
+            19,
+            35,
+            39
+          ],
+          "learning_target": "When the question concerns a level changing smoothly through inflow and outflow, the guide suggests a continuous model."
+        },
+        {
+          "id": "ms-ch3-q057",
+          "pages": [
+            21,
+            35
+          ],
+          "learning_target": "Individual differences and interactions are the guide's cue for agent-based modelling."
+        },
+        {
+          "id": "ms-ch3-q058",
+          "pages": [
+            34,
+            35,
+            46
+          ],
+          "learning_target": "The guide checks for a suitable formula before introducing a more elaborate model."
+        },
+        {
+          "id": "ms-ch3-q059",
+          "pages": [
+            7,
+            34,
+            46
+          ],
+          "learning_target": "The lecture emphasises choosing a representation that fits the problem, rather than choosing a model to obtain a desired answer."
+        },
+        {
+          "id": "ms-ch3-q060",
+          "pages": [
+            25,
+            26,
+            27,
+            34
+          ],
+          "learning_target": "The course presents Monte Carlo as a random-sampling wrapper around a useful calculation, producing a hybrid representation."
+        },
+        {
+          "id": "ms-ch3-q061",
+          "pages": [
+            18,
+            41
+          ],
+          "learning_target": "Airport check-in and security are queueing systems involving arrivals, waiting and service events."
+        },
+        {
+          "id": "ms-ch3-q062",
+          "pages": [
+            27,
+            34,
+            41
+          ],
+          "learning_target": "The lecture identifies fuel and delay risk as aviation uses for Monte Carlo analysis."
+        },
+        {
+          "id": "ms-ch3-q063",
+          "pages": [
+            26,
+            42
+          ],
+          "learning_target": "The lecture's agricultural example combines uncertain rain with a growth or yield calculation to explore possible outcomes."
+        },
+        {
+          "id": "ms-ch3-q064",
+          "pages": [
+            18,
+            42
+          ],
+          "learning_target": "The lecture lists cold-chain logistics as a DES application because arrivals, delays and service stages matter."
+        },
+        {
+          "id": "ms-ch3-q065",
+          "pages": [
+            21,
+            22,
+            42
+          ],
+          "learning_target": "Explicit individual movement and interaction motivate agent-based modelling; an aggregate flow question could justify a different model."
+        },
+        {
+          "id": "ms-ch3-q066",
+          "pages": [
+            25,
+            26,
+            42
+          ],
+          "learning_target": "Hybrid modelling can combine flow behaviour with uncertainty sampling around the underlying calculation or process."
+        },
+        {
+          "id": "ms-ch3-q067",
+          "pages": [
+            18,
+            43
+          ],
+          "learning_target": "The lecture identifies emergency-department patient flow as a DES application involving queues and constrained services."
+        },
+        {
+          "id": "ms-ch3-q068",
+          "pages": [
+            19,
+            20,
+            43
+          ],
+          "learning_target": "Well-mixed aggregate epidemic quantities are represented as continuous flows in the lecture's examples."
+        },
+        {
+          "id": "ms-ch3-q069",
+          "pages": [
+            21,
+            22,
+            43
+          ],
+          "learning_target": "When individual contacts and local interactions are central, an agent representation can preserve the mechanism of interest."
+        },
+        {
+          "id": "ms-ch3-q070",
+          "pages": [
+            19,
+            21,
+            35,
+            43
+          ],
+          "learning_target": "Model choice follows the question and assumptions: aggregate flows and individual contact mechanisms answer different questions."
+        },
+        {
+          "id": "ms-ch3-q071",
+          "pages": [
+            26,
+            44
+          ],
+          "learning_target": "Portfolio risk concerns distributions under uncertain returns, which the lecture associates with Monte Carlo."
+        },
+        {
+          "id": "ms-ch3-q072",
+          "pages": [
+            21,
+            44
+          ],
+          "learning_target": "The lecture associates trading-floor behaviour with interacting individuals rather than only an aggregate fixed calculation."
+        },
+        {
+          "id": "ms-ch3-q073",
+          "pages": [
+            18,
+            44
+          ],
+          "learning_target": "Production queues and limited machines fit DES because arrivals and service completions determine waiting."
+        },
+        {
+          "id": "ms-ch3-q074",
+          "pages": [
+            19,
+            20,
+            44
+          ],
+          "learning_target": "The lecture lists chemical reactors as a continuous-model application where quantities evolve through flows and reactions."
+        },
+        {
+          "id": "ms-ch3-q075",
+          "pages": [
+            21,
+            25,
+            45
+          ],
+          "learning_target": "The lecture's city examples combine traffic, buses or evacuation interactions with event-based processes in a hybrid model."
+        },
+        {
+          "id": "ms-ch3-q076",
+          "pages": [
+            18,
+            39,
+            45
+          ],
+          "learning_target": "The lecture suggests queueing models for testing server capacity before launch or heavy demand."
+        },
+        {
+          "id": "ms-ch3-q077",
+          "pages": [
+            46
+          ],
+          "learning_target": "The lecture recommends formulas when suitable assumptions hold or nearly hold for the intended question."
+        },
+        {
+          "id": "ms-ch3-q078",
+          "pages": [
+            47
+          ],
+          "learning_target": "The lecture gives changing lunch pace as an example of assumptions breaking down, motivating a richer representation."
+        },
+        {
+          "id": "ms-ch3-q079",
+          "pages": [
+            47
+          ],
+          "learning_target": "Simulation may represent important behaviour such as abandonment that the chosen formula's assumptions omit."
+        },
+        {
+          "id": "ms-ch3-q080",
+          "pages": [
+            47
+          ],
+          "learning_target": "Simulation can test a proposed intervention before real spending, provided the model represents the decision adequately."
+        },
+        {
+          "id": "ms-ch3-q081",
+          "pages": [
+            47
+          ],
+          "learning_target": "The lecture motivates simulation for distributions and extremes, not only one mean."
+        },
+        {
+          "id": "ms-ch3-q082",
+          "pages": [
+            47
+          ],
+          "learning_target": "A common mean can conceal different tail behaviour, so distributional results matter for a question about extreme waits."
+        },
+        {
+          "id": "ms-ch3-q083",
+          "pages": [
+            46
+          ],
+          "learning_target": "The lecture lists urgent answers and simple acceptable assumptions among reasons that a formula may be enough."
+        },
+        {
+          "id": "ms-ch3-q084",
+          "pages": [
+            28
+          ],
+          "learning_target": "Only the 420–460 band changes from over budget to within budget, so the reduction is 523/2,000 × 100 = 26.15 percentage points."
+        },
+        {
+          "id": "ms-ch3-q085",
+          "pages": [
+            19,
+            21,
+            35,
+            43
+          ],
+          "learning_target": "Individual contact structure calls for the meeting-and-reacting mechanism of agents. Aggregate time evolution or uncertain inputs alone can still be represented in a continuous model."
+        },
+        {
+          "id": "ms-ch3-q086",
+          "pages": [
+            13,
+            39
+          ],
+          "learning_target": "The count of occupied seats changes in discrete steps even though time itself is represented numerically."
+        },
+        {
+          "id": "ms-ch3-q087",
+          "pages": [
+            20,
+            25,
+            26,
+            34
+          ],
+          "learning_target": "Smooth depletion concerns flow; the chance-of-lasting question adds a Monte Carlo risk component around the underlying model."
+        },
+        {
+          "id": "ms-ch3-q088",
+          "pages": [
+            20
+          ],
+          "learning_target": "The lecture lists population growth among continuous examples involving changing aggregate quantities."
+        },
+        {
+          "id": "ms-ch3-q089",
+          "pages": [
+            24,
+            26,
+            27
+          ],
+          "learning_target": "A formula needs specified inputs; unknown sales must be assumed, measured or represented as uncertainty rather than silently treated as known."
+        },
+        {
+          "id": "ms-ch3-q090",
+          "pages": [
+            7,
+            34,
+            35,
+            39
+          ],
+          "learning_target": "A system description alone does not determine a model; selection must follow the actual question and the assumptions needed to answer it."
+        },
+        {
+          "id": "ms-ch3-q091",
+          "pages": [
+            18,
+            21,
+            22,
+            35
+          ],
+          "learning_target": "A traffic interaction question points toward agent rules, while a toll waiting question naturally suggests queue events."
+        },
+        {
+          "id": "ms-ch3-q092",
+          "pages": [
+            25,
+            26
+          ],
+          "learning_target": "The lecture's hybrid examples include shop stock with uncertain sales, combining a system calculation or process with risk sampling."
+        },
+        {
+          "id": "ms-ch3-q093",
+          "pages": [
+            36,
+            37
+          ],
+          "learning_target": "The lecture revisits the cafeteria as DES, agent, mathematical or hybrid depending on the question being asked."
+        },
+        {
+          "id": "ms-ch3-q094",
+          "pages": [
+            27,
+            34,
+            49
+          ],
+          "learning_target": "Risk questions can be answered by counting the relevant outcomes relative to the number of simulated futures."
+        },
+        {
+          "id": "ms-ch3-q095",
+          "pages": [
+            27,
+            28,
+            34,
+            47
+          ],
+          "learning_target": "The study question concerns risk, so the frequency of budget crossings is more directly relevant than one expected value alone."
+        },
+        {
+          "id": "ms-ch3-q096",
+          "pages": [
+            27,
+            49
+          ],
+          "learning_target": "Input importance concerns its influence on outcomes; a large usual value or frequent use in code does not by itself establish that influence."
+        },
+        {
+          "id": "ms-ch3-q097",
+          "pages": [
+            27,
+            28
+          ],
+          "learning_target": "Monte Carlo repeats sampled combinations to estimate frequencies; summing ceilings describes one extreme combination rather than its probability."
+        },
+        {
+          "id": "ms-ch3-q098",
+          "pages": [
+            31
+          ],
+          "learning_target": "Three divided by nine equals one-third; the rule says fewer than, so equality does not satisfy the movement condition."
+        },
+        {
+          "id": "ms-ch3-q099",
+          "pages": [
+            14,
+            17,
+            19,
+            52
+          ],
+          "learning_target": "The distinction is state behaviour: event models can skip inactive gaps, whereas continuous flow quantities keep changing through time."
+        },
+        {
+          "id": "ms-ch3-q100",
+          "pages": [
+            10,
+            21,
+            25,
+            29,
+            45
+          ],
+          "learning_target": "Time, chance and state behaviour are classification dimensions, while hybrid identifies a combination of mechanisms; these descriptions can coexist."
+        }
+      ],
+      "source_pdf": "BU-CSC_411_Topic_03_Deck_Types and applications of models.pdf",
+      "source_pages": 53
+    },
+    {
+      "chapter": "ms-ch4",
+      "title": "Discrete-Event Simulation and Queuing Models",
+      "questions": [
+        {
+          "id": "ms-ch4-q001",
+          "pages": [
+            12
+          ],
+          "learning_target": "Queueing theory"
+        },
+        {
+          "id": "ms-ch4-q002",
+          "pages": [
+            13
+          ],
+          "learning_target": "Queue metrics"
+        },
+        {
+          "id": "ms-ch4-q003",
+          "pages": [
+            14
+          ],
+          "learning_target": "Customers and servers"
+        },
+        {
+          "id": "ms-ch4-q004",
+          "pages": [
+            15,
+            16
+          ],
+          "learning_target": "Queue components"
+        },
+        {
+          "id": "ms-ch4-q005",
+          "pages": [
+            17
+          ],
+          "learning_target": "Bulk arrivals"
+        },
+        {
+          "id": "ms-ch4-q006",
+          "pages": [
+            18
+          ],
+          "learning_target": "Calling population"
+        },
+        {
+          "id": "ms-ch4-q007",
+          "pages": [
+            17,
+            22
+          ],
+          "learning_target": "Balking"
+        },
+        {
+          "id": "ms-ch4-q008",
+          "pages": [
+            22
+          ],
+          "learning_target": "Reneging"
+        },
+        {
+          "id": "ms-ch4-q009",
+          "pages": [
+            22
+          ],
+          "learning_target": "Jockeying"
+        },
+        {
+          "id": "ms-ch4-q010",
+          "pages": [
+            21
+          ],
+          "learning_target": "FCFS"
+        },
+        {
+          "id": "ms-ch4-q011",
+          "pages": [
+            21
+          ],
+          "learning_target": "LCFS"
+        },
+        {
+          "id": "ms-ch4-q012",
+          "pages": [
+            21
+          ],
+          "learning_target": "SIRO"
+        },
+        {
+          "id": "ms-ch4-q013",
+          "pages": [
+            21
+          ],
+          "learning_target": "Priority"
+        },
+        {
+          "id": "ms-ch4-q014",
+          "pages": [
+            20
+          ],
+          "learning_target": "Parallel servers"
+        },
+        {
+          "id": "ms-ch4-q015",
+          "pages": [
+            20,
+            32
+          ],
+          "learning_target": "Service phases"
+        },
+        {
+          "id": "ms-ch4-q016",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "Kendall notation"
+        },
+        {
+          "id": "ms-ch4-q017",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "System capacity"
+        },
+        {
+          "id": "ms-ch4-q018",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "Calling population notation"
+        },
+        {
+          "id": "ms-ch4-q019",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "Deterministic notation"
+        },
+        {
+          "id": "ms-ch4-q020",
+          "pages": [
+            24,
+            25
+          ],
+          "learning_target": "General distributions"
+        },
+        {
+          "id": "ms-ch4-q021",
+          "pages": [
+            26
+          ],
+          "learning_target": "Abbreviated notation"
+        },
+        {
+          "id": "ms-ch4-q022",
+          "pages": [
+            29
+          ],
+          "learning_target": "Arrival rate"
+        },
+        {
+          "id": "ms-ch4-q023",
+          "pages": [
+            30
+          ],
+          "learning_target": "Service rate"
+        },
+        {
+          "id": "ms-ch4-q024",
+          "pages": [
+            33
+          ],
+          "learning_target": "Idle probability"
+        },
+        {
+          "id": "ms-ch4-q025",
+          "pages": [
+            33,
+            64
+          ],
+          "learning_target": "System time"
+        },
+        {
+          "id": "ms-ch4-q026",
+          "pages": [
+            33,
+            64
+          ],
+          "learning_target": "Queueing time"
+        },
+        {
+          "id": "ms-ch4-q027",
+          "pages": [
+            33,
+            64
+          ],
+          "learning_target": "System population"
+        },
+        {
+          "id": "ms-ch4-q028",
+          "pages": [
+            33
+          ],
+          "learning_target": "Probability of waiting"
+        },
+        {
+          "id": "ms-ch4-q029",
+          "pages": [
+            34
+          ],
+          "learning_target": "Stability"
+        },
+        {
+          "id": "ms-ch4-q030",
+          "pages": [
+            42
+          ],
+          "learning_target": "Discrete events"
+        },
+        {
+          "id": "ms-ch4-q031",
+          "pages": [
+            43
+          ],
+          "learning_target": "Entities and resources"
+        },
+        {
+          "id": "ms-ch4-q032",
+          "pages": [
+            43
+          ],
+          "learning_target": "Entity attributes"
+        },
+        {
+          "id": "ms-ch4-q033",
+          "pages": [
+            43
+          ],
+          "learning_target": "State variables"
+        },
+        {
+          "id": "ms-ch4-q034",
+          "pages": [
+            44,
+            45
+          ],
+          "learning_target": "Event clock"
+        },
+        {
+          "id": "ms-ch4-q035",
+          "pages": [
+            45
+          ],
+          "learning_target": "Future-event list"
+        },
+        {
+          "id": "ms-ch4-q036",
+          "pages": [
+            45
+          ],
+          "learning_target": "Event ordering"
+        },
+        {
+          "id": "ms-ch4-q037",
+          "pages": [
+            47,
+            48
+          ],
+          "learning_target": "Airport events"
+        },
+        {
+          "id": "ms-ch4-q038",
+          "pages": [
+            50
+          ],
+          "learning_target": "Random seed"
+        },
+        {
+          "id": "ms-ch4-q039",
+          "pages": [
+            56
+          ],
+          "learning_target": "Verification"
+        },
+        {
+          "id": "ms-ch4-q040",
+          "pages": [
+            57
+          ],
+          "learning_target": "Arena modules"
+        },
+        {
+          "id": "ms-ch4-q041",
+          "pages": [
+            65
+          ],
+          "learning_target": "Little’s Law"
+        },
+        {
+          "id": "ms-ch4-q042",
+          "pages": [
+            72
+          ],
+          "learning_target": "Input evidence"
+        },
+        {
+          "id": "ms-ch4-q043",
+          "pages": [
+            12,
+            13
+          ],
+          "learning_target": "Decision support"
+        },
+        {
+          "id": "ms-ch4-q044",
+          "pages": [
+            18
+          ],
+          "learning_target": "Finite sources"
+        },
+        {
+          "id": "ms-ch4-q045",
+          "pages": [
+            19
+          ],
+          "learning_target": "Observed and assumed patterns"
+        },
+        {
+          "id": "ms-ch4-q046",
+          "pages": [
+            20
+          ],
+          "learning_target": "Service variability"
+        },
+        {
+          "id": "ms-ch4-q047",
+          "pages": [
+            20,
+            32
+          ],
+          "learning_target": "Channels and phases"
+        },
+        {
+          "id": "ms-ch4-q048",
+          "pages": [
+            21
+          ],
+          "learning_target": "Priority ordering"
+        },
+        {
+          "id": "ms-ch4-q049",
+          "pages": [
+            22
+          ],
+          "learning_target": "Behavioural classification"
+        },
+        {
+          "id": "ms-ch4-q050",
+          "pages": [
+            22
+          ],
+          "learning_target": "Queue barriers"
+        },
+        {
+          "id": "ms-ch4-q051",
+          "pages": [
+            24,
+            25,
+            26
+          ],
+          "learning_target": "Kendall interpretation"
+        },
+        {
+          "id": "ms-ch4-q052",
+          "pages": [
+            26
+          ],
+          "learning_target": "Capacity boundary"
+        },
+        {
+          "id": "ms-ch4-q053",
+          "pages": [
+            26
+          ],
+          "learning_target": "Priority notation"
+        },
+        {
+          "id": "ms-ch4-q054",
+          "pages": [
+            27,
+            40
+          ],
+          "learning_target": "Model boundaries"
+        },
+        {
+          "id": "ms-ch4-q055",
+          "pages": [
+            29
+          ],
+          "learning_target": "Arrival-rate calculation"
+        },
+        {
+          "id": "ms-ch4-q056",
+          "pages": [
+            30
+          ],
+          "learning_target": "Service-rate calculation"
+        },
+        {
+          "id": "ms-ch4-q057",
+          "pages": [
+            30,
+            32
+          ],
+          "learning_target": "Combined capacity"
+        },
+        {
+          "id": "ms-ch4-q058",
+          "pages": [
+            31
+          ],
+          "learning_target": "Measured utilization"
+        },
+        {
+          "id": "ms-ch4-q059",
+          "pages": [
+            33,
+            64
+          ],
+          "learning_target": "Time decomposition"
+        },
+        {
+          "id": "ms-ch4-q060",
+          "pages": [
+            33,
+            64
+          ],
+          "learning_target": "Population decomposition"
+        },
+        {
+          "id": "ms-ch4-q061",
+          "pages": [
+            34,
+            59,
+            61
+          ],
+          "learning_target": "Capacity deficit"
+        },
+        {
+          "id": "ms-ch4-q062",
+          "pages": [
+            34
+          ],
+          "learning_target": "Stability with two servers"
+        },
+        {
+          "id": "ms-ch4-q063",
+          "pages": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "learning_target": "Channels versus phases"
+        },
+        {
+          "id": "ms-ch4-q064",
+          "pages": [
+            39
+          ],
+          "learning_target": "Service points"
+        },
+        {
+          "id": "ms-ch4-q065",
+          "pages": [
+            37
+          ],
+          "learning_target": "Shared queue"
+        },
+        {
+          "id": "ms-ch4-q066",
+          "pages": [
+            40,
+            69
+          ],
+          "learning_target": "Choosing simulation"
+        },
+        {
+          "id": "ms-ch4-q067",
+          "pages": [
+            42,
+            43
+          ],
+          "learning_target": "Event identification"
+        },
+        {
+          "id": "ms-ch4-q068",
+          "pages": [
+            44
+          ],
+          "learning_target": "Clock efficiency"
+        },
+        {
+          "id": "ms-ch4-q069",
+          "pages": [
+            45
+          ],
+          "learning_target": "Future-event list"
+        },
+        {
+          "id": "ms-ch4-q070",
+          "pages": [
+            45
+          ],
+          "learning_target": "Scheduling"
+        },
+        {
+          "id": "ms-ch4-q071",
+          "pages": [
+            43,
+            45
+          ],
+          "learning_target": "State and events"
+        },
+        {
+          "id": "ms-ch4-q072",
+          "pages": [
+            47,
+            48
+          ],
+          "learning_target": "Airport arrivals"
+        },
+        {
+          "id": "ms-ch4-q073",
+          "pages": [
+            48
+          ],
+          "learning_target": "Arrival scheduling"
+        },
+        {
+          "id": "ms-ch4-q074",
+          "pages": [
+            48
+          ],
+          "learning_target": "Landing completion"
+        },
+        {
+          "id": "ms-ch4-q075",
+          "pages": [
+            48
+          ],
+          "learning_target": "Airport departures"
+        },
+        {
+          "id": "ms-ch4-q076",
+          "pages": [
+            49
+          ],
+          "learning_target": "Airport trace"
+        },
+        {
+          "id": "ms-ch4-q077",
+          "pages": [
+            49
+          ],
+          "learning_target": "Airport state"
+        },
+        {
+          "id": "ms-ch4-q078",
+          "pages": [
+            49
+          ],
+          "learning_target": "Ground capacity"
+        },
+        {
+          "id": "ms-ch4-q079",
+          "pages": [
+            49
+          ],
+          "learning_target": "Scheduling departure"
+        },
+        {
+          "id": "ms-ch4-q080",
+          "pages": [
+            50
+          ],
+          "learning_target": "Random durations"
+        },
+        {
+          "id": "ms-ch4-q081",
+          "pages": [
+            50,
+            56
+          ],
+          "learning_target": "Reproducibility"
+        },
+        {
+          "id": "ms-ch4-q082",
+          "pages": [
+            52
+          ],
+          "learning_target": "Priority queue"
+        },
+        {
+          "id": "ms-ch4-q083",
+          "pages": [
+            52,
+            53
+          ],
+          "learning_target": "Mean interarrival time"
+        },
+        {
+          "id": "ms-ch4-q084",
+          "pages": [
+            53
+          ],
+          "learning_target": "FIFO implementation"
+        },
+        {
+          "id": "ms-ch4-q085",
+          "pages": [
+            53
+          ],
+          "learning_target": "Waiting-time calculation"
+        },
+        {
+          "id": "ms-ch4-q086",
+          "pages": [
+            53
+          ],
+          "learning_target": "Immediate service"
+        },
+        {
+          "id": "ms-ch4-q087",
+          "pages": [
+            53
+          ],
+          "learning_target": "Completion handler"
+        },
+        {
+          "id": "ms-ch4-q088",
+          "pages": [
+            54
+          ],
+          "learning_target": "Output collection"
+        },
+        {
+          "id": "ms-ch4-q089",
+          "pages": [
+            54
+          ],
+          "learning_target": "Maximum versus mean"
+        },
+        {
+          "id": "ms-ch4-q090",
+          "pages": [
+            54
+          ],
+          "learning_target": "Adding a server"
+        },
+        {
+          "id": "ms-ch4-q091",
+          "pages": [
+            56
+          ],
+          "learning_target": "Deterministic verification"
+        },
+        {
+          "id": "ms-ch4-q092",
+          "pages": [
+            56
+          ],
+          "learning_target": "Units"
+        },
+        {
+          "id": "ms-ch4-q093",
+          "pages": [
+            57
+          ],
+          "learning_target": "Arena mapping"
+        },
+        {
+          "id": "ms-ch4-q094",
+          "pages": [
+            57
+          ],
+          "learning_target": "Implementation equivalence"
+        },
+        {
+          "id": "ms-ch4-q095",
+          "pages": [
+            59,
+            61
+          ],
+          "learning_target": "Backlog growth"
+        },
+        {
+          "id": "ms-ch4-q096",
+          "pages": [
+            65
+          ],
+          "learning_target": "Little’s Law calculation"
+        },
+        {
+          "id": "ms-ch4-q097",
+          "pages": [
+            65,
+            71
+          ],
+          "learning_target": "Little’s Law inversion"
+        },
+        {
+          "id": "ms-ch4-q098",
+          "pages": [
+            65,
+            71
+          ],
+          "learning_target": "Throughput inference"
+        },
+        {
+          "id": "ms-ch4-q099",
+          "pages": [
+            65
+          ],
+          "learning_target": "Little’s Law units"
+        },
+        {
+          "id": "ms-ch4-q100",
+          "pages": [
+            65
+          ],
+          "learning_target": "Consistent boundary"
+        },
+        {
+          "id": "ms-ch4-q101",
+          "pages": [
+            66
+          ],
+          "learning_target": "Utilization and delay"
+        },
+        {
+          "id": "ms-ch4-q102",
+          "pages": [
+            66
+          ],
+          "learning_target": "Reading delay multipliers"
+        },
+        {
+          "id": "ms-ch4-q103",
+          "pages": [
+            66
+          ],
+          "learning_target": "Comparing delay multipliers"
+        },
+        {
+          "id": "ms-ch4-q104",
+          "pages": [
+            68,
+            69
+          ],
+          "learning_target": "Analytic benchmarking"
+        },
+        {
+          "id": "ms-ch4-q105",
+          "pages": [
+            68
+          ],
+          "learning_target": "Simulation variation"
+        },
+        {
+          "id": "ms-ch4-q106",
+          "pages": [
+            69
+          ],
+          "learning_target": "Analytic assumptions"
+        },
+        {
+          "id": "ms-ch4-q107",
+          "pages": [
+            70
+          ],
+          "learning_target": "Airport experiments"
+        },
+        {
+          "id": "ms-ch4-q108",
+          "pages": [
+            70
+          ],
+          "learning_target": "Decision reporting"
+        },
+        {
+          "id": "ms-ch4-q109",
+          "pages": [
+            72
+          ],
+          "learning_target": "Input improvement"
+        },
+        {
+          "id": "ms-ch4-q110",
+          "pages": [
+            33,
+            64
+          ],
+          "learning_target": "Selecting metrics"
+        },
+        {
+          "id": "ms-ch4-q111",
+          "pages": [
+            65
+          ],
+          "learning_target": "Average versus snapshot"
+        },
+        {
+          "id": "ms-ch4-q112",
+          "pages": [
+            31,
+            33
+          ],
+          "learning_target": "Single-server idle fraction"
+        },
+        {
+          "id": "ms-ch4-q113",
+          "pages": [
+            24,
+            25,
+            26
+          ],
+          "learning_target": "Capacity versus queue size"
+        },
+        {
+          "id": "ms-ch4-q114",
+          "pages": [
+            18
+          ],
+          "learning_target": "Finite-source dependence"
+        },
+        {
+          "id": "ms-ch4-q115",
+          "pages": [
+            30,
+            32,
+            34
+          ],
+          "learning_target": "Sizing capacity"
+        },
+        {
+          "id": "ms-ch4-q116",
+          "pages": [
+            30,
+            34
+          ],
+          "learning_target": "Service-speed threshold"
+        },
+        {
+          "id": "ms-ch4-q117",
+          "pages": [
+            31,
+            33,
+            64
+          ],
+          "learning_target": "Multi-server idle probability"
+        },
+        {
+          "id": "ms-ch4-q118",
+          "pages": [
+            20,
+            32
+          ],
+          "learning_target": "Bottlenecks"
+        },
+        {
+          "id": "ms-ch4-q119",
+          "pages": [
+            45
+          ],
+          "learning_target": "Future-event updates"
+        },
+        {
+          "id": "ms-ch4-q120",
+          "pages": [
+            48,
+            49
+          ],
+          "learning_target": "Event sequencing"
+        },
+        {
+          "id": "ms-ch4-q121",
+          "pages": [
+            49
+          ],
+          "learning_target": "Mean aircraft wait"
+        },
+        {
+          "id": "ms-ch4-q122",
+          "pages": [
+            49
+          ],
+          "learning_target": "Trace utilization"
+        },
+        {
+          "id": "ms-ch4-q123",
+          "pages": [
+            49,
+            54
+          ],
+          "learning_target": "Time-weighted count"
+        },
+        {
+          "id": "ms-ch4-q124",
+          "pages": [
+            49,
+            54
+          ],
+          "learning_target": "Time averages"
+        },
+        {
+          "id": "ms-ch4-q125",
+          "pages": [
+            52
+          ],
+          "learning_target": "Horizon handling"
+        },
+        {
+          "id": "ms-ch4-q126",
+          "pages": [
+            53,
+            54
+          ],
+          "learning_target": "Zero waits"
+        },
+        {
+          "id": "ms-ch4-q127",
+          "pages": [
+            52,
+            53,
+            34
+          ],
+          "learning_target": "Diagnosing unstable inputs"
+        },
+        {
+          "id": "ms-ch4-q128",
+          "pages": [
+            50,
+            56
+          ],
+          "learning_target": "Seed versus validation"
+        },
+        {
+          "id": "ms-ch4-q129",
+          "pages": [
+            26,
+            70
+          ],
+          "learning_target": "Airport analytic benchmark"
+        },
+        {
+          "id": "ms-ch4-q130",
+          "pages": [
+            68,
+            69
+          ],
+          "learning_target": "Benchmark mismatch"
+        },
+        {
+          "id": "ms-ch4-q131",
+          "pages": [
+            65
+          ],
+          "learning_target": "Consistent Little’s Law inputs"
+        },
+        {
+          "id": "ms-ch4-q132",
+          "pages": [
+            65,
+            71
+          ],
+          "learning_target": "Multi-unit calculation"
+        },
+        {
+          "id": "ms-ch4-q133",
+          "pages": [
+            65
+          ],
+          "learning_target": "Checking consistency"
+        },
+        {
+          "id": "ms-ch4-q134",
+          "pages": [
+            66
+          ],
+          "learning_target": "Near-capacity comparison"
+        },
+        {
+          "id": "ms-ch4-q135",
+          "pages": [
+            59,
+            61,
+            66
+          ],
+          "learning_target": "Capacity versus delay goals"
+        },
+        {
+          "id": "ms-ch4-q136",
+          "pages": [
+            52,
+            53
+          ],
+          "learning_target": "Event queue versus customer queue"
+        },
+        {
+          "id": "ms-ch4-q137",
+          "pages": [
+            43,
+            45,
+            53
+          ],
+          "learning_target": "Duplicate service prevention"
+        },
+        {
+          "id": "ms-ch4-q138",
+          "pages": [
+            54,
+            64
+          ],
+          "learning_target": "Busy-time accounting"
+        },
+        {
+          "id": "ms-ch4-q139",
+          "pages": [
+            54,
+            70
+          ],
+          "learning_target": "Experimental comparison"
+        },
+        {
+          "id": "ms-ch4-q140",
+          "pages": [
+            65,
+            69
+          ],
+          "learning_target": "Little’s Law scope"
+        }
+      ],
+      "source_pdf": "BU-CSC_411_Topic_04_Deck_Discrete-Event Simulation and Queuing Models.pdf",
+      "source_pages": 73
+    }
+  ]
+}

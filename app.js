@@ -3,7 +3,15 @@
   'use strict';
 
   const $ = id => document.getElementById(id);
-  const STORAGE_KEY = 'agile-practice:v1:' + new URL('.', document.baseURI).pathname;
+  const BASE_PATH = new URL('.', document.baseURI).pathname;
+  const LEGACY_STORAGE_KEY = 'agile-practice:v1:' + BASE_PATH;
+  const SELECTION_KEY = 'course-practice:selected:' + BASE_PATH;
+  let courses = [];
+  let currentCourse = null;
+  let requestedCourseId = '';
+  let courseLoading = false;
+  let loadGeneration = 0;
+  const storageKey = () => currentCourse?.id === 'bu-csc-419' ? LEGACY_STORAGE_KEY : LEGACY_STORAGE_KEY + ':' + currentCourse?.id;
   const MODES = {fresh: 'Fresh mix', wrong: 'Wrong bank', unseen: 'Unseen only'};
   let bank;
   let questions = new Map();
@@ -45,8 +53,9 @@
     if (focus) $('message').focus();
   }
   function persist() {
+    if (!state || !currentCourse) return true;
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      localStorage.setItem(storageKey(), JSON.stringify(state));
       return true;
     } catch {
       $('storageWarning').textContent = 'Your browser could not save progress. Keep this page open and export a backup before leaving. Private browsing or full storage may prevent saving.';
@@ -127,7 +136,7 @@
   function loadState() {
     const clean = emptyState();
     try {
-      const stored = localStorage.getItem(STORAGE_KEY);
+      const stored = localStorage.getItem(storageKey());
       if (!stored) return clean;
       const raw = JSON.parse(stored);
       if (!isRecord(raw) || raw.version !== 1) throw new Error('Unsupported saved data.');
@@ -150,22 +159,22 @@
     return clean;
   }
   function validateBank(data) {
-    if (!isRecord(data) || typeof data.course !== 'string' || !data.course.trim() || !Array.isArray(data.chapters) || !data.chapters.length) throw new Error('questions.json needs a course name and a chapters array.');
+    if (!isRecord(data) || typeof data.course !== 'string' || !data.course.trim() || !Array.isArray(data.chapters) || !data.chapters.length) throw new Error('The course bank needs a course name and a chapters array.');
     const chapterIds = new Set();
     const questionIds = new Set();
     let count = 0;
     for (const chapter of data.chapters) {
-      if (!isRecord(chapter) || typeof chapter.id !== 'string' || !chapter.id.trim() || chapterIds.has(chapter.id) || typeof chapter.title !== 'string' || !chapter.title.trim() || !Array.isArray(chapter.questions)) throw new Error('A chapter is incomplete or has a duplicate ID in questions.json.');
+      if (!isRecord(chapter) || typeof chapter.id !== 'string' || !chapter.id.trim() || chapterIds.has(chapter.id) || typeof chapter.title !== 'string' || !chapter.title.trim() || !Array.isArray(chapter.questions)) throw new Error('A chapter is incomplete or has a duplicate ID in the course bank.');
       chapterIds.add(chapter.id);
       for (const question of chapter.questions) {
-        if (!isRecord(question) || !['id', 'topic', 'question', 'explanation'].every(key => typeof question[key] === 'string' && question[key].trim()) || questionIds.has(question.id)) throw new Error('A question is incomplete or has a duplicate ID in questions.json.');
+        if (!isRecord(question) || !['id', 'topic', 'question', 'explanation'].every(key => typeof question[key] === 'string' && question[key].trim()) || questionIds.has(question.id)) throw new Error('A question is incomplete or has a duplicate ID in the course bank.');
         if (!Array.isArray(question.options) || question.options.length !== 4 || !question.options.every(option => typeof option === 'string' && option.trim()) || new Set(question.options.map(option => option.trim())).size !== 4 || !Number.isInteger(question.answer) || question.answer < 0 || question.answer > 3 || !['easy', 'medium', 'hard'].includes(question.difficulty)) throw new Error(`Check the four options, answer index, and difficulty for ${question.id}.`);
         if (question.image && (!isRecord(question.image) || !/^assets\/questions\/[a-z0-9_/-]+\.(svg|png|jpe?g|webp|gif)$/i.test(question.image.src) || typeof question.image.alt !== 'string' || !question.image.alt.trim())) throw new Error(`Use a local assets/questions/ image path and alt text for ${question.id}.`);
         questionIds.add(question.id);
         count++;
       }
     }
-    if (!count) throw new Error('Add at least one question to questions.json.');
+    if (!count) throw new Error('Add at least one question to the course bank.');
     return data;
   }
   function confirmAction(title, description, label = 'Confirm') {
@@ -231,6 +240,7 @@
     });
   }
   function updateAvailability(save = true) {
+    if (!bank || !state || courseLoading) return;
     const settings = readSettings();
     const available = matchingQuestions(settings).length;
     const customValid = Number.isInteger(settings.customCount) && settings.customCount >= 1 && settings.customCount <= 100000;
@@ -238,20 +248,28 @@
     $('customCount').required = settings.count === 'custom';
     $('customCount').disabled = settings.count !== 'custom';
     const requested = settings.count === 'all' ? available : settings.count === 'custom' ? settings.customCount : Number(settings.count);
-    $('modeDescription').textContent = settings.mode === 'wrong' ? 'Revisit missed questions. Each stays here until you answer it correctly twice in a row.' : settings.mode === 'unseen' ? 'Only questions you have never answered on this device.' : 'Practice from all selected lectures, including questions you have seen before.';
+    $('modeDescription').textContent = settings.mode === 'wrong' ? 'Revisit missed questions. Each stays here until you answer it correctly twice in a row.' : settings.mode === 'unseen' ? 'Only questions you have never answered on this device.' : 'Use all questions in the selected chapters, including ones you have seen before.';
     let text;
-    if (!settings.chapters.length) text = 'Select at least one lecture to begin.';
-    else if (!available) text = settings.mode === 'wrong' ? 'Your selected lectures have no questions in the wrong bank.' : settings.mode === 'unseen' ? 'You have seen every question in these lectures. Try a Fresh mix.' : 'These lectures do not contain any questions yet.';
+    if (!settings.chapters.length) text = 'Select at least one chapter to begin.';
+    else if (!available) text = settings.mode === 'wrong' ? 'Your selected chapters have no questions in the wrong bank.' : settings.mode === 'unseen' ? 'You have seen every question in these chapters. Try a Fresh mix.' : 'These chapters do not contain any questions yet.';
     else if (settings.count === 'custom' && !customValid) text = 'Enter a whole number from 1 to 100,000.';
     else text = `${plural(available, 'matching question')} · This session: ${Math.min(available, requested).toLocaleString()}${requested > available ? ' (all available)' : ''}`;
     $('availability').textContent = text;
     $('startButton').disabled = !available || settings.count === 'custom' && !customValid;
+    const selected = settings.chapters.length;
+    $('chapterSelection').textContent = selected === bank.chapters.length ? `All ${plural(selected, 'chapter')}` : `${selected} of ${plural(bank.chapters.length, 'chapter')}`;
     if (save) {
       state.settings = {...settings, customCount: customValid ? settings.customCount : state.settings.customCount};
       persist();
     }
   }
   function renderHome() {
+    if (!currentCourse || !bank || !state) { renderCourseChoice(); return; }
+    $('coursePicker').value = currentCourse.id;
+    $('courseContent').hidden = false;
+    $('courseLoadError').hidden = true;
+    $('courseTitle').textContent = bank.course;
+    $('bankSummary').textContent = `${plural(bank.chapters.length, 'chapter')} · ${plural(questions.size, 'question')}`;
     const settings = state.settings;
     $('chapterList').replaceChildren();
     for (const chapter of bank.chapters) {
@@ -281,7 +299,7 @@
     renderStats();
     updateAvailability(false);
     setView('home');
-    $('courseTitle').focus({preventScroll: true});
+    $('homeTitle').focus({preventScroll: true});
   }
   function imageFigure(question) {
     if (!question.image) return null;
@@ -360,7 +378,7 @@
   }
   async function startQuiz(event) {
     event.preventDefault();
-    if (!$('setupForm').reportValidity()) return;
+    if (!bank || !state || courseLoading || !$('setupForm').reportValidity()) return;
     const settings = readSettings();
     let list = matchingQuestions(settings);
     if (!list.length) { updateAvailability(); return; }
@@ -436,24 +454,26 @@
     setView('results'); $('resultsTitle').focus({preventScroll: true});
   }
   function exportProgress() {
-    const backup = {type: 'agile-practice-progress', version: 1, course: bank.course, exportedAt: new Date().toISOString(), progress: state.progress};
+    const backup = {type: 'agile-practice-progress', version: 1, courseId: currentCourse.id, course: bank.course, exportedAt: new Date().toISOString(), progress: state.progress};
     const blob = new Blob([JSON.stringify(backup, null, 2) + '\n'], {type: 'application/json'});
     const url = URL.createObjectURL(blob);
-    const link = make('a'); link.href = url; link.download = `BU-CSC-419-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    const link = make('a'); link.href = url; link.download = `${currentCourse.id.toUpperCase()}-progress-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.append(link); link.click(); link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     notify('Progress exported. This backup includes your answer history and wrong-bank streaks; it does not include the current quiz.');
   }
   async function importProgress(event) {
     const file = event.target.files[0]; event.target.value = '';
-    if (!file) return;
+    if (!file || !currentCourse || !state) return;
+    const importCourseId = currentCourse.id;
     try {
       if (file.size > 5 * 1024 * 1024) throw new Error('Choose a progress JSON file smaller than 5 MB.');
       const raw = JSON.parse(await file.text());
-      if (!isRecord(raw) || raw.type !== 'agile-practice-progress' || raw.version !== 1 || raw.course !== bank.course || !validDate(raw.exportedAt)) throw new Error('Choose a version 1 progress backup exported from this course.');
+      if (currentCourse?.id !== importCourseId || courseLoading) throw new Error('The selected course changed. Choose the backup again for the course you want to restore.');
+      if (!isRecord(raw) || raw.type !== 'agile-practice-progress' || raw.version !== 1 || raw.course !== bank.course || (raw.courseId && raw.courseId !== currentCourse.id) || !validDate(raw.exportedAt)) throw new Error('Choose a version 1 progress backup exported from this course.');
       const normalized = normalizeProgress(raw.progress, true);
       const count = Object.keys(normalized.progress).length;
-      if (!await confirmAction('Import this progress backup?', `Replace progress on this device with ${plural(count, 'question')} from the backup and clear the saved quiz. ${normalized.ignored ? plural(normalized.ignored, 'unavailable question entry') + ' will be ignored. ' : ''}Export your current progress first if you want to keep it.`, 'Import progress')) return;
+      if (!await confirmAction('Import this progress backup?', `Replace this course's progress with ${plural(count, 'question')} from the backup and clear its saved quiz. ${normalized.ignored ? plural(normalized.ignored, 'unavailable question entry') + ' will be ignored. ' : ''}Export your current progress first if you want to keep it.`, 'Import progress')) return;
       state.progress = normalized.progress; state.session = null;
       const saved = persist(); renderHome();
       notify(`Imported progress for ${plural(count, 'question')}.${normalized.ignored ? ' Unavailable question IDs were ignored.' : ''}${saved ? '' : ' Export a backup before closing; browser storage is unavailable.'}`, true);
@@ -503,6 +523,8 @@
   }
   function bindEvents() {
     $('reloadButton').addEventListener('click', () => location.reload());
+    $('coursePicker').addEventListener('change', event => selectCourse(event.target.value));
+    $('courseRetry').addEventListener('click', () => selectCourse(requestedCourseId));
     $('setupForm').addEventListener('submit', startQuiz);
     $('setupForm').addEventListener('change', () => updateAvailability());
     $('customCount').addEventListener('input', () => updateAvailability());
@@ -524,9 +546,9 @@
     $('importButton').addEventListener('click', () => $('importFile').click());
     $('importFile').addEventListener('change', importProgress);
     $('resetButton').addEventListener('click', async () => {
-      if (await confirmAction('Reset all your progress?', 'This clears answer history, mastery, the wrong bank, and the saved quiz on this device. Export a backup first if you want to keep them.', 'Reset progress')) {
+      if (await confirmAction('Reset progress for this course?', `Clear answer history, mastery, the wrong bank, and the saved quiz for ${bank.course}. Export a backup first if you want to keep them.`, 'Reset course progress')) {
         state.progress = Object.create(null); state.session = null; const saved = persist(); renderHome();
-        notify(saved ? 'Your progress and saved session have been reset.' : 'Progress is cleared in this page, but browser storage could not be updated.', true);
+        notify(saved ? 'Progress and the saved session for this course have been reset.' : 'Progress is cleared in this page, but browser storage could not be updated.', true);
       }
     });
     $('confirmYes').addEventListener('click', () => resolveConfirmation(true));
@@ -562,25 +584,91 @@
       }
     });
     window.addEventListener('storage', event => {
-      if (event.key === STORAGE_KEY && event.newValue && state) {
-        state = loadState(); renderHome(); notify('Progress was updated in another tab. The latest saved session is ready to resume.');
+      if (currentCourse && event.key === storageKey() && event.newValue && state) {
+        state = loadState();
+        if (!courseLoading) { renderHome(); notify('This course was updated in another tab. The latest saved session is ready to resume.'); }
       }
     });
+  }
+  function validateCatalog(data) {
+    if (!isRecord(data) || !Array.isArray(data.courses) || !data.courses.length) throw new Error('courses.json needs a courses array.');
+    const ids = new Set();
+    for (const course of data.courses) {
+      if (!isRecord(course) || typeof course.id !== 'string' || !/^[a-z0-9-]+$/.test(course.id) || ids.has(course.id) || typeof course.name !== 'string' || !course.name.trim() || typeof course.bank !== 'string' || !/^[a-z0-9][a-z0-9-]*\.json$/.test(course.bank)) throw new Error('Check the unique IDs, names, and local bank filenames in courses.json.');
+      ids.add(course.id);
+    }
+    return data.courses;
+  }
+  function rememberCourse(id) {
+    try { localStorage.setItem(SELECTION_KEY, id); } catch { /* Progress saving reports storage failures separately. */ }
+  }
+  function renderCourseChoice() {
+    $('courseContent').hidden = true;
+    $('coursePicker').value = '';
+    $('courseStatus').textContent = 'Choose a course to see its chapters.';
+    document.title = 'Course Practice';
+    setView('home');
+  }
+  async function selectCourse(id) {
+    if (state && currentCourse) persist();
+    const generation = ++loadGeneration;
+    requestedCourseId = id;
+    const course = courses.find(item => item.id === id);
+    $('courseLoadError').hidden = true;
+    $('message').hidden = true;
+    $('chapterPicker').open = false;
+    if (!course) {
+      currentCourse = null; bank = null; state = null; questions = new Map();
+      courseLoading = false; $('coursePicker').disabled = false;
+      rememberCourse(''); renderCourseChoice(); return;
+    }
+    courseLoading = true;
+    $('coursePicker').disabled = true;
+    $('courseContent').hidden = true;
+    $('courseStatus').textContent = 'Loading this course…';
+    setView('home');
+    try {
+      const response = await fetch('./' + course.bank);
+      if (!response.ok) throw new Error(`The course bank could not be loaded (${response.status}).`);
+      const loaded = validateBank(await response.json());
+      if (loaded.course !== course.name) throw new Error('The course name in its bank does not match courses.json.');
+      if (generation !== loadGeneration) return;
+      currentCourse = course; bank = loaded; questions = new Map();
+      for (const chapter of bank.chapters) for (const question of chapter.questions) questions.set(question.id, {...question, chapterId: chapter.id, chapterTitle: chapter.title});
+      state = loadState(); rememberCourse(course.id); persist();
+      document.title = course.name.split(' - ')[0] + ' · Course Practice';
+      $('courseStatus').textContent = '';
+      courseLoading = false;
+      renderHome();
+    } catch (error) {
+      if (generation !== loadGeneration) return;
+      $('courseLoadDescription').textContent = error instanceof SyntaxError ? 'This course bank is not valid JSON. Check its file and try again.' : error.message;
+      $('courseLoadError').hidden = false;
+      $('courseStatus').textContent = 'This course is not available yet.';
+    } finally {
+      if (generation === loadGeneration) { courseLoading = false; $('coursePicker').disabled = false; }
+    }
   }
   async function boot() {
     bindEvents();
     setupServiceWorker();
     try {
-      const response = await fetch('./questions.json');
-      if (!response.ok) throw new Error(`questions.json could not be loaded (${response.status}).`);
-      bank = validateBank(await response.json());
-      for (const chapter of bank.chapters) for (const question of chapter.questions) questions.set(question.id, {...question, chapterId: chapter.id, chapterTitle: chapter.title});
-      state = loadState();
-      $('courseTitle').textContent = bank.course;
-      $('bankSummary').textContent = `${plural(bank.chapters.length, 'lecture')} · ${plural(questions.size, 'question')} · Practice at your own pace`;
-      persist(); renderHome();
+      const response = await fetch('./courses.json');
+      if (!response.ok) throw new Error(`courses.json could not be loaded (${response.status}).`);
+      courses = validateCatalog(await response.json());
+      $('coursePicker').replaceChildren(make('option', '', 'Choose a course'));
+      $('coursePicker').firstElementChild.value = '';
+      for (const course of courses) { const option = make('option', '', course.name); option.value = course.id; $('coursePicker').append(option); }
+      $('coursePicker').disabled = false;
+      let remembered = '';
+      try {
+        const savedChoice = localStorage.getItem(SELECTION_KEY);
+        remembered = savedChoice === null && localStorage.getItem(LEGACY_STORAGE_KEY) ? 'bu-csc-419' : savedChoice || '';
+      } catch { /* Choosing a course still works with memory-only state. */ }
+      if (courses.some(course => course.id === remembered)) { $('coursePicker').value = remembered; await selectCourse(remembered); }
+      else renderCourseChoice();
     } catch (error) {
-      $('loadError').textContent = location.protocol === 'file:' ? 'Open this folder through a local web server or upload it to an HTTPS host. Browsers cannot load the question bank or enable offline access by double-clicking index.html. See README.txt for the short setup steps.' : error instanceof SyntaxError ? 'questions.json is not valid JSON. Check the file, then try again.' : error.message;
+      $('loadError').textContent = location.protocol === 'file:' ? 'Serve this folder through localhost or an HTTPS host so the browser can load its course files and enable offline access. See README.txt for the setup steps.' : error instanceof SyntaxError ? 'courses.json is not valid JSON. Check the file, then try again.' : error.message;
       setView('error');
     }
   }

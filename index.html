@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#3559c7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="Offline MCQ practice for BU-CSC 419 - Agile Development and Scrum. Practice five lectures, review mistakes, and track your progress on this device.">
-  <title>BU-CSC 419 · Course Practice</title>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Offline course practice. Choose a course, practice its chapters, review mistakes, and track progress on this device.">
+  <title>Course Practice</title>
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
   <link rel="manifest" href="./manifest.json">
@@ -18,7 +18,7 @@
   <a class="skip-link" href="#main">Skip to practice</a>
   <div class="page">
     <header class="site-header">
-      <a class="brand" href="./" aria-label="Course practice home"><img src="./icon.svg" alt="" width="28" height="28">Course practice</a>
+      <a class="brand" href="./" aria-label="Course practice home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Course practice</a>
       <span id="offlineStatus" class="connection" role="status">Preparing offline access</span>
     </header>
 
@@ -30,60 +30,86 @@
     <div id="message" class="notice" role="status" tabindex="-1" hidden></div>
 
     <main id="main">
-      <section id="loadingView" aria-live="polite"><p class="eyebrow">BU-CSC 419</p><h1>Opening your practice bank.</h1><p class="muted">Loading the five course lectures.</p></section>
+      <section id="loadingView" aria-live="polite"><p class="eyebrow">Course practice</p><h1>Opening your courses.</h1><p class="muted">Getting your practice ready.</p></section>
       <section id="errorView" hidden><p class="eyebrow">Unable to open the bank</p><h1>Let’s get the course loaded.</h1><p id="loadError"></p><button id="reloadButton" type="button">Try again</button></section>
 
-      <section id="homeView" hidden aria-labelledby="courseTitle">
+      <section id="homeView" hidden aria-labelledby="homeTitle">
         <div class="course-intro">
-          <p class="eyebrow">Your course</p>
-          <h1 id="courseTitle" tabindex="-1">BU-CSC 419 - Agile Development and Scrum</h1>
-          <p id="bankSummary" class="muted"></p>
+          <p class="eyebrow">Your next session</p>
+          <h1 id="homeTitle" tabindex="-1">A little practice. More understanding.</h1>
+          <p class="muted">Choose a course, select its chapters, and make the session yours.</p>
         </div>
 
-        <section id="resumeCard" class="resume-card" hidden aria-labelledby="resumeTitle">
-          <div><p class="eyebrow">Saved session</p><h2 id="resumeTitle">Continue where you left off</h2><p id="resumeDescription" class="muted"></p></div>
-          <div class="button-row"><button id="resumeButton" type="button">Resume quiz</button><button id="discardButton" type="button" class="quiet">Discard session</button></div>
-        </section>
+        <div class="course-field field">
+          <label for="coursePicker">Course</label>
+          <select id="coursePicker" disabled aria-describedby="courseStatus"><option value="">Loading courses…</option></select>
+          <p id="courseStatus" class="helper" aria-live="polite"></p>
+        </div>
+        <aside id="courseLoadError" class="notice course-error" hidden role="alert">
+          <strong>This course could not be opened.</strong>
+          <p id="courseLoadDescription"></p>
+          <button id="courseRetry" type="button" class="secondary small">Try this course again</button>
+        </aside>
 
-        <form id="setupForm">
-          <fieldset class="chapter-fieldset" aria-labelledby="lectureChoiceTitle">
-            <div class="section-heading"><h2 id="lectureChoiceTitle">Choose your lectures</h2><div class="inline-actions"><button id="selectAll" class="text-button" type="button">Select all</button><button id="selectNone" class="text-button" type="button">Select none</button></div></div>
-            <div id="chapterList" class="chapter-list"></div>
-          </fieldset>
-
-          <fieldset class="count-fieldset">
-            <legend>How many questions?</legend>
-            <div class="choice-row count-choices">
-              <label class="choice"><input type="radio" name="count" value="10"><span>10</span></label>
-              <label class="choice"><input type="radio" name="count" value="20" checked><span>20</span></label>
-              <label class="choice"><input type="radio" name="count" value="50"><span>50</span></label>
-              <label class="choice"><input type="radio" name="count" value="custom"><span>Custom</span></label>
-              <label class="choice"><input type="radio" name="count" value="all"><span>All</span></label>
-            </div>
-            <div id="customCountGroup" class="custom-count" hidden><label for="customCount">Custom question count</label><input id="customCount" type="number" min="1" max="100000" step="1" inputmode="numeric" value="10"></div>
-          </fieldset>
-
-          <div class="settings-grid">
-            <div class="field"><label for="order">Question order</label><select id="order"><option value="random">Random</option><option value="original">Original order</option></select></div>
-            <div class="field"><label for="mode">Practice mode</label><select id="mode"><option value="fresh">Fresh mix</option><option value="wrong">Only questions I got wrong before</option><option value="unseen">Unseen only</option></select></div>
+        <div id="courseContent" hidden>
+          <div class="selected-course">
+            <h2 id="courseTitle" class="visually-hidden"></h2>
+            <p id="bankSummary" class="helper"></p>
           </div>
-          <p id="modeDescription" class="helper"></p>
-          <div class="start-area"><p id="availability" class="availability" aria-live="polite"></p><button id="startButton" type="submit" class="primary wide">Start practice</button></div>
-        </form>
+          <section id="resumeCard" class="resume-card" hidden aria-labelledby="resumeTitle">
+            <div><p class="eyebrow">Saved session</p><h2 id="resumeTitle">Continue where you left off</h2><p id="resumeDescription" class="muted"></p></div>
+            <div class="button-row"><button id="resumeButton" type="button">Resume quiz</button><button id="discardButton" type="button" class="quiet">Discard session</button></div>
+          </section>
 
-        <section class="progress-section" aria-labelledby="progressTitle">
-          <div class="section-heading"><h2 id="progressTitle">Your progress</h2><span class="eyebrow">On this device</span></div>
-          <div id="overallStats" class="overall-stats"></div>
-          <details class="chapter-progress"><summary>Progress by lecture</summary><div id="chapterStats"></div></details>
-          <p class="helper">Mastered means two correct answers in a row. A missed question stays in your wrong bank until you get it right twice in a row.</p>
-        </section>
+          <form id="setupForm">
+            <fieldset class="chapter-fieldset">
+              <legend>Chapters</legend>
+              <details id="chapterPicker" class="chapter-picker">
+                <summary><span id="chapterSelection">Choose chapters</span><span class="summary-hint">Select chapters</span></summary>
+                <div class="chapter-picker-body">
+                  <div class="inline-actions"><button id="selectAll" class="text-button" type="button">Select all</button><button id="selectNone" class="text-button" type="button">Select none</button></div>
+                  <div id="chapterList" class="chapter-list"></div>
+                </div>
+              </details>
+            </fieldset>
 
-        <section class="data-section" aria-labelledby="dataTitle">
-          <h2 id="dataTitle">Keep your progress</h2><p class="muted">Export a backup to move your progress to another device or browser.</p>
-          <div class="button-row"><button id="exportButton" type="button" class="secondary">Export progress</button><button id="importButton" type="button" class="secondary">Import progress</button></div>
-          <input id="importFile" class="visually-hidden" type="file" accept=".json,application/json" tabindex="-1" aria-label="Choose progress JSON file">
-          <button id="resetButton" type="button" class="text-button danger-text">Reset progress</button>
-        </section>
+            <fieldset class="count-fieldset">
+              <legend>How many questions?</legend>
+              <div class="choice-row count-choices">
+                <label class="choice"><input type="radio" name="count" value="10"><span>10</span></label>
+                <label class="choice"><input type="radio" name="count" value="20" checked><span>20</span></label>
+                <label class="choice"><input type="radio" name="count" value="50"><span>50</span></label>
+                <label class="choice"><input type="radio" name="count" value="custom"><span>Custom</span></label>
+                <label class="choice"><input type="radio" name="count" value="all"><span>All</span></label>
+              </div>
+              <div id="customCountGroup" class="custom-count" hidden><label for="customCount">Custom question count</label><input id="customCount" type="number" min="1" max="100000" step="1" inputmode="numeric" value="10"></div>
+            </fieldset>
+
+            <details class="practice-options">
+              <summary>Practice options</summary>
+              <div class="settings-grid">
+                <div class="field"><label for="order">Question order</label><select id="order"><option value="random">Random</option><option value="original">Original order</option></select></div>
+                <div class="field"><label for="mode">Practice mode</label><select id="mode"><option value="fresh">Fresh mix</option><option value="wrong">Only questions I got wrong before</option><option value="unseen">Unseen only</option></select></div>
+              </div>
+              <p id="modeDescription" class="helper"></p>
+            </details>
+            <div class="start-area"><p id="availability" class="availability" aria-live="polite"></p><button id="startButton" type="submit" class="primary wide">Start practice</button></div>
+          </form>
+
+          <section class="progress-section" aria-labelledby="progressTitle">
+            <div class="section-heading"><h2 id="progressTitle">Your progress</h2><span class="eyebrow">This course</span></div>
+            <div id="overallStats" class="overall-stats"></div>
+            <details class="chapter-progress"><summary>Progress by chapter</summary><div id="chapterStats"></div></details>
+            <p class="helper">Mastered means two correct answers in a row. A missed question stays in your wrong bank until you get it right twice in a row.</p>
+          </section>
+
+          <section class="data-section" aria-labelledby="dataTitle">
+            <h2 id="dataTitle">Keep your progress</h2><p class="muted">Back up this course to practice on another device or browser.</p>
+            <div class="button-row"><button id="exportButton" type="button" class="secondary">Export progress</button><button id="importButton" type="button" class="secondary">Import progress</button></div>
+            <input id="importFile" class="visually-hidden" type="file" accept=".json,application/json" tabindex="-1" aria-label="Choose progress JSON file">
+            <button id="resetButton" type="button" class="text-button danger-text">Reset course progress</button>
+          </section>
+        </div>
       </section>
 
       <section id="quizView" hidden aria-labelledby="questionText">

@@ -1,0 +1,14 @@
+{
+  "courses": [
+    {
+      "id": "bu-csc-419",
+      "name": "BU-CSC 419 - Agile Development and Scrum",
+      "bank": "questions.json"
+    },
+    {
+      "id": "bu-csc-411",
+      "name": "BU-CSC 411 - Modelling and Simulation",
+      "bank": "questions-bu-csc-411.json"
+    }
+  ]
+}

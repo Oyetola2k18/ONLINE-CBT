@@ -1,14 +1,14 @@
 'use strict';
 
-// Bump VERSION whenever questions.json, an image, or any app file changes.
+// Bump VERSION whenever a bank, courses.json, an image, or any app file changes.
 // Install downloads a complete new snapshot before the update can be activated.
-const VERSION = '1.1.0';
+const VERSION = '2.0.0';
 const BASE = new URL(self.registration.scope);
 const CACHE_PREFIX = `agile-practice:${encodeURIComponent(BASE.pathname)}:`;
 const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;
 const localURL = path => new URL(path, BASE).href;
 const INDEX_URL = localURL('index.html');
-const BANK_URL = localURL('questions.json');
+const CATALOG_URL = localURL('courses.json');
 const WORKER_PATH = new URL('sw.js', BASE).pathname;
 const SHELL = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.json', 'icon.svg',
@@ -28,31 +28,49 @@ async function download(url) {
       (response.headers.get('Content-Type') || '').includes('text/html')) {
     throw new Error(`An app asset unexpectedly returned HTML: ${pathname}`);
   }
+  // Drain a clone before waiting on other downloads. This releases the network
+  // connection even when the host sends Cache-Control: no-store. The untouched
+  // original response is retained for the complete offline snapshot.
+  await response.clone().arrayBuffer();
   return response;
 }
 
 async function installSnapshot() {
-  const bankResponse = await download(BANK_URL);
-  const bank = await bankResponse.clone().json();
-  if (!bank || !Array.isArray(bank.chapters)) throw new Error('Invalid question bank.');
+  const catalogResponse = await download(CATALOG_URL);
+  const catalog = await catalogResponse.clone().json();
+  if (!catalog || !Array.isArray(catalog.courses) || !catalog.courses.length) throw new Error('Invalid course catalog.');
 
+  const entries = new Map([[CATALOG_URL, catalogResponse]]);
   const urls = new Set(SHELL.map(localURL));
-  for (const chapter of bank.chapters) {
-    if (!Array.isArray(chapter.questions)) throw new Error('Invalid chapter questions.');
-    for (const question of chapter.questions) {
-      if (!question.image) continue;
-      if (typeof question.image.src !== 'string') throw new Error('Invalid question image.');
-      const url = new URL(question.image.src, BASE);
-      if (url.origin !== BASE.origin || !url.pathname.startsWith(BASE.pathname)) {
-        throw new Error('Question images must be local to the app folder.');
+  const ids = new Set();
+  for (const course of catalog.courses) {
+    if (!course || typeof course.id !== 'string' || ids.has(course.id) ||
+        typeof course.bank !== 'string' || !/^[a-z0-9][a-z0-9-]*\.json$/.test(course.bank)) {
+      throw new Error('Invalid course bank in courses.json.');
+    }
+    ids.add(course.id);
+    const bankURL = localURL(course.bank);
+    let bankResponse = entries.get(bankURL);
+    if (!bankResponse) { bankResponse = await download(bankURL); entries.set(bankURL, bankResponse); }
+    const bank = await bankResponse.clone().json();
+    if (!bank || bank.course !== course.name || !Array.isArray(bank.chapters) || !bank.chapters.length) throw new Error('Invalid question bank.');
+    for (const chapter of bank.chapters) {
+      if (!Array.isArray(chapter.questions)) throw new Error('Invalid chapter questions.');
+      for (const question of chapter.questions) {
+        if (!question.image) continue;
+        if (typeof question.image.src !== 'string') throw new Error('Invalid question image.');
+        const url = new URL(question.image.src, BASE);
+        if (url.origin !== BASE.origin || !url.pathname.startsWith(BASE.pathname) || url.search || url.hash) {
+          throw new Error('Question images must be local to the app folder.');
+        }
+        urls.add(url.href);
       }
-      urls.add(url.href);
     }
   }
 
-  // Do not write any new files until every required download has succeeded.
-  const entries = await Promise.all([...urls].map(async url => [url, await download(url)]));
-  entries.push([BANK_URL, bankResponse]);
+  // No snapshot is written until every course, diagram, and app file downloads.
+  const downloaded = await Promise.all([...urls].filter(url => !entries.has(url)).map(async url => [url, await download(url)]));
+  for (const [url, response] of downloaded) entries.set(url, response);
   const existed = await caches.has(CACHE_NAME);
   try {
     const cache = await caches.open(CACHE_NAME);
@@ -65,7 +83,7 @@ async function installSnapshot() {
 
 self.addEventListener('install', event => {
   event.waitUntil(installSnapshot());
-  // An update waits for the app's explicit "Update now" action.
+  // An update waits for the app's explicit "Update app" action.
 });
 
 self.addEventListener('activate', event => {
